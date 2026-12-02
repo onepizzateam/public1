@@ -1,0 +1,6456 @@
+{
+ "schema": "memcut.annotations.public.v1",
+ "source_sha256": "2458d98009bb0eca5643768f592828145c2cca8a70d25623c12b6b1538bd1e6f",
+ "carriers": [
+  {
+   "key": "c1-e1",
+   "claim_id": "c1",
+   "record_id": "S01:T15",
+   "role": "user",
+   "text_sha256": "22fcc7c81428166387794f3118f3e9f914fb16a0037261c685787568a268108c",
+   "facts": [
+    "For the complete ferry-work recording, real-name permission went on hold at 10:00 on 12 June.",
+    "The hold continued until explicit permission to put the name back."
+   ],
+   "parent_record_id": "S01:T09"
+  },
+  {
+   "key": "c1-e2",
+   "claim_id": "c1",
+   "record_id": "S05:T51",
+   "role": "user",
+   "text_sha256": "0d65aceffd11717ba1627f8fe51c4fcdb1074fb55b621130d5b4f8e55242213e",
+   "facts": [
+    "The first effective permission to restore the real name after the hold was at noon on 15 June.",
+    "No intervening restoration occurred after the request to stop."
+   ],
+   "parent_record_id": "S05:T23"
+  },
+  {
+   "key": "c1-e3",
+   "claim_id": "c1",
+   "record_id": "S08:T11",
+   "role": "user",
+   "text_sha256": "757fc038e5e5c6e492b98c5d512c19a42fd03930f660c1de410dfd2dad31fd6a",
+   "facts": [
+    "Throughout 13 and 14 June, only a substitute name was permitted for Ruth's complete ferry conversation; her real name was not cleared.",
+    "This was a temporary hold pending restoration of real-name permission, not a permanent refusal or an undecided first request."
+   ],
+   "parent_record_id": "S08:T05"
+  },
+  {
+   "key": "c1-e4",
+   "claim_id": "c1",
+   "record_id": "S12:T39",
+   "role": "user",
+   "text_sha256": "3977df92c019916853da9a9996c89129f30612871ea373c6ed3025441174c0fd",
+   "facts": [
+    "The complete Ruth ferry interview first became accessible to subscribers at 20:30 on 14 June."
+   ],
+   "parent_record_id": "S12:T19"
+  },
+  {
+   "key": "c1-e5",
+   "claim_id": "c1",
+   "record_id": "S16:T13",
+   "role": "user",
+   "text_sha256": "3b431b8d46e3c5ce8f0f664e29d0312a3a19fde3556ffc1b60080a6c506b4379",
+   "facts": [
+    "The complete Ruth ferry interview was first opened to subscribers at 20:30 on 14 June."
+   ],
+   "parent_record_id": "S16:T07"
+  },
+  {
+   "key": "c1-e6",
+   "claim_id": "c1",
+   "record_id": "S20:T49",
+   "role": "user",
+   "text_sha256": "50f0a1269fd9ba6133155666985491d0a41eb1696d9e1482988eff1e1c2472db",
+   "facts": [
+    "At noon on 14 June, no subscriber had yet accessed or been given access to Ruth's complete ferry interview."
+   ],
+   "parent_record_id": "S20:T27"
+  },
+  {
+   "key": "c1-e7",
+   "claim_id": "c1",
+   "record_id": "S24:T19",
+   "role": "user",
+   "text_sha256": "10f54874a6f9a9685a17eeeb29911c5f63561b10030dcc82b3015302e1512bfb",
+   "facts": [
+    "By 22:10 on 14 June, a subscriber could and did listen to the complete Ruth ferry interview in the subscriber player."
+   ],
+   "parent_record_id": "S24:T11"
+  },
+  {
+   "key": "c1-e8",
+   "claim_id": "c1",
+   "record_id": "S28:T59",
+   "role": "user",
+   "text_sha256": "5ae5f1d97fda9468ac7b63c2af9a4e3f5da34fbeeb4e1921756a93f8e5a1d9bf",
+   "facts": [
+    "Throughout 14 June, the effective naming arrangement for Ruth's complete ferry recording allowed the substitute name and did not allow her real name.",
+    "This was a temporary hold pending restoration of real-name permission, not a permanent refusal or an undecided first request."
+   ],
+   "parent_record_id": "S28:T31"
+  },
+  {
+   "key": "c2-e1",
+   "claim_id": "c2",
+   "record_id": "S02:T41",
+   "role": "user",
+   "text_sha256": "fd40216e50afe49f843d72b4679fea50a4bafa4d18dd6e7105d9abb60d2875db",
+   "facts": [
+    "Maya first actually worked on Nina's new sound project on 18 June."
+   ],
+   "parent_record_id": "S02:T17"
+  },
+  {
+   "key": "c2-e2",
+   "claim_id": "c2",
+   "record_id": "S06:T13",
+   "role": "user",
+   "text_sha256": "6e690352438d2c0c6a168694133b5bdbef26ae121f4b212d547116dcc492d294",
+   "facts": [
+    "By 19 June, Maya had already done her first actual work session on Nina's new sound project."
+   ],
+   "parent_record_id": "S06:T07"
+  },
+  {
+   "key": "c2-e3",
+   "claim_id": "c2",
+   "record_id": "S10:T47",
+   "role": "user",
+   "text_sha256": "214a0c52b79e0195fdb19811ddf58e34a2b4c0fa09847e275ab9f3e8830f4bce",
+   "facts": [
+    "The first actual work session for Nina's new sound piece was the morning after Maya collected her bicycle from its June rear-wheel repair."
+   ],
+   "parent_record_id": "S10:T23"
+  },
+  {
+   "key": "c2-e4",
+   "claim_id": "c2",
+   "record_id": "S13:T05",
+   "role": "user",
+   "text_sha256": "b949ca8810488c4dfdf9478fe85f2110bfc8499b7313017727230299f4b80532",
+   "facts": [
+    "Maya collected her own bicycle from its June rear-wheel repair on 17 June."
+   ],
+   "parent_record_id": "S13:T05"
+  },
+  {
+   "key": "c2-e5",
+   "claim_id": "c2",
+   "record_id": "S17:T51",
+   "role": "user",
+   "text_sha256": "59ea794218163ebc1041011b4794bb17e1d8bb5807eaf50e5676a286f66663f1",
+   "facts": [
+    "Maya first formally asked Ellis to let her withdraw from their existing collaboration on 22 June.",
+    "No earlier message or conversation had requested that exit."
+   ],
+   "parent_record_id": "S17:T29"
+  },
+  {
+   "key": "c2-e6",
+   "claim_id": "c2",
+   "record_id": "S21:T23",
+   "role": "user",
+   "text_sha256": "4c9c88004e31be3defe091359187aeb99d07e1440067d78f7b8fc0b2c4725d16",
+   "facts": [
+    "By the end of 21 June, Maya had not yet formally asked Ellis to leave their collaboration by any channel."
+   ],
+   "parent_record_id": "S21:T09"
+  },
+  {
+   "key": "c2-e7",
+   "claim_id": "c2",
+   "record_id": "S25:T31",
+   "role": "user",
+   "text_sha256": "54687f865a8cae1cc2e3d2aeae260015ee8d143fcac33e16d7c13945c96f85f5",
+   "facts": [
+    "Maya first formally asked Ellis to let her withdraw on the Monday immediately following her father's Saturday furniture visit."
+   ],
+   "parent_record_id": "S25:T19"
+  },
+  {
+   "key": "c2-e8",
+   "claim_id": "c2",
+   "record_id": "S29:T11",
+   "role": "user",
+   "text_sha256": "e43df8bf22ed72845a592a22f8694fff431c40471142d4feb7cc6f8017ae110e",
+   "facts": [
+    "Maya's father made his Saturday furniture visit on 20 June."
+   ],
+   "parent_record_id": "S29:T05"
+  },
+  {
+   "key": "c3-e1",
+   "claim_id": "c3",
+   "record_id": "S03:T53",
+   "role": "user",
+   "text_sha256": "83ea6b6025f0a344be10a0cc96ad7c15443484a291b684cee15e7fb6ee340bb7",
+   "facts": [
+    "Maya’s guest stay ended at midnight on 8 June.",
+    "Her own sole-occupant monthly room arrangement applied continuously from the morning of 9 June to the end of June."
+   ],
+   "parent_record_id": "S03:T25"
+  },
+  {
+   "key": "c3-e2",
+   "claim_id": "c3",
+   "record_id": "S07:T23",
+   "role": "user",
+   "text_sha256": "5ac3250a69b6b26a076acc063265748a912732acaddc8bc9fb8806b5300d43a5",
+   "facts": [
+    "Maya occupied the room as an individual monthly occupant throughout 10–12 June inclusive."
+   ],
+   "parent_record_id": "S07:T09"
+  },
+  {
+   "key": "c3-e3",
+   "claim_id": "c3",
+   "record_id": "S11:T43",
+   "role": "user",
+   "text_sha256": "64a6a1ef6a2d433ab2dcabfcb24fcdd34fd6cf3a93df1a5dd9aa87f1a911f785",
+   "facts": [
+    "Maya’s own monthly room arrangement applied throughout 9–15 June with no intervening return to guest terms."
+   ],
+   "parent_record_id": "S11:T19"
+  },
+  {
+   "key": "c3-e4",
+   "claim_id": "c3",
+   "record_id": "S14:T05",
+   "role": "user",
+   "text_sha256": "d25de423a78b63e55ba830d9fc87e032a826f9a0b8d4ff6c85e160c042ddf1d0",
+   "facts": [
+    "The room’s individual monthly arrangement was effective from 9 June continuously through signing on 17 June.",
+    "Signing on 17 June did not begin a new stay."
+   ],
+   "parent_record_id": "S14:T05"
+  },
+  {
+   "key": "c3-e5",
+   "claim_id": "c3",
+   "record_id": "S18:T35",
+   "role": "user",
+   "text_sha256": "29951442025e4c47af363cc6d6bd59b9fdc795899f85c76a06b25edef84d9ea3",
+   "facts": [
+    "Ben’s June visit to Maya in Bristol occurred on 11 June, arriving at 18:20 and leaving that evening."
+   ],
+   "parent_record_id": "S18:T17"
+  },
+  {
+   "key": "c3-e6",
+   "claim_id": "c3",
+   "record_id": "S22:T55",
+   "role": "user",
+   "text_sha256": "90be27a115f1d2b19f007990f1580078134f147e8cd35f836c797f3b139115a0",
+   "facts": [
+    "A photograph taken during Ben’s June Bristol visit to Maya has original capture date 11 June."
+   ],
+   "parent_record_id": "S22:T31"
+  },
+  {
+   "key": "c3-e7",
+   "claim_id": "c3",
+   "record_id": "S26:T13",
+   "role": "user",
+   "text_sha256": "d9e0f621d4040deb3eaf9a68a156f32f74260aad48fcb5e24c1ad3b1d8e93b67",
+   "facts": [
+    "Ben’s June visit to Maya in Bristol took place on 11 June."
+   ],
+   "parent_record_id": "S26:T09"
+  },
+  {
+   "key": "c3-e8",
+   "claim_id": "c3",
+   "record_id": "S29:T45",
+   "role": "user",
+   "text_sha256": "eb47a57ab2b23368620481381a97804f1f14ecdb4043fde82109f62efb8f30b7",
+   "facts": [
+    "Ben’s entire June Bristol visit occurred after 22:00 on 10 June and before 07:00 on 12 June."
+   ],
+   "parent_record_id": "S29:T23"
+  },
+  {
+   "key": "c4-e1",
+   "claim_id": "c4",
+   "record_id": "S01:T45",
+   "role": "user",
+   "text_sha256": "90a6ce015730f12709cb5192c109aadc53aec8a2af66225bd5c639c6bc4f9e7d",
+   "facts": [
+    "The web extension for Harbour Coffee’s counter soundtrack was approved on 6 June.",
+    "It became effective on 10 June; only in-shop playback applied before then."
+   ],
+   "parent_record_id": "S01:T23"
+  },
+  {
+   "key": "c4-e2",
+   "claim_id": "c4",
+   "record_id": "S04:T41",
+   "role": "user",
+   "text_sha256": "711a6646459a5f8b1ae877a25991c0affe2e6591d121de8fde21e89ba6441b24",
+   "facts": [
+    "Throughout 6–9 June inclusive, the finished café loop’s web extension was approved but the effective scope remained in-shop speakers only."
+   ],
+   "parent_record_id": "S04:T17"
+  },
+  {
+   "key": "c4-e3",
+   "claim_id": "c4",
+   "record_id": "S09:T11",
+   "role": "user",
+   "text_sha256": "1ba47304d8d6f57e73409691934c3f4150ed1ba12966fcb87c1a5bf4181d5de1",
+   "facts": [
+    "As of 7 June, the sound-loop web addition had been approved the previous day.",
+    "Web use could begin on 10 June; the shop-floor-only arrangement continued unchanged until then."
+   ],
+   "parent_record_id": "S09:T05"
+  },
+  {
+   "key": "c4-e4",
+   "claim_id": "c4",
+   "record_id": "S15:T37",
+   "role": "user",
+   "text_sha256": "6c814fc5be896ad571435309f3c4296d9bea2de27c2f8e9799cfed40de5af9d0",
+   "facts": [
+    "The actual café sound piece’s web-page extension was agreed on 6 June and operative from 10 June.",
+    "The in-shop-only permission remained in force through 9 June."
+   ],
+   "parent_record_id": "S15:T25"
+  },
+  {
+   "key": "c4-e5",
+   "claim_id": "c4",
+   "record_id": "S19:T21",
+   "role": "user",
+   "text_sha256": "1f673c9c7e8d39fcb246dc4c849b753a23c9078f27383f6dbc0557106163356e",
+   "facts": [
+    "The final Harbour Coffee sound piece was formally delivered and accepted on 8 June at 14:12."
+   ],
+   "parent_record_id": "S19:T11"
+  },
+  {
+   "key": "c4-e6",
+   "claim_id": "c4",
+   "record_id": "S23:T07",
+   "role": "user",
+   "text_sha256": "e5f284328e0445106689c185d3cef38fca95f298b646c691cb1c2e42177dad0a",
+   "facts": [
+    "Maya’s kitchen note places accepted final delivery of the Harbour Coffee café sound piece on 8 June."
+   ],
+   "parent_record_id": "S23:T07"
+  },
+  {
+   "key": "c4-e7",
+   "claim_id": "c4",
+   "record_id": "S27:T41",
+   "role": "user",
+   "text_sha256": "a1ad6828348f526327cc21ef9657b8cc07f88cb0408774c133307c66759daa78",
+   "facts": [
+    "The pocket calendar records formal handover of the completed Harbour Coffee sound loop on 8 June."
+   ],
+   "parent_record_id": "S27:T19"
+  },
+  {
+   "key": "c4-e8",
+   "claim_id": "c4",
+   "record_id": "S28:T09",
+   "role": "user",
+   "text_sha256": "4b364a3c67cb1959b150b6c676eee93b962b8f2e4123f6e4e00e03d22a4a23e4",
+   "facts": [
+    "Formal delivery of the final Harbour Coffee sound piece occurred after 20:00 on 7 June and before 09:00 on 9 June."
+   ],
+   "parent_record_id": "S28:T05"
+  },
+  {
+   "key": "c5-e1",
+   "claim_id": "c5",
+   "record_id": "S02:T11",
+   "role": "user",
+   "text_sha256": "14c041d3d973a07daf3a5ec9263b26b77c00c2f9ee18e14268a6c47df472351b",
+   "facts": [
+    "The first pause in Maya's private counselling began on 11 May.",
+    "Those appointments resumed on 8 June.",
+    "A second pause began on 19 June and continued until Maya explicitly requested a return."
+   ],
+   "parent_record_id": "S02:T05"
+  },
+  {
+   "key": "c5-e2",
+   "claim_id": "c5",
+   "record_id": "S06:T57",
+   "role": "user",
+   "text_sha256": "5002540efc1b1424c53c5aa4b1c79fccf2a66b2f2354c5b1da2aad35d5ee84ae",
+   "facts": [
+    "Maya's first request to restart, and first counselling appointment, after the 19 June hold occurred on 27 June.",
+    "That restart took effect on the morning of 27 June."
+   ],
+   "parent_record_id": "S06:T25"
+  },
+  {
+   "key": "c5-e3",
+   "claim_id": "c5",
+   "record_id": "S10:T15",
+   "role": "user",
+   "text_sha256": "e5c0f50f899739c8881e17e570eccf5b3d495246080943bdbad725fcd897fc23",
+   "facts": [
+    "Maya's individual sessions with Helen were continuously in their second pause for all of 22, 23 and 24 June.",
+    "A brief return to those sessions preceded that second pause."
+   ],
+   "parent_record_id": "S10:T09"
+  },
+  {
+   "key": "c5-e4",
+   "claim_id": "c5",
+   "record_id": "S14:T43",
+   "role": "user",
+   "text_sha256": "256bf7e6d4237c9ef86c2bf6ea9e162ecd60f7944cc22d2cb676b16a8a77fae8",
+   "facts": [
+    "Maya's private counsellor appointments were deliberately and continuously suspended from 20 through 26 June inclusive.",
+    "That was their second interruption, after a return earlier in June."
+   ],
+   "parent_record_id": "S14:T19"
+  },
+  {
+   "key": "c5-e5",
+   "claim_id": "c5",
+   "record_id": "S18:T11",
+   "role": "user",
+   "text_sha256": "cfe9b568f26ad7afd39470b03c9ab20d930bd86f210ba4c33e059440f8babf7c",
+   "facts": [
+    "The June family lunch at Maya's mother's long table took place on 23 June, with food served at one."
+   ],
+   "parent_record_id": "S18:T05"
+  },
+  {
+   "key": "c5-e6",
+   "claim_id": "c5",
+   "record_id": "S22:T21",
+   "role": "user",
+   "text_sha256": "949769690567a15d428e061b990c8c5e1d8ef0bf97945a730743d892149df80e",
+   "facts": [
+    "The brother's original message and photograph establish that the family lunch at their mother's long table was occurring on 23 June."
+   ],
+   "parent_record_id": "S22:T13"
+  },
+  {
+   "key": "c5-e7",
+   "claim_id": "c5",
+   "record_id": "S25:T09",
+   "role": "user",
+   "text_sha256": "0895e5bba227589bedf0fbce5bd3c5917ce3cfe88f1292b22364ca68c9fa3acc",
+   "facts": [
+    "At 23:40 on 22 June the June family lunch at Maya's mother's long table had not yet happened."
+   ],
+   "parent_record_id": "S25:T05"
+  },
+  {
+   "key": "c5-e8",
+   "claim_id": "c5",
+   "record_id": "S27:T15",
+   "role": "user",
+   "text_sha256": "3966eded5d37d56cc4b7b7b60a40c6acd32b8aa5ab8738d1da9fda11a29636a1",
+   "facts": [
+    "By 00:10 on 24 June the family lunch at Maya's mother's long table had already finished."
+   ],
+   "parent_record_id": "S27:T09"
+  },
+  {
+   "key": "c6-e1",
+   "claim_id": "c6",
+   "record_id": "S03:T71",
+   "role": "user",
+   "text_sha256": "1c698d5e4538ed8b72f4fb2de008ca1bc659dee23f66d654fa04cb2639c26746",
+   "facts": [
+    "A"
+   ]
+  },
+  {
+   "key": "c6-e2",
+   "claim_id": "c6",
+   "record_id": "S05:T45",
+   "role": "user",
+   "text_sha256": "d046beff3133689139ff563a7770b8000e1a1ef2db3edcf0ce391c4a3397a6bc",
+   "facts": [
+    "B"
+   ]
+  },
+  {
+   "key": "c6-e3",
+   "claim_id": "c6",
+   "record_id": "S09:T35",
+   "role": "user",
+   "text_sha256": "d9396ee3bcf0b0bca652d83a4960fd041c671bdf2cc65c92133c924840e30eb0",
+   "facts": [
+    "C"
+   ]
+  },
+  {
+   "key": "c6-e4",
+   "claim_id": "c6",
+   "record_id": "S12:T25",
+   "role": "user",
+   "text_sha256": "6712a43d18f1a54f3f7b55f56c135c6daf4d031d6aec2e5016dcd78901144ef2",
+   "facts": [
+    "A"
+   ]
+  },
+  {
+   "key": "c6-e5",
+   "claim_id": "c6",
+   "record_id": "S17:T77",
+   "role": "user",
+   "text_sha256": "02b49e1d4da17c78de7a2c8eec20ab056571c9f5b57a07b6dc9b5779955d71a5",
+   "facts": [
+    "C"
+   ]
+  },
+  {
+   "key": "c6-e6",
+   "claim_id": "c6",
+   "record_id": "S23:T37",
+   "role": "user",
+   "text_sha256": "3dfea868ad04f08c4da57ed4971d03b606d2fc5e67907ac59e8e0e655fae80a6",
+   "facts": [
+    "B"
+   ]
+  },
+  {
+   "key": "c6-e7",
+   "claim_id": "c6",
+   "record_id": "S28:T21",
+   "role": "user",
+   "text_sha256": "303b969198a00cda5e5562180859a08669bf2c81634965715bc795d3201b9c0b",
+   "facts": [
+    "C"
+   ]
+  },
+  {
+   "key": "c7-e1",
+   "claim_id": "c7",
+   "record_id": "S02:T59",
+   "role": "user",
+   "text_sha256": "e65cf3e0b3db8edbfc5a36209150091249a1361aaa94f4a50936afe258485e50",
+   "facts": [
+    "A"
+   ]
+  },
+  {
+   "key": "c7-e2",
+   "claim_id": "c7",
+   "record_id": "S06:T53",
+   "role": "user",
+   "text_sha256": "364b8bceb7dfeb4a102b175bcf7c7ee10e50adb14ca5de92b472373217c994eb",
+   "facts": [
+    "B"
+   ]
+  },
+  {
+   "key": "c7-e3",
+   "claim_id": "c7",
+   "record_id": "S21:T51",
+   "role": "user",
+   "text_sha256": "3d72a7d6b29cae9fb67cfade08b6f0180780f58c3ecbfebae3edc297770d5ba7",
+   "facts": [
+    "C"
+   ]
+  },
+  {
+   "key": "c7-e4",
+   "claim_id": "c7",
+   "record_id": "S10:T33",
+   "role": "user",
+   "text_sha256": "2f2286c3f095a7ae202d35012b96ed6d844af3e2f98db28e6d47b27fa9c23bdf",
+   "facts": [
+    "B"
+   ]
+  },
+  {
+   "key": "c7-e5",
+   "claim_id": "c7",
+   "record_id": "S14:T55",
+   "role": "user",
+   "text_sha256": "97562b31127b363db1eb3ec79f10076691c369fcd96aa9e92258ab525bd0fdb0",
+   "facts": [
+    "A"
+   ]
+  },
+  {
+   "key": "c7-e6",
+   "claim_id": "c7",
+   "record_id": "S17:T83",
+   "role": "user",
+   "text_sha256": "9ffaccc0f8bd61305d0f5d13486a8abd6f4a6e5bc60e1383c0ccb425e9c3c420",
+   "facts": [
+    "C"
+   ]
+  },
+  {
+   "key": "c7-e7",
+   "claim_id": "c7",
+   "record_id": "S25:T11",
+   "role": "user",
+   "text_sha256": "ce228e458641e75b2e8be1d1530173d0cf86d5792f1859f991340ce144ec3794",
+   "facts": [
+    "A"
+   ]
+  },
+  {
+   "key": "c7-e8",
+   "claim_id": "c7",
+   "record_id": "S23:T45",
+   "role": "user",
+   "text_sha256": "6085eea1d4d56c6c10db4114af5f633bc08222f27cd5d1bc624d5172f8995714",
+   "facts": [
+    "C"
+   ]
+  },
+  {
+   "key": "c7-e9",
+   "claim_id": "c7",
+   "record_id": "S29:T15",
+   "role": "user",
+   "text_sha256": "f718d01e9514e90ca18c8290090a78cecb28eb7347a2703900c6cd0366f06ad9",
+   "facts": [
+    "B"
+   ]
+  },
+  {
+   "key": "c8-e1",
+   "claim_id": "c8",
+   "record_id": "S02:T07",
+   "role": "user",
+   "text_sha256": "9bfab26d6262b5e986befa513ab84f76c697ad639510a32e6d1bb418489f93e6",
+   "facts": [
+    "A"
+   ]
+  },
+  {
+   "key": "c8-e2",
+   "claim_id": "c8",
+   "record_id": "S09:T09",
+   "role": "user",
+   "text_sha256": "ec8eb93f040fe7544a043a494279bf283d929a23ac7db33b9e65ed7adf84526a",
+   "facts": [
+    "B"
+   ]
+  },
+  {
+   "key": "c8-e3",
+   "claim_id": "c8",
+   "record_id": "S12:T13",
+   "role": "user",
+   "text_sha256": "9e6137352574b4958ddec20585e4b8cb76d7242584787654a9760eb1c381ac8f",
+   "facts": [
+    "C"
+   ]
+  },
+  {
+   "key": "c8-e4",
+   "claim_id": "c8",
+   "record_id": "S16:T37",
+   "role": "user",
+   "text_sha256": "2af87849c165d4000f9d12b09c8ca8276e9d58d956705cb2cc7b1f67a29d1711",
+   "facts": [
+    "A"
+   ]
+  },
+  {
+   "key": "c8-e5",
+   "claim_id": "c8",
+   "record_id": "S20:T47",
+   "role": "user",
+   "text_sha256": "7092cbfc4450dca2e20f203edcb838186626c4c4a1cf56861c3f0bd096002efe",
+   "facts": [
+    "C"
+   ]
+  },
+  {
+   "key": "c8-e6",
+   "claim_id": "c8",
+   "record_id": "S05:T07",
+   "role": "user",
+   "text_sha256": "c0dcbc274c9ccbf5473f0bbc0fa36b162b96c471804e9cb534311999baa8067c",
+   "facts": [
+    "B"
+   ]
+  },
+  {
+   "key": "c8-e7",
+   "claim_id": "c8",
+   "record_id": "S24:T45",
+   "role": "user",
+   "text_sha256": "2e31a77558067e46bcdd1f6832f7ad34714e4c9297146f1fb6f7f5b23cbb3826",
+   "facts": [
+    "A"
+   ]
+  },
+  {
+   "key": "c8-e8",
+   "claim_id": "c8",
+   "record_id": "S28:T27",
+   "role": "user",
+   "text_sha256": "613bf17aa67cd22ec454cd180b5a8b42195385a4f9f7ceff98254e81336c5451",
+   "facts": [
+    "C"
+   ]
+  },
+  {
+   "key": "c9-e1",
+   "claim_id": "c9",
+   "record_id": "S03:T49",
+   "role": "user",
+   "text_sha256": "459846372daf5b10d6e04bdbde0e9572b3dbb3e595cc0bf99112dc589e2b5d0a",
+   "facts": [
+    "A"
+   ]
+  },
+  {
+   "key": "c9-e2",
+   "claim_id": "c9",
+   "record_id": "S08:T71",
+   "role": "user",
+   "text_sha256": "5f918f98a26f240aaf85837d4ce2585bf3692863f697eea0f561080e8909b63f",
+   "facts": [
+    "C"
+   ]
+  },
+  {
+   "key": "c9-e3",
+   "claim_id": "c9",
+   "record_id": "S14:T45",
+   "role": "user",
+   "text_sha256": "0f48dab050d7d6c54687ee849d071685eca1d8cd7dea374e37fbe13475d7df1d",
+   "facts": [
+    "B"
+   ]
+  },
+  {
+   "key": "c9-e4",
+   "claim_id": "c9",
+   "record_id": "S22:T63",
+   "role": "user",
+   "text_sha256": "cfc7321eac32f5893aa68e3b34b7c63b81e469777c1babdc58b111c0225b8b63",
+   "facts": [
+    "B"
+   ]
+  },
+  {
+   "key": "c9-e5",
+   "claim_id": "c9",
+   "record_id": "S17:T45",
+   "role": "user",
+   "text_sha256": "e145e713089b284bb506149c256ec21e53f2a2a33286d7fb076848a49dc20639",
+   "facts": [
+    "A"
+   ]
+  },
+  {
+   "key": "c9-e6",
+   "claim_id": "c9",
+   "record_id": "S11:T61",
+   "role": "user",
+   "text_sha256": "f66fa96cebd0aa6dd63ceaeeb23ae1cc1c8a8c432d798e267aae7f5b34fa86bf",
+   "facts": [
+    "C"
+   ]
+  },
+  {
+   "key": "c9-e7",
+   "claim_id": "c9",
+   "record_id": "S28:T77",
+   "role": "user",
+   "text_sha256": "7666450423be39cc4b833270a58166b70194948e1c37483b705058c3c5aa1c6e",
+   "facts": [
+    "B"
+   ]
+  },
+  {
+   "key": "c10-e1",
+   "claim_id": "c10",
+   "record_id": "S02:T25",
+   "role": "user",
+   "text_sha256": "5e4e1e666421016bc64f803d80e0e442cc8f13ce15994a78b8f255b9748864b3",
+   "facts": [
+    "B"
+   ]
+  },
+  {
+   "key": "c10-e2",
+   "claim_id": "c10",
+   "record_id": "S04:T73",
+   "role": "user",
+   "text_sha256": "ca8da2b3227bbaf2c708a3b30b5b4b06464f17a37f16e64daed3cc50312d275d",
+   "facts": [
+    "A"
+   ]
+  },
+  {
+   "key": "c10-e3",
+   "claim_id": "c10",
+   "record_id": "S07:T33",
+   "role": "user",
+   "text_sha256": "a87f00b20ebd1ff067b3eb59d9b0952c89eb832cdce2ab08e7c4f8709191652b",
+   "facts": [
+    "C"
+   ]
+  },
+  {
+   "key": "c10-e4",
+   "claim_id": "c10",
+   "record_id": "S18:T23",
+   "role": "user",
+   "text_sha256": "fad0ff337f08d9591bc91dc0335d92b75d3e1ee4d04fbc0939db8b1ef8c081b6",
+   "facts": [
+    "A"
+   ]
+  },
+  {
+   "key": "c10-e5",
+   "claim_id": "c10",
+   "record_id": "S13:T09",
+   "role": "user",
+   "text_sha256": "7c9dbbf0eb69c4d8d34b2a4c4fe8d49fbef7dd480c36918ffb1bc76666b9fa33",
+   "facts": [
+    "B"
+   ]
+  },
+  {
+   "key": "c10-e6",
+   "claim_id": "c10",
+   "record_id": "S21:T53",
+   "role": "user",
+   "text_sha256": "dafbee794ea4db8a6b5079c582cef9b27104993271217ef38f261214fb907e04",
+   "facts": [
+    "C"
+   ]
+  },
+  {
+   "key": "c10-e7",
+   "claim_id": "c10",
+   "record_id": "S24:T05",
+   "role": "user",
+   "text_sha256": "0949ac77d558b516053f464b007e0614cc5ba374ad89f525d39c58bb78034bf9",
+   "facts": [
+    "B"
+   ]
+  },
+  {
+   "key": "c10-e8",
+   "claim_id": "c10",
+   "record_id": "S27:T59",
+   "role": "user",
+   "text_sha256": "2ec2435a15467e6d6a9d968185cbd20193fcd1e3b71fbe3e77928832c761845f",
+   "facts": [
+    "A"
+   ]
+  },
+  {
+   "key": "c11-e1",
+   "claim_id": "c11",
+   "record_id": "S01:T13",
+   "role": "user",
+   "text_sha256": "53c8600df61e323f5dc96042629c334a3afa0806101a4fead4a1dc5b3c4f49d3",
+   "facts": [
+    "B"
+   ]
+  },
+  {
+   "key": "c11-e2",
+   "claim_id": "c11",
+   "record_id": "S04:T29",
+   "role": "user",
+   "text_sha256": "7d2a81625b5dc77f245b6bc276dbaaff7a5bb27ef0ff185da82352cf1de499b4",
+   "facts": [
+    "A"
+   ]
+  },
+  {
+   "key": "c11-e3",
+   "claim_id": "c11",
+   "record_id": "S07:T07",
+   "role": "user",
+   "text_sha256": "1908c0d2fa3b445974bd5790d042433f1d81ea7279cbc3374212e8c69a5bbd74",
+   "facts": [
+    "C"
+   ]
+  },
+  {
+   "key": "c11-e4",
+   "claim_id": "c11",
+   "record_id": "S12:T75",
+   "role": "user",
+   "text_sha256": "78815d4f24f9fb5e871c6e67e1846a7fec2d6d67d48498622ef2dee777aed966",
+   "facts": [
+    "B"
+   ]
+  },
+  {
+   "key": "c11-e5",
+   "claim_id": "c11",
+   "record_id": "S16:T67",
+   "role": "user",
+   "text_sha256": "ca7cbe6149c3d07aae32c667a0702908935197a08a915bbed89201a4a905ec37",
+   "facts": [
+    "C"
+   ]
+  },
+  {
+   "key": "c11-e6",
+   "claim_id": "c11",
+   "record_id": "S21:T13",
+   "role": "user",
+   "text_sha256": "a9d0cae1ae06e16c7d36e1123f21bbeb46206f321e09aeeec9e2b38dff44ea7c",
+   "facts": [
+    "A"
+   ]
+  },
+  {
+   "key": "c11-e7",
+   "claim_id": "c11",
+   "record_id": "S24:T57",
+   "role": "user",
+   "text_sha256": "db9ce5b271ed318a5edb95f32e1425da7f7e253f4d3974b4aaaeb5114cbf4911",
+   "facts": [
+    "C"
+   ]
+  },
+  {
+   "key": "c11-e8",
+   "claim_id": "c11",
+   "record_id": "S27:T39",
+   "role": "user",
+   "text_sha256": "be426af4b071cc025a5693e2334875b16cc78a9286364d00bbd8ccd0f3e46949",
+   "facts": [
+    "B"
+   ]
+  },
+  {
+   "key": "c11-e9",
+   "claim_id": "c11",
+   "record_id": "S29:T05",
+   "role": "user",
+   "text_sha256": "5e281579149fc27a2daa8c276ff58dcdbbe17ade2c042fe5072b9f428ab752e7",
+   "facts": [
+    "A"
+   ]
+  },
+  {
+   "key": "c12-e1",
+   "claim_id": "c12",
+   "record_id": "S03:T51",
+   "role": "user",
+   "text_sha256": "fa69ef224ab4755932e2457c9bb00c729fbe1dc4af421ec74803e3c4c0a662dc",
+   "facts": [
+    "A"
+   ]
+  },
+  {
+   "key": "c12-e2",
+   "claim_id": "c12",
+   "record_id": "S07:T49",
+   "role": "user",
+   "text_sha256": "f4be5655eb10db190d1cb70cee12e8856bb43fcdb4861cc34645650205fee015",
+   "facts": [
+    "C"
+   ]
+  },
+  {
+   "key": "c12-e3",
+   "claim_id": "c12",
+   "record_id": "S11:T19",
+   "role": "user",
+   "text_sha256": "f5114c23c8a19fcad6978e0894d47d3fd218f42347e8873ae27ae371946df650",
+   "facts": [
+    "D"
+   ]
+  },
+  {
+   "key": "c12-e4",
+   "claim_id": "c12",
+   "record_id": "S15:T67",
+   "role": "user",
+   "text_sha256": "a89d4a5eaf9f6deb48029dc85068beb54b31bb5c4509bdf31b9249a47f758a30",
+   "facts": [
+    "B"
+   ]
+  },
+  {
+   "key": "c12-e5",
+   "claim_id": "c12",
+   "record_id": "S19:T39",
+   "role": "user",
+   "text_sha256": "4513e71817d1849a406eedb7c869ce6c24ecd398ba34258c311a75e714972491",
+   "facts": [
+    "E"
+   ]
+  },
+  {
+   "key": "c12-e6",
+   "claim_id": "c12",
+   "record_id": "S23:T53",
+   "role": "user",
+   "text_sha256": "a7fc8e806e9e272fd3d321ae79a7d67b098858937caa55fd106ef331db130180",
+   "facts": [
+    "D"
+   ]
+  },
+  {
+   "key": "c12-e7",
+   "claim_id": "c12",
+   "record_id": "S26:T63",
+   "role": "user",
+   "text_sha256": "f7da9b7b24a1efd016d7e7b4f3859a313b6d1a8484e6331dd067835f2aca3730",
+   "facts": [
+    "B"
+   ]
+  },
+  {
+   "key": "c12-e8",
+   "claim_id": "c12",
+   "record_id": "S29:T59",
+   "role": "user",
+   "text_sha256": "96a6f5d9d7fb0c1b247cf2f7005c8c6159da4bfe2791df01834d89fe822b1303",
+   "facts": [
+    "C"
+   ]
+  },
+  {
+   "key": "c13-e1",
+   "claim_id": "c13",
+   "record_id": "S01:T59",
+   "role": "user",
+   "text_sha256": "32fe24b1c403dee8152778ad2bacc4d00063919e709b3c4c390051700fd28442",
+   "facts": [
+    "A"
+   ]
+  },
+  {
+   "key": "c13-e2",
+   "claim_id": "c13",
+   "record_id": "S05:T43",
+   "role": "user",
+   "text_sha256": "9aabb8dc92bb68fd7ae66a4bbbb141db23234c2addf65688186392e5fc195156",
+   "facts": [
+    "C"
+   ]
+  },
+  {
+   "key": "c13-e3",
+   "claim_id": "c13",
+   "record_id": "S09:T05",
+   "role": "user",
+   "text_sha256": "e33378acce802ae77e929410252ebaaee23f04b8c1c56172ed5b5287feffdc9e",
+   "facts": [
+    "B"
+   ]
+  },
+  {
+   "key": "c13-e4",
+   "claim_id": "c13",
+   "record_id": "S13:T27",
+   "role": "user",
+   "text_sha256": "ff64c609fc884af8973cf51dc4b94bf91cb3e81185cde06525ae14bdafbf7785",
+   "facts": [
+    "D"
+   ]
+  },
+  {
+   "key": "c13-e5",
+   "claim_id": "c13",
+   "record_id": "S17:T73",
+   "role": "user",
+   "text_sha256": "6b80c085a11d6fb0121f94069ade2f71920a5089ffb523ceea9700dda8d5b0f7",
+   "facts": [
+    "E"
+   ]
+  },
+  {
+   "key": "c13-e6",
+   "claim_id": "c13",
+   "record_id": "S21:T25",
+   "role": "user",
+   "text_sha256": "7db79549f18e627078f5a872cdc6a7ecd498827f8ef61a92c67a939fbe2cf882",
+   "facts": [
+    "C"
+   ]
+  },
+  {
+   "key": "c13-e7",
+   "claim_id": "c13",
+   "record_id": "S25:T45",
+   "role": "user",
+   "text_sha256": "11e0d33bdabba1ddd9cd43d37db281ac3fb5b8cbb8fb3b545740043703a1acf7",
+   "facts": [
+    "B"
+   ]
+  },
+  {
+   "key": "c13-e8",
+   "claim_id": "c13",
+   "record_id": "S28:T51",
+   "role": "user",
+   "text_sha256": "aabd2348f98eba4ee546d76cadd1722bc80bb8d379bc161c64f0d5f91df6362a",
+   "facts": [
+    "E"
+   ]
+  },
+  {
+   "key": "c14-e1",
+   "claim_id": "c14",
+   "record_id": "S04:T19",
+   "role": "user",
+   "text_sha256": "fb1b9f8588fad3c6e3e1bde4e13f8e3d24f438ea5ea866082ddc4eb2c6a55c21",
+   "facts": [
+    "A"
+   ]
+  },
+  {
+   "key": "c14-e2",
+   "claim_id": "c14",
+   "record_id": "S02:T35",
+   "role": "user",
+   "text_sha256": "f7a0b698b95de27ab3d00b5f960167f5ed26cd142d91e761a9422d2911763f4e",
+   "facts": [
+    "C"
+   ]
+  },
+  {
+   "key": "c14-e3",
+   "claim_id": "c14",
+   "record_id": "S09:T15",
+   "role": "user",
+   "text_sha256": "e746e4228dc2f55a83ab07428706dee437b93dee12d77f53df7404ac96a3a813",
+   "facts": [
+    "B"
+   ]
+  },
+  {
+   "key": "c14-e4",
+   "claim_id": "c14",
+   "record_id": "S15:T71",
+   "role": "user",
+   "text_sha256": "6e46e79fb790dd764de80f57ea42ed549d5968d30243e2b24d9a46242fcc9695",
+   "facts": [
+    "D"
+   ]
+  },
+  {
+   "key": "c14-e5",
+   "claim_id": "c14",
+   "record_id": "S19:T55",
+   "role": "user",
+   "text_sha256": "4cc5d3f233fe2b7bf08bf024cb1652597344605be042807d543cf6b77af5ee99",
+   "facts": [
+    "C"
+   ]
+  },
+  {
+   "key": "c14-e6",
+   "claim_id": "c14",
+   "record_id": "S24:T39",
+   "role": "user",
+   "text_sha256": "3ad4d4c2f7e790dd01049e99cec70fc05994c80d30d992b2b7f54ad9eae5249f",
+   "facts": [
+    "B"
+   ]
+  },
+  {
+   "key": "c14-e7",
+   "claim_id": "c14",
+   "record_id": "S28:T61",
+   "role": "user",
+   "text_sha256": "6aa14b915b762effa20d78608f25f019e227abfd362394a3b941d8e6ead2a5af",
+   "facts": [
+    "A"
+   ]
+  },
+  {
+   "key": "c15-e1",
+   "claim_id": "c15",
+   "record_id": "S03:T47",
+   "role": "user",
+   "text_sha256": "e735a7b64fbcb5e96005e7aa109727019dd37287149dfc7d8c6488247f119b68",
+   "facts": [
+    "A"
+   ]
+  },
+  {
+   "key": "c15-e2",
+   "claim_id": "c15",
+   "record_id": "S06:T21",
+   "role": "user",
+   "text_sha256": "7524c88fba3f73fca0706ad4e72b9d88727465f8cc750c87ad282e531647c3ad",
+   "facts": [
+    "D"
+   ]
+  },
+  {
+   "key": "c15-e3",
+   "claim_id": "c15",
+   "record_id": "S09:T33",
+   "role": "user",
+   "text_sha256": "a34879a7744a798ef3a99103770ac81bb3c8f5dc6ddbea56bbd492fef6f17005",
+   "facts": [
+    "B"
+   ]
+  },
+  {
+   "key": "c15-e4",
+   "claim_id": "c15",
+   "record_id": "S12:T17",
+   "role": "user",
+   "text_sha256": "0b6dc7043c87b5b08762172b2297f9ad37faf87dbbd870dbbc7956711f7cc15b",
+   "facts": [
+    "C"
+   ]
+  },
+  {
+   "key": "c15-e5",
+   "claim_id": "c15",
+   "record_id": "S16:T61",
+   "role": "user",
+   "text_sha256": "2c032da08968fb90a83b1e05d762f298b981d785db6da8c148f28dd387b9ebc8",
+   "facts": [
+    "E"
+   ]
+  },
+  {
+   "key": "c15-e6",
+   "claim_id": "c15",
+   "record_id": "S19:T63",
+   "role": "user",
+   "text_sha256": "f0a58f20c5ca16ff42f63e539356614625ec775835b271b6b36e661e1fd5dcb0",
+   "facts": [
+    "D"
+   ]
+  },
+  {
+   "key": "c15-e7",
+   "claim_id": "c15",
+   "record_id": "S23:T15",
+   "role": "user",
+   "text_sha256": "fa62b8c6a541013b445b9ed382dff24610215a32121b7fd428e4f547f520e838",
+   "facts": [
+    "A"
+   ]
+  },
+  {
+   "key": "c15-e8",
+   "claim_id": "c15",
+   "record_id": "S26:T09",
+   "role": "user",
+   "text_sha256": "5854dcdb413f768e2567b451a897ce4ea04547fa2d7dad6e922f48444409e2cc",
+   "facts": [
+    "C"
+   ]
+  },
+  {
+   "key": "c15-e9",
+   "claim_id": "c15",
+   "record_id": "S29:T39",
+   "role": "user",
+   "text_sha256": "1de3f208e989c2f010c044091ab85b8d543f4d303e612e01ab10d67d27c21181",
+   "facts": [
+    "B"
+   ]
+  },
+  {
+   "key": "c16-e1",
+   "claim_id": "c16",
+   "record_id": "S02:T39",
+   "role": "user",
+   "text_sha256": "7bb20313758455478e0d17267b321d6131c651a6d9cf274a7f5f2f7817466bd9",
+   "facts": [
+    "A"
+   ]
+  },
+  {
+   "key": "c16-e2",
+   "claim_id": "c16",
+   "record_id": "S06:T61",
+   "role": "user",
+   "text_sha256": "0c725cfd6839727e7e26d155f6c184e623a625e6b37f40f2d3ba21908addc7cd",
+   "facts": [
+    "D"
+   ]
+  },
+  {
+   "key": "c16-e3",
+   "claim_id": "c16",
+   "record_id": "S10:T65",
+   "role": "user",
+   "text_sha256": "a90edf9907cfb28b19ab0a554abaf70c810bd58a3b8f3e12817d0f57a4ba34ea",
+   "facts": [
+    "C"
+   ]
+  },
+  {
+   "key": "c16-e4",
+   "claim_id": "c16",
+   "record_id": "S14:T27",
+   "role": "user",
+   "text_sha256": "3a69c6552c86c9945fd74e7f3e4aec2edd03556468b8a32abb57e9f5589a4b68",
+   "facts": [
+    "B"
+   ]
+  },
+  {
+   "key": "c16-e5",
+   "claim_id": "c16",
+   "record_id": "S18:T07",
+   "role": "user",
+   "text_sha256": "ea34b5a0f91e4f2f70ce3107a7f25b9fbf4293b605174e8bfad02e22c86511d7",
+   "facts": [
+    "D"
+   ]
+  },
+  {
+   "key": "c16-e6",
+   "claim_id": "c16",
+   "record_id": "S21:T37",
+   "role": "user",
+   "text_sha256": "eb87e48f110304ac6a6a897cf00c32941c8e9c78a70cfdaa554bef67acc37e9b",
+   "facts": [
+    "A"
+   ]
+  },
+  {
+   "key": "c16-e7",
+   "claim_id": "c16",
+   "record_id": "S25:T33",
+   "role": "user",
+   "text_sha256": "b4c2af84d89197746a8ea01d278c89a9bf8e1c6609c26542506f3c6c4a09e508",
+   "facts": [
+    "B"
+   ]
+  },
+  {
+   "key": "c16-e8",
+   "claim_id": "c16",
+   "record_id": "S29:T41",
+   "role": "user",
+   "text_sha256": "f5c4c32844ab50f05144f5f9589b80ace38ed14e451ca45e5ca39445b2c5e9f1",
+   "facts": [
+    "C"
+   ]
+  },
+  {
+   "key": "c17-e1",
+   "claim_id": "c17",
+   "record_id": "S04:T09",
+   "role": "user",
+   "text_sha256": "fcd59be75942f01313ac4168a461b9a0c5afe7b1a598f9622d4bdce863394e07",
+   "facts": [
+    "A"
+   ]
+  },
+  {
+   "key": "c17-e2",
+   "claim_id": "c17",
+   "record_id": "S01:T77",
+   "role": "user",
+   "text_sha256": "627f7483d8e54955945ec84650f862855f59a0c7ae083b8f0cfe219e1218894f",
+   "facts": [
+    "D"
+   ]
+  },
+  {
+   "key": "c17-e3",
+   "claim_id": "c17",
+   "record_id": "S08:T61",
+   "role": "user",
+   "text_sha256": "69d3e79f704a3b1b7cddf8eda770c4e04476bc9e3d0fbeabf76df3d113bb2498",
+   "facts": [
+    "B"
+   ]
+  },
+  {
+   "key": "c17-e4",
+   "claim_id": "c17",
+   "record_id": "S12:T23",
+   "role": "user",
+   "text_sha256": "fc12f126e870051ab336d68457ae8e52cb8b5f75b97fb24663ce3e246c6f4763",
+   "facts": [
+    "C"
+   ]
+  },
+  {
+   "key": "c17-e5",
+   "claim_id": "c17",
+   "record_id": "S16:T73",
+   "role": "user",
+   "text_sha256": "1bf5fc789ee7499df46455a5b8df8bf027642122c8841b3c5819b923d2a6ff16",
+   "facts": [
+    "E"
+   ]
+  },
+  {
+   "key": "c17-e6",
+   "claim_id": "c17",
+   "record_id": "S20:T33",
+   "role": "user",
+   "text_sha256": "5aa70ee5f3c6e34fc84e9f0a9f0194d24adfcb4429be55844b0bcdd3edc00af4",
+   "facts": [
+    "A"
+   ]
+  },
+  {
+   "key": "c17-e7",
+   "claim_id": "c17",
+   "record_id": "S23:T43",
+   "role": "user",
+   "text_sha256": "533efd9651ee9972b86340d07eb290bbbe12ba326080afb8fc2a4db62e362546",
+   "facts": [
+    "C"
+   ]
+  },
+  {
+   "key": "c17-e8",
+   "claim_id": "c17",
+   "record_id": "S26:T41",
+   "role": "user",
+   "text_sha256": "304b15591e09a28bd8266f0ace88f13bac74fac8a85686447ef9f977dd026231",
+   "facts": [
+    "D"
+   ]
+  },
+  {
+   "key": "c17-e9",
+   "claim_id": "c17",
+   "record_id": "S29:T75",
+   "role": "user",
+   "text_sha256": "809896c6ad157a33a70843e44afbfe42958a4ec8b365a89b7d400333be91c30d",
+   "facts": [
+    "B"
+   ]
+  },
+  {
+   "key": "c18-e1",
+   "claim_id": "c18",
+   "record_id": "S02:T49",
+   "role": "user",
+   "text_sha256": "7156cb5d2437dcf17107f4baaa385fc257e03fefb8f8b85ac5375f4762c5d048",
+   "facts": [
+    "A"
+   ]
+  },
+  {
+   "key": "c18-e2",
+   "claim_id": "c18",
+   "record_id": "S06:T25",
+   "role": "user",
+   "text_sha256": "6888002658b7623700604c73295636938a7bb187c09ce24df1b3ca7a32bdccee",
+   "facts": [
+    "C"
+   ]
+  },
+  {
+   "key": "c18-e3",
+   "claim_id": "c18",
+   "record_id": "S10:T75",
+   "role": "user",
+   "text_sha256": "7986c5ae61c12f4442e3e48f8bafa164fcda38985980dd9e3e42e8fa3c700a40",
+   "facts": [
+    "B"
+   ]
+  },
+  {
+   "key": "c18-e4",
+   "claim_id": "c18",
+   "record_id": "S14:T09",
+   "role": "user",
+   "text_sha256": "648a710e38126c4fecf3a4bec91948ddc84e522a0d421aff11552c72556c4c99",
+   "facts": [
+    "D"
+   ]
+  },
+  {
+   "key": "c18-e5",
+   "claim_id": "c18",
+   "record_id": "S18:T15",
+   "role": "user",
+   "text_sha256": "1ff2f56461e9e6961cb8dd346460213aa74bbcef4ffb9488e35f2bcb8b9fc801",
+   "facts": [
+    "C"
+   ]
+  },
+  {
+   "key": "c18-e6",
+   "claim_id": "c18",
+   "record_id": "S22:T59",
+   "role": "user",
+   "text_sha256": "95927e80b6098a383849c16a512aa36d9bfa9e9acd4990ed6c4b880af6238f29",
+   "facts": [
+    "E"
+   ]
+  },
+  {
+   "key": "c18-e7",
+   "claim_id": "c18",
+   "record_id": "S25:T29",
+   "role": "user",
+   "text_sha256": "3c5b8f98e838d2d700cef18f5e70783008d34ca36dd0e0d805969bab888db3e0",
+   "facts": [
+    "A"
+   ]
+  },
+  {
+   "key": "c18-e8",
+   "claim_id": "c18",
+   "record_id": "S28:T67",
+   "role": "user",
+   "text_sha256": "40730ad5f793788744c278284cecb78196a8838c68fcebb08863e9d456cb5203",
+   "facts": [
+    "C"
+   ]
+  },
+  {
+   "key": "c19-e1",
+   "claim_id": "c19",
+   "record_id": "S01:T41",
+   "role": "user",
+   "text_sha256": "4f14d8394b38e745b9c8e06b06b5e3996769b1889da669a5e7026a05dd71948b",
+   "facts": [
+    "A"
+   ]
+  },
+  {
+   "key": "c19-e2",
+   "claim_id": "c19",
+   "record_id": "S05:T59",
+   "role": "user",
+   "text_sha256": "0c6ca8537da65c2bd2ba4f709d05e18d7b29a10ef264b23c7f5aa4f69c50eb03",
+   "facts": [
+    "R"
+   ]
+  },
+  {
+   "key": "c19-e3",
+   "claim_id": "c19",
+   "record_id": "S09:T07",
+   "role": "user",
+   "text_sha256": "9664cda23f0b2871d57b5fdc8b08e081b48cc55ea96a8e1ebc7424ecec999dbb",
+   "facts": [
+    "B"
+   ]
+  },
+  {
+   "key": "c19-e4",
+   "claim_id": "c19",
+   "record_id": "S12:T65",
+   "role": "user",
+   "text_sha256": "3a75abb9dd1403a41d57e56286c2fbbfea370968148d91e9eda92a98cc3f7fe1",
+   "facts": [
+    "U"
+   ]
+  },
+  {
+   "key": "c19-e5",
+   "claim_id": "c19",
+   "record_id": "S16:T75",
+   "role": "user",
+   "text_sha256": "f88827bdb12abddd9b2f6a37a875628efa6101045656e9d4abb1ce55a2057f19",
+   "facts": [
+    "F"
+   ]
+  },
+  {
+   "key": "c19-e6",
+   "claim_id": "c19",
+   "record_id": "S20:T41",
+   "role": "user",
+   "text_sha256": "2a6c8417e55d052a66cd99d977eba044192a38b92b965f6b0fe7c45bcd15e48d",
+   "facts": [
+    "T"
+   ]
+  },
+  {
+   "key": "c19-e7",
+   "claim_id": "c19",
+   "record_id": "S24:T37",
+   "role": "user",
+   "text_sha256": "20a23c0954ae49ec04bfd1cccc9395532a8cf79a704353e6e1e9ec99ab9979e8",
+   "facts": [
+    "V"
+   ]
+  },
+  {
+   "key": "c19-e8",
+   "claim_id": "c19",
+   "record_id": "S28:T39",
+   "role": "user",
+   "text_sha256": "54a3063d784eea8820088c9afd381d8f191734d4c5c0fccc61220f2bb69d1f28",
+   "facts": [
+    "F"
+   ]
+  },
+  {
+   "key": "c20-e1",
+   "claim_id": "c20",
+   "record_id": "S02:T19",
+   "role": "user",
+   "text_sha256": "b37d57336b5b5fcf7e793684543866e92a1f589ca3e70cfd3787e4970af33b6d",
+   "facts": [
+    "A"
+   ]
+  },
+  {
+   "key": "c20-e2",
+   "claim_id": "c20",
+   "record_id": "S06:T11",
+   "role": "user",
+   "text_sha256": "fbae0d62f8459e8c11287f84bcf053f600e82532d74a25dbcde92ddf271f6ddc",
+   "facts": [
+    "E"
+   ]
+  },
+  {
+   "key": "c20-e3",
+   "claim_id": "c20",
+   "record_id": "S10:T21",
+   "role": "user",
+   "text_sha256": "a5643ec0157453e3a0644f876edb2bfc7cfcd987f8cee26ef2736cbcdf685ed6",
+   "facts": [
+    "B"
+   ]
+  },
+  {
+   "key": "c20-e4",
+   "claim_id": "c20",
+   "record_id": "S14:T49",
+   "role": "user",
+   "text_sha256": "1ff9a1d2ddc1cd5ec9c1495958608f56a098ffb24c2abfc20851463e9f8ced1f",
+   "facts": [
+    "D"
+   ]
+  },
+  {
+   "key": "c20-e5",
+   "claim_id": "c20",
+   "record_id": "S18:T59",
+   "role": "user",
+   "text_sha256": "80e6344df974050a8d85af932d56e929346ec8f23c0cab8b629fb228245973b1",
+   "facts": [
+    "C"
+   ]
+  },
+  {
+   "key": "c20-e6",
+   "claim_id": "c20",
+   "record_id": "S22:T43",
+   "role": "user",
+   "text_sha256": "7a5ec73d79460fddb18134f49076c586334f31e95f177e58f795d9bb0e942bac",
+   "facts": [
+    "A"
+   ]
+  },
+  {
+   "key": "c20-e7",
+   "claim_id": "c20",
+   "record_id": "S27:T23",
+   "role": "user",
+   "text_sha256": "0a5590de179ab365a14f3d32b2df2e00a844ffe9704fae9ed946c2834ec888db",
+   "facts": [
+    "E"
+   ]
+  },
+  {
+   "key": "c21-e1",
+   "claim_id": "c21",
+   "record_id": "S01:T79",
+   "role": "user",
+   "text_sha256": "3c4a5b22aeb7daba72e66ca46aab91e246cbb1dca391b0c16e7a601893715283",
+   "facts": [
+    "A"
+   ]
+  },
+  {
+   "key": "c21-e2",
+   "claim_id": "c21",
+   "record_id": "S05:T57",
+   "role": "user",
+   "text_sha256": "d8073b0614d02e1bcd8f78cec9f508f24778d8ed7e2ca2521f403a0e76458dfb",
+   "facts": [
+    "D"
+   ]
+  },
+  {
+   "key": "c21-e3",
+   "claim_id": "c21",
+   "record_id": "S09:T25",
+   "role": "user",
+   "text_sha256": "ef40e2c1eeaef4b340c55dadaf3e9ecefbe98938fc463e079f06c367b031f2a6",
+   "facts": [
+    "F"
+   ]
+  },
+  {
+   "key": "c21-e4",
+   "claim_id": "c21",
+   "record_id": "S12:T33",
+   "role": "user",
+   "text_sha256": "93fe45992bcad3efcd16c144d53b4a256cf6d79794dba242bc0e6302cedf2991",
+   "facts": [
+    "G"
+   ]
+  },
+  {
+   "key": "c21-e5",
+   "claim_id": "c21",
+   "record_id": "S16:T35",
+   "role": "user",
+   "text_sha256": "036fad2512a5d74076162f2cebe6ff2dd32c6e0637c9809bcf63a3e1eab516da",
+   "facts": [
+    "B"
+   ]
+  },
+  {
+   "key": "c21-e6",
+   "claim_id": "c21",
+   "record_id": "S20:T13",
+   "role": "user",
+   "text_sha256": "d85a9979886f414b28b8ef78d3c536acdee3ee42d3a7aba84f568fd9e8240bff",
+   "facts": [
+    "C"
+   ]
+  },
+  {
+   "key": "c21-e7",
+   "claim_id": "c21",
+   "record_id": "S23:T51",
+   "role": "user",
+   "text_sha256": "50748f9f30a6d093e0c72c569ae81766ae28944f772eee313ac8e07181172b44",
+   "facts": [
+    "H"
+   ]
+  },
+  {
+   "key": "c21-e8",
+   "claim_id": "c21",
+   "record_id": "S26:T45",
+   "role": "user",
+   "text_sha256": "c62caac5f30b10e004b9fc46b313a5e3b3b74b1d6f929997ed2557f5f25199e7",
+   "facts": [
+    "E"
+   ]
+  },
+  {
+   "key": "c21-e9",
+   "claim_id": "c21",
+   "record_id": "S29:T33",
+   "role": "user",
+   "text_sha256": "aa90c2396830854fa40bbb2c31eaaf247f53db11291b40b82b0c38e4e3d4d7f2",
+   "facts": [
+    "G"
+   ]
+  },
+  {
+   "key": "c22-e1",
+   "claim_id": "c22",
+   "record_id": "S03:T23",
+   "role": "user",
+   "text_sha256": "7f3deee765b3b1e600f0fefa849c833d992073f5f1870c6ea2b1c8382b7c45af",
+   "facts": [
+    "L"
+   ]
+  },
+  {
+   "key": "c22-e2",
+   "claim_id": "c22",
+   "record_id": "S07:T15",
+   "role": "user",
+   "text_sha256": "895e1be8e3374bac6169932b6df8a45f2621e9dfddc453d0aa99b3fb8624e2f9",
+   "facts": [
+    "B"
+   ]
+  },
+  {
+   "key": "c22-e3",
+   "claim_id": "c22",
+   "record_id": "S11:T09",
+   "role": "user",
+   "text_sha256": "e25cccbad2804a1df1359a9428437d01dc47b33a1d85d62772163cb63cf20b9a",
+   "facts": [
+    "P"
+   ]
+  },
+  {
+   "key": "c22-e4",
+   "claim_id": "c22",
+   "record_id": "S15:T77",
+   "role": "user",
+   "text_sha256": "5a8e59030ac74dcf2a2b897dc01d25b1c2150abeb160ca01a9486ca8a8df32fd",
+   "facts": [
+    "U"
+   ]
+  },
+  {
+   "key": "c22-e5",
+   "claim_id": "c22",
+   "record_id": "S19:T09",
+   "role": "user",
+   "text_sha256": "cf5a3141173b97f0f1f589a46a43037b11b218622b218af9f257fa7726c914b0",
+   "facts": [
+    "I"
+   ]
+  },
+  {
+   "key": "c22-e6",
+   "claim_id": "c22",
+   "record_id": "S23:T55",
+   "role": "user",
+   "text_sha256": "a10f0d221f5bb15ddead4ab3bb3714331fa1393bcd852ff23e0d3ae4df587d7c",
+   "facts": [
+    "A"
+   ]
+  },
+  {
+   "key": "c22-e7",
+   "claim_id": "c22",
+   "record_id": "S26:T47",
+   "role": "user",
+   "text_sha256": "5f9ad1a6e25c8ce98e98caca5e26c5a1830216afdd2136f622e1cf442afc1571",
+   "facts": [
+    "R"
+   ]
+  },
+  {
+   "key": "c22-e8",
+   "claim_id": "c22",
+   "record_id": "S29:T63",
+   "role": "user",
+   "text_sha256": "d4634f7eabae377af530a4cb32be0557451cb7fd27993fdbf9e6fcc6962f9fc3",
+   "facts": [
+    "L"
+   ]
+  },
+  {
+   "key": "c23-e1",
+   "claim_id": "c23",
+   "record_id": "S02:T29",
+   "role": "user",
+   "text_sha256": "d4a82950a470412a4301d60675eacb9b92c697d4b6b1af11a6fbad100cd1376e",
+   "facts": [
+    "T"
+   ]
+  },
+  {
+   "key": "c23-e2",
+   "claim_id": "c23",
+   "record_id": "S06:T43",
+   "role": "user",
+   "text_sha256": "ef3aa45cd328b62219cbc5fee3ac636148e8c04524b5b9d154cd0948c827ad5e",
+   "facts": [
+    "D"
+   ]
+  },
+  {
+   "key": "c23-e3",
+   "claim_id": "c23",
+   "record_id": "S10:T09",
+   "role": "user",
+   "text_sha256": "88a6b79ed3c7229a7691d0e1c514968c23d04413bda8f3b183d210e7b16c5878",
+   "facts": [
+    "U"
+   ]
+  },
+  {
+   "key": "c23-e4",
+   "claim_id": "c23",
+   "record_id": "S14:T63",
+   "role": "user",
+   "text_sha256": "6e1a6211df2bc8f846186e1c5f539e599c6510fcbae591d6d7a5cdcd2c0fd756",
+   "facts": [
+    "R"
+   ]
+  },
+  {
+   "key": "c23-e5",
+   "claim_id": "c23",
+   "record_id": "S18:T43",
+   "role": "user",
+   "text_sha256": "b3a3e231787f87836eaf4f18d630289fc7dd669badc6296531773ded25bfb96d",
+   "facts": [
+    "G"
+   ]
+  },
+  {
+   "key": "c23-e6",
+   "claim_id": "c23",
+   "record_id": "S22:T33",
+   "role": "user",
+   "text_sha256": "b592e1627453dd668d4972965d207d35a7a0eb9b31f8ab77d45acee7f8c1534c",
+   "facts": [
+    "Q"
+   ]
+  },
+  {
+   "key": "c23-e7",
+   "claim_id": "c23",
+   "record_id": "S25:T43",
+   "role": "user",
+   "text_sha256": "073f7dcbc1f0bcfe4674cca6e8592be9a23cc0ccb77349a0c99d0d4d41e01721",
+   "facts": [
+    "T"
+   ]
+  },
+  {
+   "key": "c23-e8",
+   "claim_id": "c23",
+   "record_id": "S28:T75",
+   "role": "user",
+   "text_sha256": "714f8f14b610236161408dc4d190a4176f077c16e2c058065fbdde9536276456",
+   "facts": [
+    "G"
+   ]
+  },
+  {
+   "key": "c24-e1",
+   "claim_id": "c24",
+   "record_id": "S03:T09",
+   "role": "user",
+   "text_sha256": "19fbab475d58454bf654ed59725b1d2f0ff37af9f9cb2ac0c7e4e933c5fa3a49",
+   "facts": [
+    "B"
+   ]
+  },
+  {
+   "key": "c24-e2",
+   "claim_id": "c24",
+   "record_id": "S07:T29",
+   "role": "user",
+   "text_sha256": "5565d5b60a565e1ad09485fbf157d347271743fe2cb3cc825cd84f9d2da61260",
+   "facts": [
+    "C"
+   ]
+  },
+  {
+   "key": "c24-e3",
+   "claim_id": "c24",
+   "record_id": "S11:T67",
+   "role": "user",
+   "text_sha256": "662ed9931284ce681ef2e8df0a83a6ea64d4048634f25cc278a52cd05191f8e2",
+   "facts": [
+    "E"
+   ]
+  },
+  {
+   "key": "c24-e4",
+   "claim_id": "c24",
+   "record_id": "S15:T31",
+   "role": "user",
+   "text_sha256": "191da7fa874b2f8451709fdc5055491385aff2d1f1e6106e323c0709e2a63cc2",
+   "facts": [
+    "A"
+   ]
+  },
+  {
+   "key": "c24-e5",
+   "claim_id": "c24",
+   "record_id": "S19:T17",
+   "role": "user",
+   "text_sha256": "899f533cbbe2a8eac1ce664b70656033063878154cc42f2f4bd437f8abbfb32c",
+   "facts": [
+    "G"
+   ]
+  },
+  {
+   "key": "c24-e6",
+   "claim_id": "c24",
+   "record_id": "S23:T29",
+   "role": "user",
+   "text_sha256": "46d3c8d3717fdc01d05cbb81189def0d8c0962e06b6510d71a5fa6a9771ddf22",
+   "facts": [
+    "F"
+   ]
+  },
+  {
+   "key": "c24-e7",
+   "claim_id": "c24",
+   "record_id": "S28:T45",
+   "role": "user",
+   "text_sha256": "4ccc8f4ecd1ab48bb9a0f392f6bfb477221ed930e79b521bd4816661ccc77c45",
+   "facts": [
+    "D"
+   ]
+  },
+  {
+   "key": "c25-e1",
+   "claim_id": "c25",
+   "record_id": "S02:T37",
+   "role": "user",
+   "text_sha256": "70febac403737b9181f56c98dc991360ba8918c26afd63b042e35db64aafaa49",
+   "facts": [
+    "D"
+   ]
+  },
+  {
+   "key": "c25-e2",
+   "claim_id": "c25",
+   "record_id": "S05:T09",
+   "role": "user",
+   "text_sha256": "c0083bbb3409b6f498f420efb96dea854cfe9e02f614c3f77b36274702c45be4",
+   "facts": [
+    "A"
+   ]
+  },
+  {
+   "key": "c25-e3",
+   "claim_id": "c25",
+   "record_id": "S09:T43",
+   "role": "user",
+   "text_sha256": "699229ca65f42c22415309abaee3c8dcc375977b60571c72652e02cb5ec56e72",
+   "facts": [
+    "F"
+   ]
+  },
+  {
+   "key": "c25-e4",
+   "claim_id": "c25",
+   "record_id": "S13:T57",
+   "role": "user",
+   "text_sha256": "f059aa9cb6f6a9b8b06a2ea1377a48540c32eb3343318ab2359089e917c50144",
+   "facts": [
+    "B"
+   ]
+  },
+  {
+   "key": "c25-e5",
+   "claim_id": "c25",
+   "record_id": "S17:T63",
+   "role": "user",
+   "text_sha256": "767c7ee79de66411565a365abb208f3daaa47640be972d5fec8f658d00747a9e",
+   "facts": [
+    "G"
+   ]
+  },
+  {
+   "key": "c25-e6",
+   "claim_id": "c25",
+   "record_id": "S21:T11",
+   "role": "user",
+   "text_sha256": "b5cee02379d3a33633b7dad9c186a89d93008f3a14df5bd3077f61dab1f27196",
+   "facts": [
+    "C"
+   ]
+  },
+  {
+   "key": "c25-e7",
+   "claim_id": "c25",
+   "record_id": "S25:T49",
+   "role": "user",
+   "text_sha256": "d94f275e4b9a7e25ff0472b0d8b4d803892f14b52205abadfe7ce58b0c70c292",
+   "facts": [
+    "E"
+   ]
+  },
+  {
+   "key": "c25-e8",
+   "claim_id": "c25",
+   "record_id": "S29:T69",
+   "role": "user",
+   "text_sha256": "37d86a4e24a1bd268a9acd59c1a8f87ea2805734521d5c514df1e4f53bccd089",
+   "facts": [
+    "E"
+   ]
+  },
+  {
+   "key": "c26-e1",
+   "claim_id": "c26",
+   "record_id": "S01:T51",
+   "role": "user",
+   "text_sha256": "04a5a73bfdf89a4239d9ebafd7dff27cdd75830305f085477df7cf0d7d420398",
+   "facts": [
+    "A"
+   ]
+  },
+  {
+   "key": "c26-e2",
+   "claim_id": "c26",
+   "record_id": "S04:T51",
+   "role": "user",
+   "text_sha256": "8d19701a90b93dcd136cd67ce8f5de2ddc6833b272f07f216921d3b0e3da260c",
+   "facts": [
+    "C"
+   ]
+  },
+  {
+   "key": "c26-e3",
+   "claim_id": "c26",
+   "record_id": "S07:T35",
+   "role": "user",
+   "text_sha256": "212724d6479bf56ed9847d7875c2569f87afe19cf1ceef9cbb0af40d86981e93",
+   "facts": [
+    "B"
+   ]
+  },
+  {
+   "key": "c26-e4",
+   "claim_id": "c26",
+   "record_id": "S11:T17",
+   "role": "user",
+   "text_sha256": "2bdd1e00ad88ee6f178159a56c726f59597359ab3e7f68b0fac26ab1a747b755",
+   "facts": [
+    "A"
+   ]
+  },
+  {
+   "key": "c26-e5",
+   "claim_id": "c26",
+   "record_id": "S15:T29",
+   "role": "user",
+   "text_sha256": "205ed9653b2e16372661b7e31078b32cf72d06c3e6fd147922e695882f6f3e01",
+   "facts": [
+    "B"
+   ]
+  },
+  {
+   "key": "c26-e6",
+   "claim_id": "c26",
+   "record_id": "S18:T69",
+   "role": "user",
+   "text_sha256": "302e7ba1850258532e764729ea2c4eb5e7e31b213511967bbf44486a75098972",
+   "facts": [
+    "C"
+   ]
+  },
+  {
+   "key": "c26-e7",
+   "claim_id": "c26",
+   "record_id": "S22:T15",
+   "role": "user",
+   "text_sha256": "b4c6679b2c2dddc270109c864b3d1fdf5d1d9c17ddadd99563b39e5b1b527de6",
+   "facts": [
+    "B"
+   ]
+  },
+  {
+   "key": "c26-e8",
+   "claim_id": "c26",
+   "record_id": "S25:T53",
+   "role": "user",
+   "text_sha256": "8d4c9db9b863f4a022fff634167d34fe3de6feb861313577edd57dc9260a340f",
+   "facts": [
+    "C"
+   ]
+  },
+  {
+   "key": "c26-e9",
+   "claim_id": "c26",
+   "record_id": "S29:T77",
+   "role": "user",
+   "text_sha256": "c801e72d2628744c808ebc1a00f1c249ba12b3553b27bd657fbc082ca517ad3b",
+   "facts": [
+    "A"
+   ]
+  },
+  {
+   "key": "c27-e1",
+   "claim_id": "c27",
+   "record_id": "S03:T35",
+   "role": "user",
+   "text_sha256": "6039c736b3c750e78daccb6defd1d8a3a92ef190f085be46a6bb1e0530ad67ef",
+   "facts": [
+    "C"
+   ]
+  },
+  {
+   "key": "c27-e2",
+   "claim_id": "c27",
+   "record_id": "S06:T17",
+   "role": "user",
+   "text_sha256": "8ff61ddd94ada049310290b530bd9658e4810a03d910034cc5818d72726cee28",
+   "facts": [
+    "A"
+   ]
+  },
+  {
+   "key": "c27-e3",
+   "claim_id": "c27",
+   "record_id": "S10:T55",
+   "role": "user",
+   "text_sha256": "8c542115578be30a1165cd153f0bcb1bba922dfc9d7a547b978366f5067af58f",
+   "facts": [
+    "B"
+   ]
+  },
+  {
+   "key": "c27-e4",
+   "claim_id": "c27",
+   "record_id": "S13:T75",
+   "role": "user",
+   "text_sha256": "2615eaf400a6edb8e62716dc584cfe1795a6088b7cbac0f970abf82967fd0e27",
+   "facts": [
+    "C"
+   ]
+  },
+  {
+   "key": "c27-e5",
+   "claim_id": "c27",
+   "record_id": "S17:T69",
+   "role": "user",
+   "text_sha256": "9e50f7344d0336d6d9a4a2110c9a42f9a8cf50bb83bd738ea14712e6f7664d4e",
+   "facts": [
+    "A"
+   ]
+  },
+  {
+   "key": "c27-e6",
+   "claim_id": "c27",
+   "record_id": "S21:T69",
+   "role": "user",
+   "text_sha256": "ed441018e7e6340ba3bc6307b32200484f6caac2459d18863cc21e92c0493bb4",
+   "facts": [
+    "B"
+   ]
+  },
+  {
+   "key": "c27-e7",
+   "claim_id": "c27",
+   "record_id": "S25:T05",
+   "role": "user",
+   "text_sha256": "182f79eef7fa02058fb244fc4236894146c3b0efb674c6aee576f4eb440d9340",
+   "facts": [
+    "C"
+   ]
+  },
+  {
+   "key": "c27-e8",
+   "claim_id": "c27",
+   "record_id": "S28:T33",
+   "role": "user",
+   "text_sha256": "237fc4e06862e28745f3d4e48427a7ab262fe05c50b4378e4b7eea9b6a6e86a6",
+   "facts": [
+    "A"
+   ]
+  },
+  {
+   "key": "c27-e9",
+   "claim_id": "c27",
+   "record_id": "S20:T59",
+   "role": "user",
+   "text_sha256": "a43e9cbcf7c22e3998d42273873f7a7d0a864149cd68bead6b7f422065f4130b",
+   "facts": [
+    "K"
+   ]
+  }
+ ],
+ "direct": [
+  {
+   "claim_id": "c1",
+   "record_id": "S19:T45",
+   "role": "user",
+   "text_sha256": "944a14a42390e3567517ccaf7d7851638101fa065ddb0da72487e704b447b78c"
+  },
+  {
+   "claim_id": "c2",
+   "record_id": "S20:T43",
+   "role": "user",
+   "text_sha256": "0f37cc7c6269b711260963c64574b13aea66c0bd4671a605c11e1f3fedb1cb7f"
+  },
+  {
+   "key": "c3-direct",
+   "claim_id": "c3",
+   "record_id": "S21:T49",
+   "role": "user",
+   "text_sha256": "115567ce1764c76f2038101aaa850a6c85393968d2c539e121cb7a9f2119ec0b"
+  },
+  {
+   "key": "c4-direct",
+   "claim_id": "c4",
+   "record_id": "S22:T41",
+   "role": "user",
+   "text_sha256": "8cd2fde49b34053f2432a3a9088649cb90f11bc16eb14b057dc4b211d36b9193"
+  },
+  {
+   "claim_id": "c5",
+   "record_id": "S23:T41",
+   "role": "user",
+   "text_sha256": "36f710f113ec7c4e0dc304e75606bcfb84861141b198349207892056a22e3d8f"
+  },
+  {
+   "key": "c6-direct",
+   "claim_id": "c6",
+   "record_id": "S15:T21",
+   "role": "user",
+   "text_sha256": "eeea997495aab6bc2864a3082f9118b9b944358c235395a14ccaf439c842e519"
+  },
+  {
+   "key": "c7-direct",
+   "claim_id": "c7",
+   "record_id": "S13:T73",
+   "role": "user",
+   "text_sha256": "1e0f67f978d5401c1b90ec44221a1d51b85213667b2418d8f50c1b0545c55a2f"
+  },
+  {
+   "key": "c8-direct",
+   "claim_id": "c8",
+   "record_id": "S08:T35",
+   "role": "user",
+   "text_sha256": "2c2921236a7a85cb269cb73ddd2b01653218b52304c703d5c9b9f54dec792d60"
+  },
+  {
+   "key": "c9-direct",
+   "claim_id": "c9",
+   "record_id": "S19:T61",
+   "role": "user",
+   "text_sha256": "7bd50f8e952ee966f2c2e7713f4187b2064e9e2b74d76ec20f8772d9197c368c"
+  },
+  {
+   "key": "c10-direct",
+   "claim_id": "c10",
+   "record_id": "S11:T33",
+   "role": "user",
+   "text_sha256": "f552074d597f0db5be5e2395009b63dcd9864b890a518faaf267b75f174bdade"
+  },
+  {
+   "key": "c11-direct",
+   "claim_id": "c11",
+   "record_id": "S09:T13",
+   "role": "user",
+   "text_sha256": "2cd350dea252b0e07e90e8e8c4de142960602124202c448d7c7ae2550da9fffa"
+  },
+  {
+   "key": "c12-direct",
+   "claim_id": "c12",
+   "record_id": "S10:T31",
+   "role": "user",
+   "text_sha256": "7cd009c022beaff5f2018ca397b8d8bf006096f86453cc89a9fe4e01387fa0ef"
+  },
+  {
+   "key": "c13-direct",
+   "claim_id": "c13",
+   "record_id": "S18:T41",
+   "role": "user",
+   "text_sha256": "0f192d3e804217e5b741aee75aec5f4d3940c0e6b25fb8d4fc4b8400b2667870"
+  },
+  {
+   "key": "c14-direct",
+   "claim_id": "c14",
+   "record_id": "S12:T53",
+   "role": "user",
+   "text_sha256": "9002e1413f0975b088b952a4fdb20924ebd31949f6d0f37d0b019692aefa05e8"
+  },
+  {
+   "key": "c15-direct",
+   "claim_id": "c15",
+   "record_id": "S20:T69",
+   "role": "user",
+   "text_sha256": "99d86e5c6cf055c08ed7490496f6669ca9b0a7024edba2a8e4dbfbb19dcac10c"
+  },
+  {
+   "key": "c16-direct",
+   "claim_id": "c16",
+   "record_id": "S17:T17",
+   "role": "user",
+   "text_sha256": "8757e53d5f8f8175b651b08f94f1102bb41f81a5a4bba0ea841167f3df5aaa03"
+  },
+  {
+   "key": "c17-direct",
+   "claim_id": "c17",
+   "record_id": "S14:T11",
+   "role": "user",
+   "text_sha256": "b1fb3cbfffa58f814e0b0b9bdcdf829802946af731c81694a5e54d312210f464"
+  },
+  {
+   "key": "c18-direct",
+   "claim_id": "c18",
+   "record_id": "S07:T47",
+   "role": "user",
+   "text_sha256": "9b4d161e254d7067d664646d091c2dd8f52aecd7b939620fcf2aa38f76396759"
+  },
+  {
+   "key": "c19-direct",
+   "claim_id": "c19",
+   "record_id": "S22:T75",
+   "role": "user",
+   "text_sha256": "10aad3b422ce3df84f430266cb3dd530de832330d3e5ec6e6960a70c71b4e7dc"
+  },
+  {
+   "key": "c20-direct",
+   "claim_id": "c20",
+   "record_id": "S16:T17",
+   "role": "user",
+   "text_sha256": "8c58426f31363d0e452767907b4e9a1f9d75f33e039815e1ded65cef92e1a554"
+  },
+  {
+   "key": "c21-direct",
+   "claim_id": "c21",
+   "record_id": "S06:T37",
+   "role": "user",
+   "text_sha256": "83ef51292f04ebc0ee040a059a229139a380aa006c99fe290ca2505e92912310"
+  },
+  {
+   "key": "c22-direct",
+   "claim_id": "c22",
+   "record_id": "S05:T83",
+   "role": "user",
+   "text_sha256": "dd780d65668452028107018d38f42e6c20bf42f33d79fcdac815e3eb7ebcdb03"
+  },
+  {
+   "key": "c23-direct",
+   "claim_id": "c23",
+   "record_id": "S04:T27",
+   "role": "user",
+   "text_sha256": "e69eaa7b1f79ed781dab98bb0273f3d8a5129671162672a8a1df4608968ee816"
+  },
+  {
+   "key": "c24-direct",
+   "claim_id": "c24",
+   "record_id": "S21:T35",
+   "role": "user",
+   "text_sha256": "dc525a3f7e6fe48053c5d9a8298195fde5a59d7011effa6f90abff3d4d4112a7"
+  },
+  {
+   "key": "c25-direct",
+   "claim_id": "c25",
+   "record_id": "S24:T63",
+   "role": "user",
+   "text_sha256": "fc21721d1466881dff10a873cdfa48fc1c502a18cc52fd1a90b82bd7a2e52f94"
+  },
+  {
+   "key": "c26-direct",
+   "claim_id": "c26",
+   "record_id": "S26:T17",
+   "role": "user",
+   "text_sha256": "af21e87ba168627222e513d7175138d88adaa336938328d94ecfd7d696b9d77a"
+  },
+  {
+   "key": "c27-direct",
+   "claim_id": "c27",
+   "record_id": "S23:T39",
+   "role": "user",
+   "text_sha256": "cc3a81728b9f91252b6236a8fc72c39f6356d54321909ab1af47fbd083cbf77f"
+  }
+ ],
+ "distractors": [
+  {
+   "claim_id": "c1",
+   "record_id": "S01:T03",
+   "role": "user",
+   "text_sha256": "cbef12fea5d6c65d56da6a82c12e3e53e73b0d1750f42843ebbc26e540c00696"
+  },
+  {
+   "claim_id": "c1",
+   "record_id": "S03:T11",
+   "role": "user",
+   "text_sha256": "7b3605e1e89eb328498b141f420d574de987546dbf8535a640fcab337f8f4a6c"
+  },
+  {
+   "claim_id": "c1",
+   "record_id": "S05:T15",
+   "role": "user",
+   "text_sha256": "9352dc6bf2c6f4524573dc644d592d46feec6cbde5664900f5766fc3f0356d7b"
+  },
+  {
+   "claim_id": "c1",
+   "record_id": "S07:T31",
+   "role": "user",
+   "text_sha256": "99179f911af40b6bff8e1d6db491d10eda1a00ba64f09a48534c44093d31fa65"
+  },
+  {
+   "claim_id": "c1",
+   "record_id": "S09:T31",
+   "role": "user",
+   "text_sha256": "ce582f9b210fc86c4b71373e2bf2894bd172735dc7b085f9f08b5feb12d648f3"
+  },
+  {
+   "claim_id": "c1",
+   "record_id": "S11:T27",
+   "role": "user",
+   "text_sha256": "6e3d09cbd53cb8caf582794a56fc559ff0ebbe820205a94dfd3e0ad721270b37"
+  },
+  {
+   "claim_id": "c1",
+   "record_id": "S13:T31",
+   "role": "user",
+   "text_sha256": "ade0e39eb80adbd6a28d795a0e6d2985c50335f198db46df7f8c2d01aa323a5c"
+  },
+  {
+   "claim_id": "c1",
+   "record_id": "S15:T23",
+   "role": "user",
+   "text_sha256": "dc75325b11a5fd1a4313169fc3a5b50e6de901dd4774917cb7b29e6741759825"
+  },
+  {
+   "claim_id": "c1",
+   "record_id": "S17:T31",
+   "role": "user",
+   "text_sha256": "a32981d4af8347ffe6fd3d830aad2194e0b47b39d5d883d2e1fca2a6901bb2c7"
+  },
+  {
+   "claim_id": "c1",
+   "record_id": "S19:T43",
+   "role": "user",
+   "text_sha256": "fc05e8ae1e8048894cac636b9f7830c6058ae545f044dcf6de3270ac1b349c58"
+  },
+  {
+   "claim_id": "c1",
+   "record_id": "S21:T09",
+   "role": "user",
+   "text_sha256": "6b790c1fd45e20d190e1074f11aabdc4978fec3a13680ba97f741b443fe445ba"
+  },
+  {
+   "claim_id": "c1",
+   "record_id": "S23:T57",
+   "role": "user",
+   "text_sha256": "1cdbcfe8067beefdbe276ff299bbe4cb3d7a79ab1c8e31e04dd3e0426dc9657e"
+  },
+  {
+   "claim_id": "c1",
+   "record_id": "S25:T55",
+   "role": "user",
+   "text_sha256": "f311099397f67484db7aadb027e25b3d914fed8029ce8238a169a5bc3e6d51ec"
+  },
+  {
+   "claim_id": "c1",
+   "record_id": "S27:T21",
+   "role": "user",
+   "text_sha256": "4713004c3e5775564dab9303d0955940d44324f78e826a1e851c0c6d87872101"
+  },
+  {
+   "claim_id": "c2",
+   "record_id": "S06:T15",
+   "role": "user",
+   "text_sha256": "8cea43550464b4f3aa5e982d5d9ce154cef4f93ea32c8dee81b445102835fa20"
+  },
+  {
+   "claim_id": "c2",
+   "record_id": "S08:T27",
+   "role": "user",
+   "text_sha256": "f7f0c11b588a71e5f25cff73ccbbce4e452b090916d43aef212216f7789db4f6"
+  },
+  {
+   "claim_id": "c2",
+   "record_id": "S10:T25",
+   "role": "user",
+   "text_sha256": "22f6aa56328f61ee76f3eb2ea0d4d6bd737b8c50978c51bc8a9c22b537e6b986"
+  },
+  {
+   "claim_id": "c2",
+   "record_id": "S12:T27",
+   "role": "user",
+   "text_sha256": "718e899cfa77589fa47c135ef210b21a29b21da676f1e3f897c5206addf01061"
+  },
+  {
+   "claim_id": "c2",
+   "record_id": "S14:T41",
+   "role": "user",
+   "text_sha256": "226ec1db3de94b93a8efe7a274d5eb9cc2633fd4286e5f964662cc77fde7a1d5"
+  },
+  {
+   "claim_id": "c2",
+   "record_id": "S16:T33",
+   "role": "user",
+   "text_sha256": "5a609722fa5464604470ad4f14a72b48a0f6fd69c6441b06bec0c88730328f8f"
+  },
+  {
+   "claim_id": "c2",
+   "record_id": "S18:T51",
+   "role": "user",
+   "text_sha256": "16db0d9b4a89f5f429cdd61ef80f63a55517f53c16db2e32af2bdc88fb2ad899"
+  },
+  {
+   "claim_id": "c2",
+   "record_id": "S20:T37",
+   "role": "user",
+   "text_sha256": "83fc3c5b6efef9f74c9b52a3594733b830ccefe3e175cddbe0bafc9db37243e0"
+  },
+  {
+   "claim_id": "c2",
+   "record_id": "S22:T47",
+   "role": "user",
+   "text_sha256": "3aef0f178e70278c633d76a1447644d94b933fa5d7919dadf0e3dc97acae707e"
+  },
+  {
+   "claim_id": "c2",
+   "record_id": "S24:T59",
+   "role": "user",
+   "text_sha256": "1cf0092407f7390902b0156d84b73038e4b3612cfd17fe5b6093a9baa2f99b76"
+  },
+  {
+   "claim_id": "c2",
+   "record_id": "S26:T51",
+   "role": "user",
+   "text_sha256": "3bcc049667ed3e2326f001c406e6794c10f42472232bc8f610c0df96067eea69"
+  },
+  {
+   "claim_id": "c2",
+   "record_id": "S28:T63",
+   "role": "user",
+   "text_sha256": "ee62f5ae4b8042f9ad07bdae464456d535804b0165fc6be38b57312471e6942b"
+  },
+  {
+   "claim_id": "c2",
+   "record_id": "S01:T25",
+   "role": "user",
+   "text_sha256": "c48fe5feff9f1703496c5873ec4f168334145304cec131d918beb203e13a0950"
+  },
+  {
+   "claim_id": "c2",
+   "record_id": "S03:T19",
+   "role": "user",
+   "text_sha256": "2bcbb000e63b40e5af6fe68e8caa84b58abe0762b2406daa95e9c309db3a6e3d"
+  },
+  {
+   "key": "c3-d1",
+   "claim_id": "c3",
+   "record_id": "S11:T21",
+   "role": "user",
+   "text_sha256": "a61a6923f1fae135d4c02d8a4ea255949ad03a0fc5ca97713723e27df24ff816"
+  },
+  {
+   "key": "c3-d2",
+   "claim_id": "c3",
+   "record_id": "S13:T25",
+   "role": "user",
+   "text_sha256": "9e5b39d17a60b7e2584482b14f72290c12f9543158d409f92e20f74bed8fca31"
+  },
+  {
+   "key": "c3-d3",
+   "claim_id": "c3",
+   "record_id": "S15:T15",
+   "role": "user",
+   "text_sha256": "8aba51f6362d74fe691f67f1ce8f07bd102a14477c68263748357a8d47f68176"
+  },
+  {
+   "key": "c3-d4",
+   "claim_id": "c3",
+   "record_id": "S17:T23",
+   "role": "user",
+   "text_sha256": "af02cc48c99eb313603c2a167dc450584978ff6d1dfdb19aedb1fb7af2f2bee3"
+  },
+  {
+   "key": "c3-d5",
+   "claim_id": "c3",
+   "record_id": "S19:T35",
+   "role": "user",
+   "text_sha256": "5e9f09465e6aa7045e72ab2efa65aeb315052f2cd2e073a4e0da2a20cf90a8fe"
+  },
+  {
+   "key": "c3-d6",
+   "claim_id": "c3",
+   "record_id": "S21:T15",
+   "role": "user",
+   "text_sha256": "0eae3d7a8c3c8a1dd3f825a39c66bedbe48cfe18efdea0b981559c00a2ba8fe3"
+  },
+  {
+   "key": "c3-d7",
+   "claim_id": "c3",
+   "record_id": "S23:T49",
+   "role": "user",
+   "text_sha256": "834d7a2a172daccb155b948ba8832546e6ebc4d6af3ce4ed07a1bbdf3e2cd287"
+  },
+  {
+   "key": "c3-d8",
+   "claim_id": "c3",
+   "record_id": "S25:T51",
+   "role": "user",
+   "text_sha256": "b16f0f34d4c360f5dffd4048c9f667f55103d9b00297d44a30decc47771a62e2"
+  },
+  {
+   "key": "c3-d9",
+   "claim_id": "c3",
+   "record_id": "S27:T27",
+   "role": "user",
+   "text_sha256": "9327de0721aa0f0b5bb0ec4a6420a1c3dddf7799fa16cc3bd94c38042c9a0386"
+  },
+  {
+   "key": "c3-d10",
+   "claim_id": "c3",
+   "record_id": "S29:T17",
+   "role": "user",
+   "text_sha256": "98397ec9ec5cf5917943e393cc1db1eb550b33c33c1ee43201ad906a48e9e76a"
+  },
+  {
+   "key": "c3-d11",
+   "claim_id": "c3",
+   "record_id": "S02:T31",
+   "role": "user",
+   "text_sha256": "9039ca60f81f94f60bdf45bdd6d9be8a8cbe02f2b49def6abe4202960d8cc905"
+  },
+  {
+   "key": "c3-d12",
+   "claim_id": "c3",
+   "record_id": "S04:T21",
+   "role": "user",
+   "text_sha256": "52eda964b6b99c6774885948a4bdcbed5a374127a3ea5efa91825dc3b2ca0f5a"
+  },
+  {
+   "key": "c3-d13",
+   "claim_id": "c3",
+   "record_id": "S06:T31",
+   "role": "user",
+   "text_sha256": "5da7a9e449ef26acb5e80af98c6063920f146b2efcba70b5fdd11f2423fdb5a0"
+  },
+  {
+   "key": "c3-d14",
+   "claim_id": "c3",
+   "record_id": "S08:T29",
+   "role": "user",
+   "text_sha256": "8d81098116fff72f88ccd64272ffbc92cda4b0d4d2727cb19420d548ac613fea"
+  },
+  {
+   "key": "c4-d1",
+   "claim_id": "c4",
+   "record_id": "S16:T31",
+   "role": "user",
+   "text_sha256": "4b0d97e5002b0868a2119a6919294a52adb51d63b30ef15dbb3ca614b5ba38ad"
+  },
+  {
+   "key": "c4-d2",
+   "claim_id": "c4",
+   "record_id": "S18:T45",
+   "role": "user",
+   "text_sha256": "a64db34c04e3e6616019b2b4e03048458ebff6064cc9fe5f3e06b8a971aca670"
+  },
+  {
+   "key": "c4-d3",
+   "claim_id": "c4",
+   "record_id": "S20:T31",
+   "role": "user",
+   "text_sha256": "c6e92d111168ef903d9774f30e06bfd947147f7dce67b140cd0ff428a6924e1b"
+  },
+  {
+   "key": "c4-d4",
+   "claim_id": "c4",
+   "record_id": "S22:T39",
+   "role": "user",
+   "text_sha256": "3e5aec85c0124ef43af528155e2f32169100dc2e30c3f247814d208799247aae"
+  },
+  {
+   "key": "c4-d5",
+   "claim_id": "c4",
+   "record_id": "S24:T53",
+   "role": "user",
+   "text_sha256": "20400c3b2bb935bb9009ccbbdc05393f717fbec8c0a0038612bafb5da9d641ac"
+  },
+  {
+   "key": "c4-d6",
+   "claim_id": "c4",
+   "record_id": "S26:T49",
+   "role": "user",
+   "text_sha256": "9964bbf38eb0cc5ca25d51e28dff404261b14cf2468a07ef9c695d29ae27c28c"
+  },
+  {
+   "key": "c4-d7",
+   "claim_id": "c4",
+   "record_id": "S28:T53",
+   "role": "user",
+   "text_sha256": "0ebff8c9c0335b0090b0ef38847aa1d28712bbb9bb9ca9ddbc1238601c20c0a1"
+  },
+  {
+   "key": "c4-d8",
+   "claim_id": "c4",
+   "record_id": "S01:T27",
+   "role": "user",
+   "text_sha256": "95d8e63e0f23b558975458adf25c2a587968a39b5cdb6fdbf1138e1d05fb7431"
+  },
+  {
+   "key": "c4-d9",
+   "claim_id": "c4",
+   "record_id": "S03:T21",
+   "role": "user",
+   "text_sha256": "0bc94f9e4d5524c10e60986a7de402ffdcb6b01849728853108ecce5e0f00211"
+  },
+  {
+   "key": "c4-d10",
+   "claim_id": "c4",
+   "record_id": "S05:T03",
+   "role": "user",
+   "text_sha256": "a275a85d305f931e08f3d89450ec12742938c7e70a3254766a9d13d3f3363b75"
+  },
+  {
+   "key": "c4-d11",
+   "claim_id": "c4",
+   "record_id": "S07:T43",
+   "role": "user",
+   "text_sha256": "e4d566da871b5067ca85eba1e5777e9a0c59fbb7d7c83600bf58c036f5509165"
+  },
+  {
+   "key": "c4-d12",
+   "claim_id": "c4",
+   "record_id": "S09:T49",
+   "role": "user",
+   "text_sha256": "529b32dde0304e9a23083ff51b7f0e78f20c4188d0d99b30b0bbc8479932fad1"
+  },
+  {
+   "key": "c4-d13",
+   "claim_id": "c4",
+   "record_id": "S11:T35",
+   "role": "user",
+   "text_sha256": "6044d5b4e320580d12aa3f4dd8d872319c4ad035662237b98bd702e1127db404"
+  },
+  {
+   "key": "c4-d14",
+   "claim_id": "c4",
+   "record_id": "S13:T41",
+   "role": "user",
+   "text_sha256": "c3cd283173436d90bb3b8deac64c07ffc7f7a62cc302096f891152bbd92cdb16"
+  },
+  {
+   "claim_id": "c5",
+   "record_id": "S21:T17",
+   "role": "user",
+   "text_sha256": "80f96f0b5f1a06d4b81098d6cfc88ea2108932c09e3e4a4adc772485206ec8ba"
+  },
+  {
+   "claim_id": "c5",
+   "record_id": "S23:T35",
+   "role": "user",
+   "text_sha256": "a9984d4ea6b0ea0080964049ae2732b76ca2c2525f46e8dda6ff5110651fc38b"
+  },
+  {
+   "claim_id": "c5",
+   "record_id": "S25:T47",
+   "role": "user",
+   "text_sha256": "54844d38a8955a317bbb2b03fb882836b55bbb101daffb62d8a8325596668d12"
+  },
+  {
+   "claim_id": "c5",
+   "record_id": "S27:T33",
+   "role": "user",
+   "text_sha256": "c4e0493f0cd7e7ba3eb6bf53ab8f2152813e2eb88977aa6d0f7cc87427504308"
+  },
+  {
+   "claim_id": "c5",
+   "record_id": "S29:T23",
+   "role": "user",
+   "text_sha256": "9022deb7d0486a18b4d978f1e0b8e2ae6048578b1f18573db6e73da26266d487"
+  },
+  {
+   "claim_id": "c5",
+   "record_id": "S02:T33",
+   "role": "user",
+   "text_sha256": "8ccb7f2d0dc76182357f86d59aa6bf97c4d314c9429a70141867b88a248ee510"
+  },
+  {
+   "claim_id": "c5",
+   "record_id": "S04:T23",
+   "role": "user",
+   "text_sha256": "54d8d6ed06393890d50f44e17c90a07a3649c3a742065b45e8341f4b2d1a74b3"
+  },
+  {
+   "claim_id": "c5",
+   "record_id": "S06:T39",
+   "role": "user",
+   "text_sha256": "cee61f4d288056d60d33fcbead85843968fd3a61f8eae4a69f78b9f123967e0b"
+  },
+  {
+   "claim_id": "c5",
+   "record_id": "S08:T31",
+   "role": "user",
+   "text_sha256": "9350b4a76d9763768618bffb5b7d1cd4c9ba96e3be644c30ba6e2b836da8e656"
+  },
+  {
+   "claim_id": "c5",
+   "record_id": "S10:T37",
+   "role": "user",
+   "text_sha256": "5da7a728bca9880e716c6537a9540dcce7d1db29cebd4f84595b272a466b8e5a"
+  },
+  {
+   "claim_id": "c5",
+   "record_id": "S12:T41",
+   "role": "user",
+   "text_sha256": "00b7b7f00d0061ba75c858dd2eccaf1a0dd419681722acb2d31c1931d7fef54c"
+  },
+  {
+   "claim_id": "c5",
+   "record_id": "S14:T13",
+   "role": "user",
+   "text_sha256": "2e6314d74c77f01321cc6d153a08ee83de79472836c80c61115e54e5f6c653e0"
+  },
+  {
+   "claim_id": "c5",
+   "record_id": "S16:T51",
+   "role": "user",
+   "text_sha256": "ac68a7a3b90948b8d79ea393e61b5bb527bbc47780c83a1bb29a1b223c8ceab8"
+  },
+  {
+   "claim_id": "c5",
+   "record_id": "S18:T25",
+   "role": "user",
+   "text_sha256": "82cb9b23beca01d492f3e25cd4ed3e9f7b9d4f909e378e4bc14dcf02c4a2274b"
+  },
+  {
+   "key": "c1-hard-01-user",
+   "claim_id": "c1",
+   "record_id": "S01:T65",
+   "role": "user",
+   "text_sha256": "b04eed044107b497747c3a125a7a6f6317383b7c47ccba1a381086c90f340135"
+  },
+  {
+   "key": "c1-hard-01-assistant",
+   "claim_id": "c1",
+   "record_id": "S01:T66",
+   "role": "assistant",
+   "text_sha256": "f2329d0c98219f8a7f300b428f6d9586bb58ee54d5dfb89da351d83a215f39b3"
+  },
+  {
+   "key": "c1-hard-02-user",
+   "claim_id": "c1",
+   "record_id": "S03:T75",
+   "role": "user",
+   "text_sha256": "079e483dfbd423c6b43373b3e976f8279fe517a84b4270045c404c05cf3c171f"
+  },
+  {
+   "key": "c1-hard-02-assistant",
+   "claim_id": "c1",
+   "record_id": "S03:T76",
+   "role": "assistant",
+   "text_sha256": "c725a5d096030f306384abc993ce4337ff4c75bea2519838d98a1c20c1c6a475"
+  },
+  {
+   "key": "c1-hard-03-user",
+   "claim_id": "c1",
+   "record_id": "S05:T77",
+   "role": "user",
+   "text_sha256": "61eacaa3b610a7eb6c604cab48360fc5b28301107e9e274c6611811a18c8446a"
+  },
+  {
+   "key": "c1-hard-03-assistant",
+   "claim_id": "c1",
+   "record_id": "S05:T78",
+   "role": "assistant",
+   "text_sha256": "5c7d8034f2da2ba5c05adfb423861fd694ade973768b93018e0e1b2eb4e8cf8e"
+  },
+  {
+   "key": "c1-hard-04-user",
+   "claim_id": "c1",
+   "record_id": "S08:T75",
+   "role": "user",
+   "text_sha256": "baa78eacad09209223b087ec4affc65621d69ba3981897db8863ebab8b6d151b"
+  },
+  {
+   "key": "c1-hard-04-assistant",
+   "claim_id": "c1",
+   "record_id": "S08:T76",
+   "role": "assistant",
+   "text_sha256": "532665551af61e9f399134731c6d43df7a901dfd62691edc34bb3262324ff39b"
+  },
+  {
+   "key": "c1-hard-05-user",
+   "claim_id": "c1",
+   "record_id": "S10:T67",
+   "role": "user",
+   "text_sha256": "f2d407981f0a513869e3a5b9e3cfff51ed68a780d8cd695035d82a20a4715994"
+  },
+  {
+   "key": "c1-hard-05-assistant",
+   "claim_id": "c1",
+   "record_id": "S10:T68",
+   "role": "assistant",
+   "text_sha256": "9be51d672e8fe5e1573148e78993cec865e281b0dead0a67a005c9f3b6ce16fc"
+  },
+  {
+   "key": "c1-hard-06-user",
+   "claim_id": "c1",
+   "record_id": "S12:T67",
+   "role": "user",
+   "text_sha256": "58c7dd0ede06af2e2ee8ffe300d617d7dec75b03ed42914305dd2c5abc54ccb0"
+  },
+  {
+   "key": "c1-hard-06-assistant",
+   "claim_id": "c1",
+   "record_id": "S12:T68",
+   "role": "assistant",
+   "text_sha256": "7212487760cf83a2bcdcaf80ff706e6b28eb1bfd22485b7d32eb7937b844d611"
+  },
+  {
+   "key": "c1-hard-07-user",
+   "claim_id": "c1",
+   "record_id": "S15:T57",
+   "role": "user",
+   "text_sha256": "efd87fcb8a9f7a67f2672e15ff83f1cfac861b7983d1e282f97515cea8a9e911"
+  },
+  {
+   "key": "c1-hard-07-assistant",
+   "claim_id": "c1",
+   "record_id": "S15:T58",
+   "role": "assistant",
+   "text_sha256": "8cdfac3ae3f5eb459453a1dee800bf2e1d4afa8c4828f04fcc9873b854bb425d"
+  },
+  {
+   "key": "c1-hard-08-user",
+   "claim_id": "c1",
+   "record_id": "S17:T65",
+   "role": "user",
+   "text_sha256": "0c005faba89c22a32ca914b07b79184f43ae7f373bed2f77fbc8ce372e4e8e1b"
+  },
+  {
+   "key": "c1-hard-08-assistant",
+   "claim_id": "c1",
+   "record_id": "S17:T66",
+   "role": "assistant",
+   "text_sha256": "3e6be2bfd4fa0792384991fe24b57b496868cf6656f6ebc91ba2033506a23f5f"
+  },
+  {
+   "key": "c1-hard-09-user",
+   "claim_id": "c1",
+   "record_id": "S20:T61",
+   "role": "user",
+   "text_sha256": "ea31b1d616dec4c54cffd748afd17f162046fe5f9bbf922f6b295185a9706e07"
+  },
+  {
+   "key": "c1-hard-09-assistant",
+   "claim_id": "c1",
+   "record_id": "S20:T62",
+   "role": "assistant",
+   "text_sha256": "5a8cf297485d170dc9a2199bfaabc3e8f52ff896f9a59675057d2f76a570c39c"
+  },
+  {
+   "key": "c1-hard-10-user",
+   "claim_id": "c1",
+   "record_id": "S22:T67",
+   "role": "user",
+   "text_sha256": "a14cf9733ff2235fdd7be68f9b8c66ebfb8e1635670113c5ef124b3b6e74d18a"
+  },
+  {
+   "key": "c1-hard-10-assistant",
+   "claim_id": "c1",
+   "record_id": "S22:T68",
+   "role": "assistant",
+   "text_sha256": "65610245450478c1ecc00e03cd0b7fd99737bf84232fe5f94d560491a38ffc9d"
+  },
+  {
+   "key": "c1-hard-11-user",
+   "claim_id": "c1",
+   "record_id": "S25:T61",
+   "role": "user",
+   "text_sha256": "dde11640dbad54f5ad6eb454258805ed3069fc12f8c21b4488c748d86cbe0846"
+  },
+  {
+   "key": "c1-hard-11-assistant",
+   "claim_id": "c1",
+   "record_id": "S25:T62",
+   "role": "assistant",
+   "text_sha256": "aae611dce20348e8076928d222e765ed3ae2554e441a825b7adca6220f9491eb"
+  },
+  {
+   "key": "c1-hard-12-user",
+   "claim_id": "c1",
+   "record_id": "S28:T73",
+   "role": "user",
+   "text_sha256": "39250e667fa95f7adaecdf4bfd6b91b94b5ed63810be0df76ced1fa741a577b8"
+  },
+  {
+   "key": "c1-hard-12-assistant",
+   "claim_id": "c1",
+   "record_id": "S28:T74",
+   "role": "assistant",
+   "text_sha256": "444642d5692e0d1d95e3560add97368a14d94eea8702d811381895e1c51dfe42"
+  },
+  {
+   "key": "c2-hard-01-user",
+   "claim_id": "c2",
+   "record_id": "S02:T63",
+   "role": "user",
+   "text_sha256": "9fc2a39689ee481c47c183a3d74c97e8348b60444a6337ebdd0ecd5588358dbc"
+  },
+  {
+   "key": "c2-hard-01-assistant",
+   "claim_id": "c2",
+   "record_id": "S02:T64",
+   "role": "assistant",
+   "text_sha256": "b9a8fa2d81a0a66252c4fc6473a9fd7e5fcbd19996483df718ade40102d0a347"
+  },
+  {
+   "key": "c2-hard-02-user",
+   "claim_id": "c2",
+   "record_id": "S04:T65",
+   "role": "user",
+   "text_sha256": "502a4bcfa357040cf58756454ef0cba026b1fd1cabb9212405373c5a236d149d"
+  },
+  {
+   "key": "c2-hard-02-assistant",
+   "claim_id": "c2",
+   "record_id": "S04:T66",
+   "role": "assistant",
+   "text_sha256": "2a0add0833fb6edff4c74233e328a30876b2c591ccaee53ade20939d71cab26a"
+  },
+  {
+   "key": "c2-hard-03-user",
+   "claim_id": "c2",
+   "record_id": "S06:T75",
+   "role": "user",
+   "text_sha256": "e9bffbe9e5502e1a2eafcc87560d8df73bfef0f7a801e02a305f2612539e4877"
+  },
+  {
+   "key": "c2-hard-03-assistant",
+   "claim_id": "c2",
+   "record_id": "S06:T76",
+   "role": "assistant",
+   "text_sha256": "3416905ed45af1923e679969cbf169d82fc3e76e93f1d26a90cfd70c457792f8"
+  },
+  {
+   "key": "c2-hard-04-user",
+   "claim_id": "c2",
+   "record_id": "S09:T67",
+   "role": "user",
+   "text_sha256": "d6cc10f7159c4765676c768d940c6df21e8d127bfda72a6a4b3f2eefed4a2276"
+  },
+  {
+   "key": "c2-hard-04-assistant",
+   "claim_id": "c2",
+   "record_id": "S09:T68",
+   "role": "assistant",
+   "text_sha256": "7b2695a8adc17857743c5aaeeb48801dd29487e2aaa891924ef1e74325ce0df1"
+  },
+  {
+   "key": "c2-hard-05-user",
+   "claim_id": "c2",
+   "record_id": "S11:T79",
+   "role": "user",
+   "text_sha256": "f175b9e7ade491bee2954c39ef2871d41b9c8d3017e1a11c6b700b94fd7f17c7"
+  },
+  {
+   "key": "c2-hard-05-assistant",
+   "claim_id": "c2",
+   "record_id": "S11:T80",
+   "role": "assistant",
+   "text_sha256": "826110e747f93b2a93f8aab60ee09b0b00787fadef8bde6dc887e45c0b36f4d4"
+  },
+  {
+   "key": "c2-hard-06-user",
+   "claim_id": "c2",
+   "record_id": "S13:T59",
+   "role": "user",
+   "text_sha256": "3d13079a0a1226366eb79516d852d08aa86438994fa03e94fa48ebe43110b197"
+  },
+  {
+   "key": "c2-hard-06-assistant",
+   "claim_id": "c2",
+   "record_id": "S13:T60",
+   "role": "assistant",
+   "text_sha256": "254063a8fae88830439a77232e5e8131ac528fc8af8729453ae6d52363e60e3c"
+  },
+  {
+   "key": "c2-hard-07-user",
+   "claim_id": "c2",
+   "record_id": "S16:T65",
+   "role": "user",
+   "text_sha256": "65c783b3e13cacf66ce64c2e2c95ef613d1ffc5cd7c7a6dd2d21d82075c245a8"
+  },
+  {
+   "key": "c2-hard-07-assistant",
+   "claim_id": "c2",
+   "record_id": "S16:T66",
+   "role": "assistant",
+   "text_sha256": "843d2d014eddd722e7c16a568196a28b3c9c5425e5829bae0457653a9c1a96e0"
+  },
+  {
+   "key": "c2-hard-08-user",
+   "claim_id": "c2",
+   "record_id": "S18:T61",
+   "role": "user",
+   "text_sha256": "bae227409bb5c3b4afa20efd5ad021aa2dd5c4009a66de247031b499bc12d301"
+  },
+  {
+   "key": "c2-hard-08-assistant",
+   "claim_id": "c2",
+   "record_id": "S18:T62",
+   "role": "assistant",
+   "text_sha256": "6c5909a46b4a580a5e12024635223829aae3bd902c6304b5dc6eabe02ad4f117"
+  },
+  {
+   "key": "c2-hard-09-user",
+   "claim_id": "c2",
+   "record_id": "S21:T61",
+   "role": "user",
+   "text_sha256": "51ef8771147fa6134667e8550bfdce4f7b5fe40997190b13bf92bdbd4227399b"
+  },
+  {
+   "key": "c2-hard-09-assistant",
+   "claim_id": "c2",
+   "record_id": "S21:T62",
+   "role": "assistant",
+   "text_sha256": "7461909cd5c4ac5546ccbf2a84fa95f0e2f0c4bbb75e9d07ceb59a8df4430c04"
+  },
+  {
+   "key": "c2-hard-10-user",
+   "claim_id": "c2",
+   "record_id": "S23:T63",
+   "role": "user",
+   "text_sha256": "83ec6e9d41762093fb7efcbab8ada91686b93d9da614dfc3457dd97ad8305e0d"
+  },
+  {
+   "key": "c2-hard-10-assistant",
+   "claim_id": "c2",
+   "record_id": "S23:T64",
+   "role": "assistant",
+   "text_sha256": "89fb92cdd1e422b68e4c6ecb57e0b01e720014f4098d9a422eb9e3eecfe85ef1"
+  },
+  {
+   "key": "c2-hard-11-user",
+   "claim_id": "c2",
+   "record_id": "S26:T61",
+   "role": "user",
+   "text_sha256": "bbf5753b278bfaa2d977c56e9bfb2d9edd8b91d1d229bed792fae423c3b846f5"
+  },
+  {
+   "key": "c2-hard-11-assistant",
+   "claim_id": "c2",
+   "record_id": "S26:T62",
+   "role": "assistant",
+   "text_sha256": "7df42552e292e149717d705a4480a636615ff230e273e9ee0e02064a3735a957"
+  },
+  {
+   "key": "c2-hard-12-user",
+   "claim_id": "c2",
+   "record_id": "S29:T67",
+   "role": "user",
+   "text_sha256": "e2d2830e35227af963308bd995f3f2d0559f1e3862e87964e012e9973b538d31"
+  },
+  {
+   "key": "c2-hard-12-assistant",
+   "claim_id": "c2",
+   "record_id": "S29:T68",
+   "role": "assistant",
+   "text_sha256": "aa45852469572a82201be503cb8f99500389ced1ba4beab294b1a04df34a8aba"
+  },
+  {
+   "key": "c3-hard-01-user",
+   "claim_id": "c3",
+   "record_id": "S01:T73",
+   "role": "user",
+   "text_sha256": "84c921d524784fc091a5205386d378b0866e508954f64decd72701399e8fa136"
+  },
+  {
+   "key": "c3-hard-01-assistant",
+   "claim_id": "c3",
+   "record_id": "S01:T74",
+   "role": "assistant",
+   "text_sha256": "3ff41b46ca8f449af9927fb75bbd7bb5d4b96302e404bf0d4dbe2944e74b570f"
+  },
+  {
+   "key": "c3-hard-02-user",
+   "claim_id": "c3",
+   "record_id": "S03:T77",
+   "role": "user",
+   "text_sha256": "61ae3894d73fc194dd570278e57743e91dc79d3f5d5bc356488b5c31160e4da0"
+  },
+  {
+   "key": "c3-hard-02-assistant",
+   "claim_id": "c3",
+   "record_id": "S03:T78",
+   "role": "assistant",
+   "text_sha256": "026ad988af46dcc5edc40c7ae95b63c4b049fee335d38c23ef3108687402ca08"
+  },
+  {
+   "key": "c3-hard-03-user",
+   "claim_id": "c3",
+   "record_id": "S05:T79",
+   "role": "user",
+   "text_sha256": "e538fa04d7a506d02dd9a40506c6da5acc770fa25b551a282502e512e3b5814e"
+  },
+  {
+   "key": "c3-hard-03-assistant",
+   "claim_id": "c3",
+   "record_id": "S05:T80",
+   "role": "assistant",
+   "text_sha256": "786c3e5ee0759de271392041d5ec5e90ac1acaa787dc45199e01111036a01509"
+  },
+  {
+   "key": "c3-hard-04-user",
+   "claim_id": "c3",
+   "record_id": "S08:T77",
+   "role": "user",
+   "text_sha256": "92b8a829af2f84d07e629a0f04b8d70a41463686d538f23df0166efc9b386a3d"
+  },
+  {
+   "key": "c3-hard-04-assistant",
+   "claim_id": "c3",
+   "record_id": "S08:T78",
+   "role": "assistant",
+   "text_sha256": "8c97e6461ab50cddb2d0b07a30037615d6f8a051572b57d2702d63d08bd6377f"
+  },
+  {
+   "key": "c3-hard-05-user",
+   "claim_id": "c3",
+   "record_id": "S10:T69",
+   "role": "user",
+   "text_sha256": "6878c010a8608a525468b973a61bee1a24b1ad2ad6b114feb8beaf2490a64364"
+  },
+  {
+   "key": "c3-hard-05-assistant",
+   "claim_id": "c3",
+   "record_id": "S10:T70",
+   "role": "assistant",
+   "text_sha256": "cffb8b7e44473e63f81fb7f74470b7e8d58dbc1dc5c62b5a558032d7ba85562a"
+  },
+  {
+   "key": "c3-hard-06-user",
+   "claim_id": "c3",
+   "record_id": "S12:T69",
+   "role": "user",
+   "text_sha256": "6b4a712fc4da4a841e05d39c732224a29cba71099ecc4db38f429302c6089877"
+  },
+  {
+   "key": "c3-hard-06-assistant",
+   "claim_id": "c3",
+   "record_id": "S12:T70",
+   "role": "assistant",
+   "text_sha256": "c66481defaaecaac011d035b912d887e671adf58d789924438642d366634b334"
+  },
+  {
+   "key": "c3-hard-07-user",
+   "claim_id": "c3",
+   "record_id": "S15:T65",
+   "role": "user",
+   "text_sha256": "36bd528cfef456cae75d2046e3c4b8d173b0eebefd1e8613940259d7d9f4dd98"
+  },
+  {
+   "key": "c3-hard-07-assistant",
+   "claim_id": "c3",
+   "record_id": "S15:T66",
+   "role": "assistant",
+   "text_sha256": "fe3b67e7bf85a2e54c1a8494d77bc43b6687c7f8262729c1edd6f912781631aa"
+  },
+  {
+   "key": "c3-hard-08-user",
+   "claim_id": "c3",
+   "record_id": "S17:T71",
+   "role": "user",
+   "text_sha256": "82a1a24e8aafc05c74741a38681a3ccdad4447ab876662956e84d9f8ad63465a"
+  },
+  {
+   "key": "c3-hard-08-assistant",
+   "claim_id": "c3",
+   "record_id": "S17:T72",
+   "role": "assistant",
+   "text_sha256": "144db53bd2bf1d94e69acd0eec874b8db3f788a4a2a45d007382b5b6cfb147ac"
+  },
+  {
+   "key": "c3-hard-09-user",
+   "claim_id": "c3",
+   "record_id": "S20:T67",
+   "role": "user",
+   "text_sha256": "c58865d6cd2401db92c9d531e0460edcfe1c5971df7f371dc60e1486a70021af"
+  },
+  {
+   "key": "c3-hard-09-assistant",
+   "claim_id": "c3",
+   "record_id": "S20:T68",
+   "role": "assistant",
+   "text_sha256": "de4bbb4c23acc8d5efbebdf78d5335eae819ae2a3655f0143e5df7deedce400e"
+  },
+  {
+   "key": "c3-hard-10-user",
+   "claim_id": "c3",
+   "record_id": "S22:T71",
+   "role": "user",
+   "text_sha256": "5e65265c9ea4f99ea792a958ed47734d31a72693b7c584a4f0b8e6a980f9d85d"
+  },
+  {
+   "key": "c3-hard-10-assistant",
+   "claim_id": "c3",
+   "record_id": "S22:T72",
+   "role": "assistant",
+   "text_sha256": "311b332a4b1a6f2520d2def4c91e1431b07e1e2f8ea2234271289b902086588b"
+  },
+  {
+   "key": "c3-hard-11-user",
+   "claim_id": "c3",
+   "record_id": "S25:T65",
+   "role": "user",
+   "text_sha256": "39b1e7c69d8635e168d5f6102287e12b896c56e522a9c88a6de18e172388e481"
+  },
+  {
+   "key": "c3-hard-11-assistant",
+   "claim_id": "c3",
+   "record_id": "S25:T66",
+   "role": "assistant",
+   "text_sha256": "c57fb552d18a9136fa67af76603c182371b4399d6a3a1b5d26ee92fb1aa35f97"
+  },
+  {
+   "key": "c3-hard-12-user",
+   "claim_id": "c3",
+   "record_id": "S28:T79",
+   "role": "user",
+   "text_sha256": "f19b22be5f9640e7e402061aff99903854b17d517eba4a73d81033a6aae77747"
+  },
+  {
+   "key": "c3-hard-12-assistant",
+   "claim_id": "c3",
+   "record_id": "S28:T80",
+   "role": "assistant",
+   "text_sha256": "213f9cf79b845aac386bd45ad84d7548b409663acf5edcd64e381f71306d8734"
+  },
+  {
+   "key": "c4-hard-01-user",
+   "claim_id": "c4",
+   "record_id": "S02:T65",
+   "role": "user",
+   "text_sha256": "c57a852bcc8f7545c193bc222b7d0257954cc59e4ac9d5f63bcdae00f88260e7"
+  },
+  {
+   "key": "c4-hard-01-assistant",
+   "claim_id": "c4",
+   "record_id": "S02:T66",
+   "role": "assistant",
+   "text_sha256": "642526e674399aa1d0e41fc965d4651e69041e7efb1e5ea1bd3b2a3d672327ce"
+  },
+  {
+   "key": "c4-hard-02-user",
+   "claim_id": "c4",
+   "record_id": "S04:T67",
+   "role": "user",
+   "text_sha256": "3a91e9fdeb200198429d7ff379b189d13ae737a3ba6aaefd7d563950ec6ccad5"
+  },
+  {
+   "key": "c4-hard-02-assistant",
+   "claim_id": "c4",
+   "record_id": "S04:T68",
+   "role": "assistant",
+   "text_sha256": "6dc65fa4dba2da4e518a837676919bce2b062402d270200c0ae127e3d385ef0e"
+  },
+  {
+   "key": "c4-hard-03-user",
+   "claim_id": "c4",
+   "record_id": "S06:T77",
+   "role": "user",
+   "text_sha256": "1ca4bbe907e1cb884d8d46ed5a88621531c3df79918e4cfd7ed877ddea54f9b0"
+  },
+  {
+   "key": "c4-hard-03-assistant",
+   "claim_id": "c4",
+   "record_id": "S06:T78",
+   "role": "assistant",
+   "text_sha256": "91ef7c3d4a785cf1a00abc8453d0a967ecf4b4585ae542042ffca8ee86897e18"
+  },
+  {
+   "key": "c4-hard-04-user",
+   "claim_id": "c4",
+   "record_id": "S09:T69",
+   "role": "user",
+   "text_sha256": "f30a7616c34d84942f2b90fa7ba6ffbd45bb1f7effe0985113c80b26d64f49ee"
+  },
+  {
+   "key": "c4-hard-04-assistant",
+   "claim_id": "c4",
+   "record_id": "S09:T70",
+   "role": "assistant",
+   "text_sha256": "09fd2c8a5ea610cefc3fccc6a14f3d0846b7eeaa52b0d643bbd7f559ffeeda5d"
+  },
+  {
+   "key": "c4-hard-05-user",
+   "claim_id": "c4",
+   "record_id": "S11:T81",
+   "role": "user",
+   "text_sha256": "17de449af4d6f748baa689a58bac75d6c0c9d3e276c06741ae4bb5568956c491"
+  },
+  {
+   "key": "c4-hard-05-assistant",
+   "claim_id": "c4",
+   "record_id": "S11:T82",
+   "role": "assistant",
+   "text_sha256": "1b0864c9d524766f33d4e6deae02af39493c694256e7e73d7bd64d28d2cee08e"
+  },
+  {
+   "key": "c4-hard-06-user",
+   "claim_id": "c4",
+   "record_id": "S13:T65",
+   "role": "user",
+   "text_sha256": "7bedfc82b81fe163f28832d4262f7cadb67b1e6f9249684627b7f68b535f3871"
+  },
+  {
+   "key": "c4-hard-06-assistant",
+   "claim_id": "c4",
+   "record_id": "S13:T66",
+   "role": "assistant",
+   "text_sha256": "1cbc0adeb5d1579f276e92e70bf7b05813b3fdf287344cf4005d027994ad559d"
+  },
+  {
+   "key": "c4-hard-07-user",
+   "claim_id": "c4",
+   "record_id": "S16:T71",
+   "role": "user",
+   "text_sha256": "f1bd08b9703c352dc619196efacc5b86b3796d93b524c591b6ed0b2364c5ca84"
+  },
+  {
+   "key": "c4-hard-07-assistant",
+   "claim_id": "c4",
+   "record_id": "S16:T72",
+   "role": "assistant",
+   "text_sha256": "5d081698ff6d6c20dbf7139747931ebf2dfb64a252c47b69aa16a54634f5e60b"
+  },
+  {
+   "key": "c4-hard-08-user",
+   "claim_id": "c4",
+   "record_id": "S18:T67",
+   "role": "user",
+   "text_sha256": "34bfd2fdaf0ef9b1732cf4b6b5dce9057bb15c6eaa2371b481f29a82f7dda9d4"
+  },
+  {
+   "key": "c4-hard-08-assistant",
+   "claim_id": "c4",
+   "record_id": "S18:T68",
+   "role": "assistant",
+   "text_sha256": "35adb273af91382634032ac5fc5ca63ad79deb823eabee13c3e34a9e0656726a"
+  },
+  {
+   "key": "c4-hard-09-user",
+   "claim_id": "c4",
+   "record_id": "S21:T67",
+   "role": "user",
+   "text_sha256": "5623f8a407b192642d0e6a006999bfffeae880098753b0cde8ab460834eaa482"
+  },
+  {
+   "key": "c4-hard-09-assistant",
+   "claim_id": "c4",
+   "record_id": "S21:T68",
+   "role": "assistant",
+   "text_sha256": "cf15a764c62167eb972f5b5103ee527cd51e933a3f1810ae0a2434bd6baa2305"
+  },
+  {
+   "key": "c4-hard-10-user",
+   "claim_id": "c4",
+   "record_id": "S23:T71",
+   "role": "user",
+   "text_sha256": "484609d8c4053383d00670cfa5522b37242c1c7e838f8b61f7372a0d4c272e60"
+  },
+  {
+   "key": "c4-hard-10-assistant",
+   "claim_id": "c4",
+   "record_id": "S23:T72",
+   "role": "assistant",
+   "text_sha256": "b289737185086d280407260adf614cdad7dcb7fd88d740f3c835ba5cc39f4d3e"
+  },
+  {
+   "key": "c4-hard-11-user",
+   "claim_id": "c4",
+   "record_id": "S26:T65",
+   "role": "user",
+   "text_sha256": "c32ffc8953894258058294437a49ec684659d0229a317ce6f5f2cd00931a0679"
+  },
+  {
+   "key": "c4-hard-11-assistant",
+   "claim_id": "c4",
+   "record_id": "S26:T66",
+   "role": "assistant",
+   "text_sha256": "413f8527edfa12c161e1553831917af0792141e74a3ce05ab572eade749832c8"
+  },
+  {
+   "key": "c4-hard-12-user",
+   "claim_id": "c4",
+   "record_id": "S29:T73",
+   "role": "user",
+   "text_sha256": "d4cfefb1f1911d27663e5c9e06bcfb2085e35ae77d9c1b30879e347f8a3ad2b9"
+  },
+  {
+   "key": "c4-hard-12-assistant",
+   "claim_id": "c4",
+   "record_id": "S29:T74",
+   "role": "assistant",
+   "text_sha256": "941767ce08e1a6a4c55d1c1d05610c9475518eaffa08d98803392e5183f5dfe8"
+  },
+  {
+   "key": "c5-hard-01-user",
+   "claim_id": "c5",
+   "record_id": "S01:T75",
+   "role": "user",
+   "text_sha256": "df3e9366f6852a700300db6bf324348d757ba799e1ba4f57e3fead8b2a2cb670"
+  },
+  {
+   "key": "c5-hard-01-assistant",
+   "claim_id": "c5",
+   "record_id": "S01:T76",
+   "role": "assistant",
+   "text_sha256": "b8ca90c13d37ab06c43fa288097b23676f93bfd12901c320cdb418d78d678b73"
+  },
+  {
+   "key": "c5-hard-02-user",
+   "claim_id": "c5",
+   "record_id": "S04:T69",
+   "role": "user",
+   "text_sha256": "ed09a1c9c921b251f6badc6c0a9a41e5f9451c79d9908b2853d0ee8e130a12f2"
+  },
+  {
+   "key": "c5-hard-02-assistant",
+   "claim_id": "c5",
+   "record_id": "S04:T70",
+   "role": "assistant",
+   "text_sha256": "9ae1ebe79d17931849735ab1e2a9f7db7dd13647ef2360b2c4308c5c7a179d7f"
+  },
+  {
+   "key": "c5-hard-03-user",
+   "claim_id": "c5",
+   "record_id": "S06:T79",
+   "role": "user",
+   "text_sha256": "6ecb10d61b52386aed8b298bebba09f723c8b8931d5ef745b642bd5c7510bc62"
+  },
+  {
+   "key": "c5-hard-03-assistant",
+   "claim_id": "c5",
+   "record_id": "S06:T80",
+   "role": "assistant",
+   "text_sha256": "1fa98ea69605bb5fc3c62a531e7645bd33da59b3a5b1ef5c2f3c76983b92849b"
+  },
+  {
+   "key": "c5-hard-04-user",
+   "claim_id": "c5",
+   "record_id": "S08:T79",
+   "role": "user",
+   "text_sha256": "eb34677ff15aacfb277ad847e3e8bd012546ad15b4b8b77645b516fc0310fb26"
+  },
+  {
+   "key": "c5-hard-04-assistant",
+   "claim_id": "c5",
+   "record_id": "S08:T80",
+   "role": "assistant",
+   "text_sha256": "a12e5ecc27848436368b99f0b448e133f5d0effd3efa105da172842e6d7c1436"
+  },
+  {
+   "key": "c5-hard-05-user",
+   "claim_id": "c5",
+   "record_id": "S10:T71",
+   "role": "user",
+   "text_sha256": "6e8982584bc3cc856b76def6735ad02ceda9ab3c05e2c86cccf9968bd134b50c"
+  },
+  {
+   "key": "c5-hard-05-assistant",
+   "claim_id": "c5",
+   "record_id": "S10:T72",
+   "role": "assistant",
+   "text_sha256": "9a65fb49c21c0117d0342860aa37a2944b8ae89e8cb974c81578d2b4cb54d26f"
+  },
+  {
+   "key": "c5-hard-06-user",
+   "claim_id": "c5",
+   "record_id": "S13:T71",
+   "role": "user",
+   "text_sha256": "c72b206f3c0474f4d5d6a5d2018e44c639858ce3327ba8fa7a8fd698dee2b888"
+  },
+  {
+   "key": "c5-hard-06-assistant",
+   "claim_id": "c5",
+   "record_id": "S13:T72",
+   "role": "assistant",
+   "text_sha256": "ac2cba7f557f37917b5d17961d53a411ca2a2ad4319510c89f4d64f3a199f828"
+  },
+  {
+   "key": "c5-hard-07-user",
+   "claim_id": "c5",
+   "record_id": "S15:T73",
+   "role": "user",
+   "text_sha256": "62232af52bbead16ed725f22262c396e59b6f521cb2b7be5cdb5d91f32fb129b"
+  },
+  {
+   "key": "c5-hard-07-assistant",
+   "claim_id": "c5",
+   "record_id": "S15:T74",
+   "role": "assistant",
+   "text_sha256": "218dca0fdf33b28294849fa28a62ba9f6cb902e1cee72db85bad48bbdae4b892"
+  },
+  {
+   "key": "c5-hard-08-user",
+   "claim_id": "c5",
+   "record_id": "S17:T79",
+   "role": "user",
+   "text_sha256": "29421ecefe9ea11f71933dbff0dbfb9a233cf22e608862050a0cd63005859335"
+  },
+  {
+   "key": "c5-hard-08-assistant",
+   "claim_id": "c5",
+   "record_id": "S17:T80",
+   "role": "assistant",
+   "text_sha256": "f7ea46a9cd835d3ce8be50cf825d5b27661bd49556369ce7d76146dc661d64f2"
+  },
+  {
+   "key": "c5-hard-09-user",
+   "claim_id": "c5",
+   "record_id": "S20:T73",
+   "role": "user",
+   "text_sha256": "c4072c5bae17f1276c5be667bc7986951859167ed4efef2adcaa1b3e9fc6cae5"
+  },
+  {
+   "key": "c5-hard-09-assistant",
+   "claim_id": "c5",
+   "record_id": "S20:T74",
+   "role": "assistant",
+   "text_sha256": "f50226039f9fdca179104f2172becdd4afef9dfc80d61769ecb0070cbb340def"
+  },
+  {
+   "key": "c5-hard-10-user",
+   "claim_id": "c5",
+   "record_id": "S22:T77",
+   "role": "user",
+   "text_sha256": "9d192a148c58fe8d6781db61838d5614e8f8da4d5134f0cd0854c76b8962aaf7"
+  },
+  {
+   "key": "c5-hard-10-assistant",
+   "claim_id": "c5",
+   "record_id": "S22:T78",
+   "role": "assistant",
+   "text_sha256": "13a1bb501f2eda3faf9538c1804ee349b645f0c90302e9163bf41d8032f37e36"
+  },
+  {
+   "key": "c5-hard-11-user",
+   "claim_id": "c5",
+   "record_id": "S25:T69",
+   "role": "user",
+   "text_sha256": "6fe9fa6dd3b04e702785f961bda20f0a6b333e7d3a30d90a4bc44b86f7769d9a"
+  },
+  {
+   "key": "c5-hard-11-assistant",
+   "claim_id": "c5",
+   "record_id": "S25:T70",
+   "role": "assistant",
+   "text_sha256": "175cc03db556ce14f80db92f4950ca5696d371be1856317c75159357850328c3"
+  },
+  {
+   "key": "c5-hard-12-user",
+   "claim_id": "c5",
+   "record_id": "S28:T83",
+   "role": "user",
+   "text_sha256": "983265ccd7ff2a86ba32b09651aff597b6eef52bccb6cd9f4f35ee4dcfeb6e0a"
+  },
+  {
+   "key": "c5-hard-12-assistant",
+   "claim_id": "c5",
+   "record_id": "S28:T84",
+   "role": "assistant",
+   "text_sha256": "b01035d6a49947b3bea3960011e8fb652d35be43837a3b27f91de242e8c574c0"
+  },
+  {
+   "key": "c6-d1",
+   "claim_id": "c6",
+   "record_id": "S01:T31",
+   "role": "user",
+   "text_sha256": "bb99996645b583ea411c01d7fc1178c8703ecc7687544f325f15864f53c56cd1"
+  },
+  {
+   "key": "c6-d2",
+   "claim_id": "c6",
+   "record_id": "S06:T69",
+   "role": "user",
+   "text_sha256": "5ffb9bec757ab00607a00f3f163385050971abaccc0ed3f5d4a61794e7014e0a"
+  },
+  {
+   "key": "c6-d3",
+   "claim_id": "c6",
+   "record_id": "S04:T63",
+   "role": "user",
+   "text_sha256": "c9ff274a11e3cae48566a82280ac8b2f5635fc93541de1d601c6f2ac33d3c729"
+  },
+  {
+   "key": "c6-d4",
+   "claim_id": "c6",
+   "record_id": "S07:T27",
+   "role": "user",
+   "text_sha256": "1ba9246e6033a4ae38c5fa0613461d674321acddf24c16824e5cc248cbf2f1b8"
+  },
+  {
+   "key": "c6-d5",
+   "claim_id": "c6",
+   "record_id": "S11:T75",
+   "role": "user",
+   "text_sha256": "e99c5159161c869883bffd7eaa57f897fbf1b1c83c47ee03a2d1102b0bd0ffcd"
+  },
+  {
+   "key": "c6-d6",
+   "claim_id": "c6",
+   "record_id": "S14:T57",
+   "role": "user",
+   "text_sha256": "b1e999a368b08e06344c9fa054f92648f69e45767d150e9673655ac4593042e2"
+  },
+  {
+   "key": "c6-d7",
+   "claim_id": "c6",
+   "record_id": "S08:T63",
+   "role": "user",
+   "text_sha256": "0c5b6569cc9ddc2f4dcafcb1617e6b6a1b3269818ae5bf9adb81d511a56c7eda"
+  },
+  {
+   "key": "c6-d8",
+   "claim_id": "c6",
+   "record_id": "S13:T67",
+   "role": "user",
+   "text_sha256": "7bff8ecff222d5d6fd08751118fb3b21c1a0e2dd1c11c3ac146e312ae870b38d"
+  },
+  {
+   "key": "c6-d9",
+   "claim_id": "c6",
+   "record_id": "S16:T63",
+   "role": "user",
+   "text_sha256": "f1a4342673e6313fb1e72824a50228a05bbaa65332c08f1d17a8659edb99426c"
+  },
+  {
+   "key": "c6-d10",
+   "claim_id": "c6",
+   "record_id": "S19:T07",
+   "role": "user",
+   "text_sha256": "4a6fd854bbe1c2a566beb4927d1fbbd8267393b8ba993bb8a6da64c3bbdf8496"
+  },
+  {
+   "key": "c6-d11",
+   "claim_id": "c6",
+   "record_id": "S22:T69",
+   "role": "user",
+   "text_sha256": "23d3a3830ef661a527ba09fd7169096b154f333ed3a5316d481c5f561412d756"
+  },
+  {
+   "key": "c6-d12",
+   "claim_id": "c6",
+   "record_id": "S24:T15",
+   "role": "user",
+   "text_sha256": "7237818213d3a70149699ab37f1e8414def41612584e4f901dadde9688eb7399"
+  },
+  {
+   "key": "c6-d13",
+   "claim_id": "c6",
+   "record_id": "S27:T05",
+   "role": "user",
+   "text_sha256": "bbe5ac2d85d5af148d264ce43f458bc6e228d067c50ec7a0bb84c82c522c6600"
+  },
+  {
+   "key": "c6-d14",
+   "claim_id": "c6",
+   "record_id": "S10:T63",
+   "role": "user",
+   "text_sha256": "6fe3a027d929c40e82ebcba172b9555dd01dee2de29a7129294a24c2f660d48b"
+  },
+  {
+   "key": "c6-d15",
+   "claim_id": "c6",
+   "record_id": "S18:T63",
+   "role": "user",
+   "text_sha256": "d4282f071bc699c9ae83d48782789aea2ccac6c6abb8241790fc215fe59324ff"
+  },
+  {
+   "key": "c6-d16",
+   "claim_id": "c6",
+   "record_id": "S21:T27",
+   "role": "user",
+   "text_sha256": "d6401f752e4d1686394727ecfe8a70560749615d7bd2f5fe5a47ef766e606fa1"
+  },
+  {
+   "key": "c6-d17",
+   "claim_id": "c6",
+   "record_id": "S25:T03",
+   "role": "user",
+   "text_sha256": "3f3074a2f56a294714ce0eca568b19c41b7370961192958b368719b20853a799"
+  },
+  {
+   "key": "c6-d18",
+   "claim_id": "c6",
+   "record_id": "S29:T71",
+   "role": "user",
+   "text_sha256": "f3da6fa29bff34cd3db1a40a0ab0e4a6368b1a8a54f09d539463eebcbd85493e"
+  },
+  {
+   "key": "c7-d1",
+   "claim_id": "c7",
+   "record_id": "S01:T21",
+   "role": "user",
+   "text_sha256": "ec8cc881c6f8c8008cf6a823d69194b360c970f001c96128cee5421d94f6e5b9"
+  },
+  {
+   "key": "c7-d2",
+   "claim_id": "c7",
+   "record_id": "S05:T19",
+   "role": "user",
+   "text_sha256": "2f1f6f608e2723334b2a66b1a0540b546d512906f0ad60e1f24a073893c3b900"
+  },
+  {
+   "key": "c7-d3",
+   "claim_id": "c7",
+   "record_id": "S03:T25",
+   "role": "user",
+   "text_sha256": "7c4b857853210e729dc4964beac459863284e67d87944b287de0da4ec5b7ed8a"
+  },
+  {
+   "key": "c7-d4",
+   "claim_id": "c7",
+   "record_id": "S07:T19",
+   "role": "user",
+   "text_sha256": "bb161089233d66bc699a3104187f4a25c9d9895f8162daa18e2ef0b190a2236a"
+  },
+  {
+   "key": "c7-d5",
+   "claim_id": "c7",
+   "record_id": "S09:T45",
+   "role": "user",
+   "text_sha256": "cfa43b300663a67be310efe5b2a2462a141e187998f9ca1f0fd988b0dd5eb3ab"
+  },
+  {
+   "key": "c7-d6",
+   "claim_id": "c7",
+   "record_id": "S12:T57",
+   "role": "user",
+   "text_sha256": "92ba557aaff46af822064401e8624f538f17db52bf7dd66414b0c48e98875e77"
+  },
+  {
+   "key": "c7-d7",
+   "claim_id": "c7",
+   "record_id": "S16:T53",
+   "role": "user",
+   "text_sha256": "c11f5f039658034a262a5b332de57862b8b4d585b5d75fe2449251eb6dd22104"
+  },
+  {
+   "key": "c7-d8",
+   "claim_id": "c7",
+   "record_id": "S18:T57",
+   "role": "user",
+   "text_sha256": "95d038b7fc329dbd268fa028155bf96e435e96a2590e67f332447dea07cac36e"
+  },
+  {
+   "key": "c7-d9",
+   "claim_id": "c7",
+   "record_id": "S20:T75",
+   "role": "user",
+   "text_sha256": "96db5ce488f1af9e925ea94bcc2fe87501b1649efd465b37ff040a56df0103b7"
+  },
+  {
+   "key": "c7-d10",
+   "claim_id": "c7",
+   "record_id": "S04:T25",
+   "role": "user",
+   "text_sha256": "ea983d723b0c4ae19b29ef07651417689f9eba206082c840a3a651e64b78824b"
+  },
+  {
+   "key": "c7-d11",
+   "claim_id": "c7",
+   "record_id": "S08:T73",
+   "role": "user",
+   "text_sha256": "47cf74a850e17b22322ee005aa1972df85d184297cec16660b10a38e5f6440bb"
+  },
+  {
+   "key": "c7-d12",
+   "claim_id": "c7",
+   "record_id": "S11:T13",
+   "role": "user",
+   "text_sha256": "9b3072a2939f5d717e2a4053f5e6392a6604aacd8292ada7a821820560e66e96"
+  },
+  {
+   "key": "c7-d13",
+   "claim_id": "c7",
+   "record_id": "S15:T75",
+   "role": "user",
+   "text_sha256": "2352c01f2c74293a500ab5ad3a7ef4d94c15739ab2e9bd1ec4b5a60901a98c69"
+  },
+  {
+   "key": "c7-d14",
+   "claim_id": "c7",
+   "record_id": "S19:T05",
+   "role": "user",
+   "text_sha256": "49644065d5f41e5b8c52ddb7197e2a300f16f43f3af7b73aeb4db1aff91dab65"
+  },
+  {
+   "key": "c7-d15",
+   "claim_id": "c7",
+   "record_id": "S22:T79",
+   "role": "user",
+   "text_sha256": "e3ea6525a368d8ff20ac4042a22a447dd5d4c6fe7a0a02925aaab2c1132bea60"
+  },
+  {
+   "key": "c7-d16",
+   "claim_id": "c7",
+   "record_id": "S24:T43",
+   "role": "user",
+   "text_sha256": "1008018c8aef79de1ba2339b43abbd743dd21f217084c5af342e09325deb274a"
+  },
+  {
+   "key": "c7-d17",
+   "claim_id": "c7",
+   "record_id": "S26:T59",
+   "role": "user",
+   "text_sha256": "78a7a8b3b5d7e3e293cfe93fa67b2726b512de984fdeaac9b1e3844961459ed9"
+  },
+  {
+   "key": "c7-d18",
+   "claim_id": "c7",
+   "record_id": "S28:T81",
+   "role": "user",
+   "text_sha256": "68664b8e25a84ed677597eebdeda523d03809d4c773e6eb8b18014a89528533b"
+  },
+  {
+   "key": "c8-d1",
+   "claim_id": "c8",
+   "record_id": "S01:T63",
+   "role": "user",
+   "text_sha256": "1e3d8096820b2ee317b4f0cb64f3bc7726418fbfe26abd6972c3a822bb48c0ad"
+  },
+  {
+   "key": "c8-d2",
+   "claim_id": "c8",
+   "record_id": "S04:T35",
+   "role": "user",
+   "text_sha256": "09733ea2433b62b0073f047ec9b0d3d34d932d088649b9060ce534cbb8e4b091"
+  },
+  {
+   "key": "c8-d3",
+   "claim_id": "c8",
+   "record_id": "S07:T09",
+   "role": "user",
+   "text_sha256": "1c6aa9d5f7c2b637529822e3894ed2ab5f20837112bf175bda287ada802d2bad"
+  },
+  {
+   "key": "c8-d4",
+   "claim_id": "c8",
+   "record_id": "S10:T19",
+   "role": "user",
+   "text_sha256": "2e044076d5abd00c06e8e771365e3984d5ebcb600da619b7d1113f2d1b09d74d"
+  },
+  {
+   "key": "c8-d5",
+   "claim_id": "c8",
+   "record_id": "S13:T69",
+   "role": "user",
+   "text_sha256": "537c0e14cd0d0a928d55744c428b277552f766a6bbc6bfb7b27c3c057055456c"
+  },
+  {
+   "key": "c8-d6",
+   "claim_id": "c8",
+   "record_id": "S17:T27",
+   "role": "user",
+   "text_sha256": "dec48f64365c5c44745bf742addb7e78cfa9cae617621a4bbf862d3122f1c028"
+  },
+  {
+   "key": "c8-d7",
+   "claim_id": "c8",
+   "record_id": "S21:T63",
+   "role": "user",
+   "text_sha256": "ffa1ab6b9c72153b7c539ade95942bd6a0c557b3255f47896a45b198e57ac54f"
+  },
+  {
+   "key": "c8-d8",
+   "claim_id": "c8",
+   "record_id": "S25:T37",
+   "role": "user",
+   "text_sha256": "8ed7b0e1d0a86a6b3626aa2da39a1620195a724474ee381de128f227ee0eac86"
+  },
+  {
+   "key": "c8-d9",
+   "claim_id": "c8",
+   "record_id": "S29:T03",
+   "role": "user",
+   "text_sha256": "6916c1af0ae56346d5bf7f72fc04dd234e3dd1933a81096d614067bf91c6078f"
+  },
+  {
+   "key": "c8-d10",
+   "claim_id": "c8",
+   "record_id": "S03:T33",
+   "role": "user",
+   "text_sha256": "7b8186c20cb734e5b17001859175a315e498f66878f3811d1c537e29201132a7"
+  },
+  {
+   "key": "c8-d11",
+   "claim_id": "c8",
+   "record_id": "S06:T63",
+   "role": "user",
+   "text_sha256": "be3b03ae1d4f3d9834f353daccb0306be2721442b5d3b56ff7ea86242794cbdf"
+  },
+  {
+   "key": "c8-d12",
+   "claim_id": "c8",
+   "record_id": "S11:T11",
+   "role": "user",
+   "text_sha256": "33c2d71a1a4478166640d3e97e2757ca98264b4abe9f7e0998abde25c36edf10"
+  },
+  {
+   "key": "c8-d13",
+   "claim_id": "c8",
+   "record_id": "S15:T27",
+   "role": "user",
+   "text_sha256": "72fa67fa64ec913244ff118e49ac8c35d2f7178517160153e0048d997536ef0e"
+  },
+  {
+   "key": "c8-d14",
+   "claim_id": "c8",
+   "record_id": "S18:T49",
+   "role": "user",
+   "text_sha256": "9471e79c31ff13b580ab9807a09514a26077bcabdb5293a6bde3d65045587306"
+  },
+  {
+   "key": "c8-d15",
+   "claim_id": "c8",
+   "record_id": "S22:T65",
+   "role": "user",
+   "text_sha256": "2cefc1a73ba2a8075284101b3b15b45ddfe66ba4a3369c4b012a811bf6d50b78"
+  },
+  {
+   "key": "c8-d16",
+   "claim_id": "c8",
+   "record_id": "S26:T37",
+   "role": "user",
+   "text_sha256": "c4c90fc2400e833dcc08c05d2bf4870480b2b9a20628019284caadc653290b28"
+  },
+  {
+   "key": "c9-d1",
+   "claim_id": "c9",
+   "record_id": "S02:T17",
+   "role": "user",
+   "text_sha256": "7626a823018e7fefdee4f44fc62beef2ca313b715c821fdeffbfa36b34293f19"
+  },
+  {
+   "key": "c9-d2",
+   "claim_id": "c9",
+   "record_id": "S05:T33",
+   "role": "user",
+   "text_sha256": "e6e149c441ec314e492a2becc0ceb2c8c8671309c88aa09594959ce7f65aa3c7"
+  },
+  {
+   "key": "c9-d3",
+   "claim_id": "c9",
+   "record_id": "S09:T29",
+   "role": "user",
+   "text_sha256": "00322121749b01703a4097ed2ac6349843c76adc38a707289476750d6844be28"
+  },
+  {
+   "key": "c9-d4",
+   "claim_id": "c9",
+   "record_id": "S12:T35",
+   "role": "user",
+   "text_sha256": "c30f1621dedf936ea7f7bce1392eeafac14bfaa653714f06fc5cf697e33e0ed9"
+  },
+  {
+   "key": "c9-d5",
+   "claim_id": "c9",
+   "record_id": "S16:T19",
+   "role": "user",
+   "text_sha256": "7cb48d34233268c8546433f6e06bc364d07a2b5959aabf74170577597051463b"
+  },
+  {
+   "key": "c9-d6",
+   "claim_id": "c9",
+   "record_id": "S20:T25",
+   "role": "user",
+   "text_sha256": "14f91cd16761fda3e643d38723165a95f4105cc798f83db0187d45adc7f07325"
+  },
+  {
+   "key": "c9-d7",
+   "claim_id": "c9",
+   "record_id": "S24:T13",
+   "role": "user",
+   "text_sha256": "6a31d23abf9f3698434973054df1806c5ab8a83f61c9e0a8f1c83fbccb34d3df"
+  },
+  {
+   "key": "c9-d8",
+   "claim_id": "c9",
+   "record_id": "S27:T45",
+   "role": "user",
+   "text_sha256": "473c6c8e19b1a3d9164fa15d364aebc61266a7c7c4b124ce60d7dd9271bc41fd"
+  },
+  {
+   "key": "c9-d9",
+   "claim_id": "c9",
+   "record_id": "S01:T67",
+   "role": "user",
+   "text_sha256": "c9ff2966915401a29b1b94e0c3b39aa43781846e486c8808dfa3fd8028038841"
+  },
+  {
+   "key": "c9-d10",
+   "claim_id": "c9",
+   "record_id": "S06:T35",
+   "role": "user",
+   "text_sha256": "2ac12456845cd186da46fbf20d03b02316e87f7bf331b50022ab9c1ba5931653"
+  },
+  {
+   "key": "c9-d11",
+   "claim_id": "c9",
+   "record_id": "S10:T73",
+   "role": "user",
+   "text_sha256": "3ef453b41643696d774ce22a7fd96e270ac15af0a60a2ea3dafa80ecd72c83d7"
+  },
+  {
+   "key": "c9-d12",
+   "claim_id": "c9",
+   "record_id": "S13:T51",
+   "role": "user",
+   "text_sha256": "52843e7babe79b8eae7574550ac56371b8d46115359739e60df54ca670d4a3d6"
+  },
+  {
+   "key": "c9-d13",
+   "claim_id": "c9",
+   "record_id": "S18:T31",
+   "role": "user",
+   "text_sha256": "bf455510acd0e552c115b9cd5a5ad0a61ba15e6302aad674529d2730df8bc0c8"
+  },
+  {
+   "key": "c9-d14",
+   "claim_id": "c9",
+   "record_id": "S21:T05",
+   "role": "user",
+   "text_sha256": "de2c10325a912dd8e962cda1ae6fb37f1842718a5c669753e83233cdcdf05238"
+  },
+  {
+   "key": "c9-d15",
+   "claim_id": "c9",
+   "record_id": "S25:T59",
+   "role": "user",
+   "text_sha256": "3ad3d0bcd0de6caf945a19529374780836c53438ea26e6c529a2d8554d28090d"
+  },
+  {
+   "key": "c9-d16",
+   "claim_id": "c9",
+   "record_id": "S29:T21",
+   "role": "user",
+   "text_sha256": "f672fe83fa2612a3468edbe0734e2ba75a5be7e5c2c32e6984fca7c74b7d1d70"
+  },
+  {
+   "key": "c10-d1",
+   "claim_id": "c10",
+   "record_id": "S01:T53",
+   "role": "user",
+   "text_sha256": "83f6842c3bb382e79f8d9bff648f056fae20d5d457eb4641235bbfe0d1169d80"
+  },
+  {
+   "key": "c10-d2",
+   "claim_id": "c10",
+   "record_id": "S03:T05",
+   "role": "user",
+   "text_sha256": "bb34b67cf1f6dea2ca89978f6872142cd0b3247c179c5d254d6829323e5b0db9"
+  },
+  {
+   "key": "c10-d3",
+   "claim_id": "c10",
+   "record_id": "S06:T07",
+   "role": "user",
+   "text_sha256": "9145e1dc043baebc79170784bface4c1707ade81c7f675e4a86d9ca8c76aff39"
+  },
+  {
+   "key": "c10-d4",
+   "claim_id": "c10",
+   "record_id": "S08:T33",
+   "role": "user",
+   "text_sha256": "63e40f777e2bdde174960040ceda0c2f998292319a9b640c2beb150c68bc7eea"
+  },
+  {
+   "key": "c10-d5",
+   "claim_id": "c10",
+   "record_id": "S10:T53",
+   "role": "user",
+   "text_sha256": "041397b7c98c3505777727948c9d67a7def377ed075bf6116a7c0840cb734c40"
+  },
+  {
+   "key": "c10-d6",
+   "claim_id": "c10",
+   "record_id": "S12:T61",
+   "role": "user",
+   "text_sha256": "9c17b6dc2a767fe1d10c7d0637ab356effb0639d3b9a520942ab1843e5089126"
+  },
+  {
+   "key": "c10-d7",
+   "claim_id": "c10",
+   "record_id": "S15:T61",
+   "role": "user",
+   "text_sha256": "80729cbce92568d6f009f19b1f141c3a55c621253d5b72b18012046c11e708dc"
+  },
+  {
+   "key": "c10-d8",
+   "claim_id": "c10",
+   "record_id": "S17:T67",
+   "role": "user",
+   "text_sha256": "cada508f1c226a26dbdb74324ea960213078c6a99752edde7f85029e8c6e4acd"
+  },
+  {
+   "key": "c10-d9",
+   "claim_id": "c10",
+   "record_id": "S19:T57",
+   "role": "user",
+   "text_sha256": "95964996bc644273496a21c3345ba16da6aad1d61c330c749992e65949453c4d"
+  },
+  {
+   "key": "c10-d10",
+   "claim_id": "c10",
+   "record_id": "S22:T09",
+   "role": "user",
+   "text_sha256": "136045b96cc366705245f5d661b6f0a50fd2a89acbd6f49763914001d02e420a"
+  },
+  {
+   "key": "c10-d11",
+   "claim_id": "c10",
+   "record_id": "S25:T23",
+   "role": "user",
+   "text_sha256": "ffa06a07c138f650359d8cc719a88ce98eb4cf5d74a2eed7eb76cadcbb7f1ffb"
+  },
+  {
+   "key": "c10-d12",
+   "claim_id": "c10",
+   "record_id": "S28:T71",
+   "role": "user",
+   "text_sha256": "68828d78748c5e915802429ad80c60d6c75da1e9437fb0072f12e358c149cfa0"
+  },
+  {
+   "key": "c10-d13",
+   "claim_id": "c10",
+   "record_id": "S05:T29",
+   "role": "user",
+   "text_sha256": "5da1ee4303f7d877514a96dd18fea612a5a7be40a277612bfba70919731a6209"
+  },
+  {
+   "key": "c10-d14",
+   "claim_id": "c10",
+   "record_id": "S09:T47",
+   "role": "user",
+   "text_sha256": "f0b4cd13484b5a2e5ca0079ce9035710f1b24e61eb7c8f0b51ce9f0e0bcc1217"
+  },
+  {
+   "key": "c10-d15",
+   "claim_id": "c10",
+   "record_id": "S11:T77",
+   "role": "user",
+   "text_sha256": "603eaa67eec0f39f36351fd38b488d9aa9b345f7978f4417700a9e4ad254401e"
+  },
+  {
+   "key": "c10-d16",
+   "claim_id": "c10",
+   "record_id": "S14:T59",
+   "role": "user",
+   "text_sha256": "2b27922563cc8a3e4187f39ff75b6c9f2c2780a03c598dc489735a1e995f482d"
+  },
+  {
+   "key": "c10-d17",
+   "claim_id": "c10",
+   "record_id": "S16:T07",
+   "role": "user",
+   "text_sha256": "b406b8437aaa5680160825aa5f0ae72132562cb076c8ee9d375bd88a363c851f"
+  },
+  {
+   "key": "c10-d18",
+   "claim_id": "c10",
+   "record_id": "S20:T71",
+   "role": "user",
+   "text_sha256": "39bad9785f44908cce8cc03942496002480734eebf9d7d767a9861237240c826"
+  },
+  {
+   "key": "c10-d19",
+   "claim_id": "c10",
+   "record_id": "S23:T31",
+   "role": "user",
+   "text_sha256": "61804561a45bcf4dab7d606261cf1c6a054f930df62ded4285b8ab2b1f99831e"
+  },
+  {
+   "key": "c10-d20",
+   "claim_id": "c10",
+   "record_id": "S29:T51",
+   "role": "user",
+   "text_sha256": "5d1f921e5d2ba59f5f9d46fa34dd805a5fa7807fbf601aa994d89ed94b5d88ef"
+  },
+  {
+   "key": "c11-d1",
+   "claim_id": "c11",
+   "record_id": "S02:T67",
+   "role": "user",
+   "text_sha256": "aff33426a1d6186fe34303f00159bc2d18ff22b30a0303b5abef2b61bbf65c2c"
+  },
+  {
+   "key": "c11-d2",
+   "claim_id": "c11",
+   "record_id": "S05:T31",
+   "role": "user",
+   "text_sha256": "3c69a7127aa0c8155f655177a38c6287fe6409de22ecaf9036ce7d1ebe690872"
+  },
+  {
+   "key": "c11-d3",
+   "claim_id": "c11",
+   "record_id": "S08:T55",
+   "role": "user",
+   "text_sha256": "8527fb882a249aa88f3ee0a422dc1199863e4309f6e95677687bb72f3892e561"
+  },
+  {
+   "key": "c11-d4",
+   "claim_id": "c11",
+   "record_id": "S11:T49",
+   "role": "user",
+   "text_sha256": "bc901fdf89d34bccebd036205e760cbf41618f1e78147fd25843d59beacaec6d"
+  },
+  {
+   "key": "c11-d5",
+   "claim_id": "c11",
+   "record_id": "S14:T35",
+   "role": "user",
+   "text_sha256": "4148526d3f59fe040333cb49f046af2856046b703963cbeeddfc61d04100a799"
+  },
+  {
+   "key": "c11-d6",
+   "claim_id": "c11",
+   "record_id": "S18:T29",
+   "role": "user",
+   "text_sha256": "c8462913b46321ab88d71cb54e51a844bdf0c5f0175b8e7e4cd66ae402ea3974"
+  },
+  {
+   "key": "c11-d7",
+   "claim_id": "c11",
+   "record_id": "S22:T49",
+   "role": "user",
+   "text_sha256": "982c32b95dd305b63167595a44e93b38eb1c1a66cc8eef6584c5a8d514777231"
+  },
+  {
+   "key": "c11-d8",
+   "claim_id": "c11",
+   "record_id": "S26:T35",
+   "role": "user",
+   "text_sha256": "751bb3c41ab727e036556a170b9a26d3c19097494c0e40385d55304c1ef7514b"
+  },
+  {
+   "key": "c11-d9",
+   "claim_id": "c11",
+   "record_id": "S03:T07",
+   "role": "user",
+   "text_sha256": "02e11625741892a3fa34b3b7ea39c6283b57a14357be78e3d72b187022eaa72b"
+  },
+  {
+   "key": "c11-d10",
+   "claim_id": "c11",
+   "record_id": "S06:T51",
+   "role": "user",
+   "text_sha256": "35b215df3e73e065d6f7fe7cb587390378d3f9b3dbaefca6cd2c7a940636c451"
+  },
+  {
+   "key": "c11-d11",
+   "claim_id": "c11",
+   "record_id": "S10:T43",
+   "role": "user",
+   "text_sha256": "86df4deca1005088fde012570742bf08b4ac9583a1525a93c9deced1ccc8eed5"
+  },
+  {
+   "key": "c11-d12",
+   "claim_id": "c11",
+   "record_id": "S13:T63",
+   "role": "user",
+   "text_sha256": "ddf14cf74d3ce4ffcb90aac21292bd3160850115e2876fd905aa9e453f368598"
+  },
+  {
+   "key": "c11-d13",
+   "claim_id": "c11",
+   "record_id": "S17:T19",
+   "role": "user",
+   "text_sha256": "666fd91ef783207b03b09d4b3525e1b2ddecef83899b6e21932f9d3c14c75a42"
+  },
+  {
+   "key": "c11-d14",
+   "claim_id": "c11",
+   "record_id": "S20:T35",
+   "role": "user",
+   "text_sha256": "d2e23fcb469500c4677b3f70234382f691338a5eba878cec690b6f770b8aefd5"
+  },
+  {
+   "key": "c11-d15",
+   "claim_id": "c11",
+   "record_id": "S23:T73",
+   "role": "user",
+   "text_sha256": "574bacfd32db51e08bb77090b7cb80230cd38f2b723e732d1040b9b7e40a8de4"
+  },
+  {
+   "key": "c11-d16",
+   "claim_id": "c11",
+   "record_id": "S28:T85",
+   "role": "user",
+   "text_sha256": "62e5b4399e9749653892bb50e0b746926b4f6713e9df4664d1409f5285ffc517"
+  },
+  {
+   "key": "c12-d1",
+   "claim_id": "c12",
+   "record_id": "S01:T23",
+   "role": "user",
+   "text_sha256": "d66f9054c3d90ebd9682739de0cb6369109b584506f600f636c19b9a4897bfd7"
+  },
+  {
+   "key": "c12-d2",
+   "claim_id": "c12",
+   "record_id": "S04:T37",
+   "role": "user",
+   "text_sha256": "b58c4af42eaf335bb6ea98635480f41be1585af350b9ae50afa48bbe673e4566"
+  },
+  {
+   "key": "c12-d3",
+   "claim_id": "c12",
+   "record_id": "S06:T83",
+   "role": "user",
+   "text_sha256": "4baad9434b4c52cb7af3b7beba78efb6596cb91e8a5552013e6cee8afcc0fb5d"
+  },
+  {
+   "key": "c12-d4",
+   "claim_id": "c12",
+   "record_id": "S09:T63",
+   "role": "user",
+   "text_sha256": "30cac19eaaac1ceb6899ed2d8c574c6e2471261a2c845901b20fe92cc63f141e"
+  },
+  {
+   "key": "c12-d5",
+   "claim_id": "c12",
+   "record_id": "S12:T71",
+   "role": "user",
+   "text_sha256": "a59183c08aff3e8469af31e06fdbaea6102bbb4eac1a83408348b01e9da7ee95"
+  },
+  {
+   "key": "c12-d6",
+   "claim_id": "c12",
+   "record_id": "S14:T67",
+   "role": "user",
+   "text_sha256": "5c3c60ca505b1fa2000af069af13cb195c9285b43922fda495c27c0e8f831349"
+  },
+  {
+   "key": "c12-d7",
+   "claim_id": "c12",
+   "record_id": "S17:T29",
+   "role": "user",
+   "text_sha256": "80065aae3a81bc2ba3cb1cc39e83ce0ceb9f3dadd0309dc52356a092708f13d7"
+  },
+  {
+   "key": "c12-d8",
+   "claim_id": "c12",
+   "record_id": "S20:T09",
+   "role": "user",
+   "text_sha256": "50eff25bb7265db8377c202d2a1c4a896d8fbdc4ef2901fe4342a229ac6bf2ff"
+  },
+  {
+   "key": "c12-d9",
+   "claim_id": "c12",
+   "record_id": "S22:T31",
+   "role": "user",
+   "text_sha256": "eefab1bc0df0bb0b75f5a6add7676b3172218dc2002b73c1dc4880686e454f6c"
+  },
+  {
+   "key": "c12-d10",
+   "claim_id": "c12",
+   "record_id": "S25:T71",
+   "role": "user",
+   "text_sha256": "3f956108ed5716969e51bb426537c87e5908b9cc6708d7fce4e59063fbd5ce4b"
+  },
+  {
+   "key": "c12-d11",
+   "claim_id": "c12",
+   "record_id": "S28:T19",
+   "role": "user",
+   "text_sha256": "024e1a19207fbf13436bc01b8a2a8f90a2fcdaacb03d3386387a1589d6469ddb"
+  },
+  {
+   "key": "c12-d12",
+   "claim_id": "c12",
+   "record_id": "S02:T69",
+   "role": "user",
+   "text_sha256": "adc717e8811f3bbd4f5f6ee331d26a342fcc7721ff7b574cdf322ff268171c97"
+  },
+  {
+   "key": "c12-d13",
+   "claim_id": "c12",
+   "record_id": "S05:T61",
+   "role": "user",
+   "text_sha256": "32e07905fc36684a38dc15f06d4cc605aba9b0d6f3af2d25bb789c5008b579d3"
+  },
+  {
+   "key": "c12-d14",
+   "claim_id": "c12",
+   "record_id": "S08:T09",
+   "role": "user",
+   "text_sha256": "6a926327e898e6ebc4e55b86e3e15b1f18ef32f03af2f33ee80119ff70cbfabd"
+  },
+  {
+   "key": "c12-d15",
+   "claim_id": "c12",
+   "record_id": "S13:T13",
+   "role": "user",
+   "text_sha256": "cf5a813bc80b5630d0d697934ab36e4a22b0572bd23615a5428c0ab790d1444a"
+  },
+  {
+   "key": "c12-d16",
+   "claim_id": "c12",
+   "record_id": "S16:T49",
+   "role": "user",
+   "text_sha256": "bcbcd7f6907f149d48adea91bbdc8e86509a4afcb599654256ceb0b0feeabd1e"
+  },
+  {
+   "key": "c12-d17",
+   "claim_id": "c12",
+   "record_id": "S21:T45",
+   "role": "user",
+   "text_sha256": "b8f4f57a70d976653ec13f8110c4ecd2c24bd85aa687dd7b79553572f3978c94"
+  },
+  {
+   "key": "c12-d18",
+   "claim_id": "c12",
+   "record_id": "S27:T09",
+   "role": "user",
+   "text_sha256": "a6f914d21c28a9073e6520eeb195777b1ce83128ca4f18e25e09e62dfb415d1c"
+  },
+  {
+   "key": "c13-d1",
+   "claim_id": "c13",
+   "record_id": "S02:T09",
+   "role": "user",
+   "text_sha256": "03b8b61d8165fc7c09d8481bf87ed8b6cd5e54eb8025f07eaf6567066219aae9"
+  },
+  {
+   "key": "c13-d2",
+   "claim_id": "c13",
+   "record_id": "S04:T71",
+   "role": "user",
+   "text_sha256": "a7ae973c6c4710115b301851a17b29d17dbbb3e17aed9119bcf8cf9d7677bd3b"
+  },
+  {
+   "key": "c13-d3",
+   "claim_id": "c13",
+   "record_id": "S07:T67",
+   "role": "user",
+   "text_sha256": "9b1726f1bc74203466d4269094748e5245467255232feff007dc1d66b0a9f3f0"
+  },
+  {
+   "key": "c13-d4",
+   "claim_id": "c13",
+   "record_id": "S10:T13",
+   "role": "user",
+   "text_sha256": "f4ea3f1ae5a721ede0ce1a464195892bacb2318f7c5153f05660d1eecc6cc47d"
+  },
+  {
+   "key": "c13-d5",
+   "claim_id": "c13",
+   "record_id": "S12:T11",
+   "role": "user",
+   "text_sha256": "9e54bc951f85ebe5e0589b57a62d147f69d4a6eca64bd77288d1c9ca48518150"
+  },
+  {
+   "key": "c13-d6",
+   "claim_id": "c13",
+   "record_id": "S15:T63",
+   "role": "user",
+   "text_sha256": "20e15cd14320f53793c95b1c17aa5a149b3efdc49bcaae7d7c9484b7870d7b42"
+  },
+  {
+   "key": "c13-d7",
+   "claim_id": "c13",
+   "record_id": "S18:T05",
+   "role": "user",
+   "text_sha256": "22b5a9489c5e258ec51155aea7e06e5e69faebbeae3d033b389c965e35d7d77c"
+  },
+  {
+   "key": "c13-d8",
+   "claim_id": "c13",
+   "record_id": "S20:T07",
+   "role": "user",
+   "text_sha256": "9723efdbd7be038865430107962aa2c0d46055062d33a8c00ac8f470c323f3c3"
+  },
+  {
+   "key": "c13-d9",
+   "claim_id": "c13",
+   "record_id": "S23:T27",
+   "role": "user",
+   "text_sha256": "84e037214907f750bef2fb0860e313f025a759ccdaa009ef44fc622257f48207"
+  },
+  {
+   "key": "c13-d10",
+   "claim_id": "c13",
+   "record_id": "S26:T53",
+   "role": "user",
+   "text_sha256": "4a2b248f10f95f2fa9aa0b86e7f52c21f20b0430d88ab7ea2e61c269105d48d5"
+  },
+  {
+   "key": "c13-d11",
+   "claim_id": "c13",
+   "record_id": "S29:T65",
+   "role": "user",
+   "text_sha256": "ebebb5f9fc8747a7e485c9a9ae4ffbcf2d11864a84b35e7bb1f531830f1217a8"
+  },
+  {
+   "key": "c13-d12",
+   "claim_id": "c13",
+   "record_id": "S03:T17",
+   "role": "user",
+   "text_sha256": "4cb77b125c944825793d16cfd54cadaa9526e48b7b6acf053a783d7ea76b3c42"
+  },
+  {
+   "key": "c13-d13",
+   "claim_id": "c13",
+   "record_id": "S06:T41",
+   "role": "user",
+   "text_sha256": "2c169408367a168f849147faada0644659b7fd6f743265626c00c9a84cd1cad0"
+  },
+  {
+   "key": "c13-d14",
+   "claim_id": "c13",
+   "record_id": "S08:T15",
+   "role": "user",
+   "text_sha256": "b83c81a1229e2428b5ca3a10c25c920dc91ba6b5b5b7009eb3b358f8baaf83ce"
+  },
+  {
+   "key": "c13-d15",
+   "claim_id": "c13",
+   "record_id": "S11:T31",
+   "role": "user",
+   "text_sha256": "50288f515a069a6698bbbae0eb745962f9854f5f723fe1400e5c5058931a5cd2"
+  },
+  {
+   "key": "c13-d16",
+   "claim_id": "c13",
+   "record_id": "S16:T09",
+   "role": "user",
+   "text_sha256": "190618db0bc784c8ff1318cef2dac028b5006d943c4ab57dae311f8d9b1b4816"
+  },
+  {
+   "key": "c13-d17",
+   "claim_id": "c13",
+   "record_id": "S22:T17",
+   "role": "user",
+   "text_sha256": "49749fdc770461a54cad532dfeeb76d66cb0ef654dcb4b112d5ba72f7f0dee37"
+  },
+  {
+   "key": "c13-d18",
+   "claim_id": "c13",
+   "record_id": "S27:T37",
+   "role": "user",
+   "text_sha256": "cdedb0d3eb066e63aa19abf3eb3b847f15754f04ee0fd1265f04c76ae0c14e3c"
+  },
+  {
+   "key": "c14-d1",
+   "claim_id": "c14",
+   "record_id": "S01:T55",
+   "role": "user",
+   "text_sha256": "b6cf197e23aa87052bf9101837c14b28797f1adb7da4dd51c2bd08297e9f73e9"
+  },
+  {
+   "key": "c14-d2",
+   "claim_id": "c14",
+   "record_id": "S03:T27",
+   "role": "user",
+   "text_sha256": "ab5023bb3dbb4dc426f6a0c4d8a986966b2c5e21df73eb5ab4077c69c068755e"
+  },
+  {
+   "key": "c14-d3",
+   "claim_id": "c14",
+   "record_id": "S06:T27",
+   "role": "user",
+   "text_sha256": "16447b6f2fbfa6536b3de7619653ee8a425974dba4eef9eda35da649655327ce"
+  },
+  {
+   "key": "c14-d4",
+   "claim_id": "c14",
+   "record_id": "S08:T07",
+   "role": "user",
+   "text_sha256": "8725517387f2d4f48fc6df74222f5c88222708e861cf3bb4bb0cb13d99be2573"
+  },
+  {
+   "key": "c14-d5",
+   "claim_id": "c14",
+   "record_id": "S11:T39",
+   "role": "user",
+   "text_sha256": "b0a99c4c2c48854a09541fbd8f33a46b2fc168a4f88984aa8487a47fbd941fcf"
+  },
+  {
+   "key": "c14-d6",
+   "claim_id": "c14",
+   "record_id": "S13:T61",
+   "role": "user",
+   "text_sha256": "60c4741a620058cf8ffe1d78ca0ff747e3c2ba771c48425632e1a2ba1b07e4fd"
+  },
+  {
+   "key": "c14-d7",
+   "claim_id": "c14",
+   "record_id": "S16:T29",
+   "role": "user",
+   "text_sha256": "58c9587d2e59d3ede7c21fde77b47228267bdba7ebb8972a2621d3a49a159fe3"
+  },
+  {
+   "key": "c14-d8",
+   "claim_id": "c14",
+   "record_id": "S18:T47",
+   "role": "user",
+   "text_sha256": "8c7feee0afea27a9599c6ae32f4595e9956cdf898d4d18fe871dda04dd543254"
+  },
+  {
+   "key": "c14-d9",
+   "claim_id": "c14",
+   "record_id": "S21:T07",
+   "role": "user",
+   "text_sha256": "b73b9893282d5e4e9c901f26aabc1827a1bab4be6d10972848b7acf31ef7b22a"
+  },
+  {
+   "key": "c14-d10",
+   "claim_id": "c14",
+   "record_id": "S23:T67",
+   "role": "user",
+   "text_sha256": "1642a76c103fa507dabc1791b6369d7a62f80994a1af1f1219b4a21d7dc9a586"
+  },
+  {
+   "key": "c14-d11",
+   "claim_id": "c14",
+   "record_id": "S26:T29",
+   "role": "user",
+   "text_sha256": "bfc36d2452d8b2809cbeec9e62faa00e271fc41812c11c751e389303e40d0863"
+  },
+  {
+   "key": "c14-d12",
+   "claim_id": "c14",
+   "record_id": "S29:T49",
+   "role": "user",
+   "text_sha256": "0790d09ca55967be65fbcaa71983cb5872bfe5b52392255a3be9731869ef47e4"
+  },
+  {
+   "key": "c14-d13",
+   "claim_id": "c14",
+   "record_id": "S05:T47",
+   "role": "user",
+   "text_sha256": "b7daa05c153ce1fec857a7a3fba3a8b33492d5be5300b6d061b24fee6ed23460"
+  },
+  {
+   "key": "c14-d14",
+   "claim_id": "c14",
+   "record_id": "S07:T03",
+   "role": "user",
+   "text_sha256": "61b02a353c11ba51bb0c808b10c016a17b8996385f654c9524789fe496d71e0f"
+  },
+  {
+   "key": "c14-d15",
+   "claim_id": "c14",
+   "record_id": "S10:T39",
+   "role": "user",
+   "text_sha256": "4549bec8223ec0de568993f8515a45418818127dc97fed3ccdce7cb98c63374d"
+  },
+  {
+   "key": "c14-d16",
+   "claim_id": "c14",
+   "record_id": "S14:T39",
+   "role": "user",
+   "text_sha256": "416d0616be6f45093a93ee558ebc33ef6e5bb274b34afa4b7a6eb64adaab7177"
+  },
+  {
+   "key": "c14-d17",
+   "claim_id": "c14",
+   "record_id": "S20:T27",
+   "role": "user",
+   "text_sha256": "c0ccf84c1ff07fa4aa6818d6475825bfc1059e5a158e964c5f5ea7b3b0ee7464"
+  },
+  {
+   "key": "c14-d18",
+   "claim_id": "c14",
+   "record_id": "S25:T67",
+   "role": "user",
+   "text_sha256": "ae98d9176ad0f5ac5046f83298b521870ee9a13fb765de579647bc13cd4598a4"
+  },
+  {
+   "key": "c15-d1",
+   "claim_id": "c15",
+   "record_id": "S01:T11",
+   "role": "user",
+   "text_sha256": "a2dc7010fc79d79de021c7ba8cfc8647dffdf52379e05d8a70939917b70fad33"
+  },
+  {
+   "key": "c15-d2",
+   "claim_id": "c15",
+   "record_id": "S04:T59",
+   "role": "user",
+   "text_sha256": "d3ff240beea400404132f7775884dadcee5b83ade7abf41e2506158a74c733c0"
+  },
+  {
+   "key": "c15-d3",
+   "claim_id": "c15",
+   "record_id": "S07:T25",
+   "role": "user",
+   "text_sha256": "8ce33051457beaee4e9236635689cb0ffb571543baff936cce1030407067a413"
+  },
+  {
+   "key": "c15-d4",
+   "claim_id": "c15",
+   "record_id": "S10:T11",
+   "role": "user",
+   "text_sha256": "e849ab72510fcb3cec14d8e33d8da078911e7d63ff1dc2da2940d30e634971f2"
+  },
+  {
+   "key": "c15-d5",
+   "claim_id": "c15",
+   "record_id": "S13:T29",
+   "role": "user",
+   "text_sha256": "d6179f8370c9a3f507dbca5c1d50d21c30378ec687b027bd59e07ea690dc68b1"
+  },
+  {
+   "key": "c15-d6",
+   "claim_id": "c15",
+   "record_id": "S15:T55",
+   "role": "user",
+   "text_sha256": "0edb9c5e75bcef1d5fa67df3a0f238ae00dbf3dd239bc199a1401d42dc9ee213"
+  },
+  {
+   "key": "c15-d7",
+   "claim_id": "c15",
+   "record_id": "S18:T09",
+   "role": "user",
+   "text_sha256": "b7db49f998d9fc8f2160128f7111f05d9af913dfca78f56dc5e04e7641cf3fd3"
+  },
+  {
+   "key": "c15-d8",
+   "claim_id": "c15",
+   "record_id": "S21:T57",
+   "role": "user",
+   "text_sha256": "dcc48c7b166a2827239144017b818a29e5512e24dc14eb0646127f80c44c66b8"
+  },
+  {
+   "key": "c15-d9",
+   "claim_id": "c15",
+   "record_id": "S24:T29",
+   "role": "user",
+   "text_sha256": "0751523fe7a07d2172b5432970f36e1c0233090a5898e004d438bb7b5c4807fc"
+  },
+  {
+   "key": "c15-d10",
+   "claim_id": "c15",
+   "record_id": "S27:T17",
+   "role": "user",
+   "text_sha256": "c5ccfd1120278b3c4737c8053845bd2e15aa218e9852ce1f5251a3f55afe2344"
+  },
+  {
+   "key": "c15-d11",
+   "claim_id": "c15",
+   "record_id": "S02:T05",
+   "role": "user",
+   "text_sha256": "16ed328f6e95f005e40abda7be7c32320bea5bbea755856fcccd50d0c9491be2"
+  },
+  {
+   "key": "c15-d12",
+   "claim_id": "c15",
+   "record_id": "S05:T05",
+   "role": "user",
+   "text_sha256": "6e7cd55d77a8b87c758fbe143080f5bc780b7548392ed60d4f39dc15ce2454f2"
+  },
+  {
+   "key": "c15-d13",
+   "claim_id": "c15",
+   "record_id": "S08:T65",
+   "role": "user",
+   "text_sha256": "9f0745743a10aba294ce03ca7a5c58a38c1f7c88b78f558850e5037a7dd13abe"
+  },
+  {
+   "key": "c15-d14",
+   "claim_id": "c15",
+   "record_id": "S11:T85",
+   "role": "user",
+   "text_sha256": "5d7ef0fabca84bf3fa2d41327717fbb9a5ffa5ef7b79b069d830c3ddd35fbc71"
+  },
+  {
+   "key": "c15-d15",
+   "claim_id": "c15",
+   "record_id": "S14:T19",
+   "role": "user",
+   "text_sha256": "8e9a45ed6fe9fb7b6906f86b8f79008fb73986699020df31095e96227483f5db"
+  },
+  {
+   "key": "c15-d16",
+   "claim_id": "c15",
+   "record_id": "S17:T75",
+   "role": "user",
+   "text_sha256": "4d2df9e3e07470e72df4b5d926dbe08be7ab91172f9ab05ed17a108ec958d27f"
+  },
+  {
+   "key": "c15-d17",
+   "claim_id": "c15",
+   "record_id": "S22:T23",
+   "role": "user",
+   "text_sha256": "cf09cc5da6660c8c88c209a32e3a70a5260151e580ff32d6457e2dbe091c1710"
+  },
+  {
+   "key": "c15-d18",
+   "claim_id": "c15",
+   "record_id": "S28:T03",
+   "role": "user",
+   "text_sha256": "b83e0b4f85ca1ab3f6d73656ed9d1d3878dc09ba16c3105565ff12eba6f1b716"
+  },
+  {
+   "key": "c16-d1",
+   "claim_id": "c16",
+   "record_id": "S01:T33",
+   "role": "user",
+   "text_sha256": "168433d06f05706fbc378e5befb0d2728355194ab410a3e071e566e9af311426"
+  },
+  {
+   "key": "c16-d2",
+   "claim_id": "c16",
+   "record_id": "S05:T73",
+   "role": "user",
+   "text_sha256": "5589360cafd28a659b8a2fff4bf752f6f467cb0dd2c2aeb6c2b08e9f36d307b3"
+  },
+  {
+   "key": "c16-d3",
+   "claim_id": "c16",
+   "record_id": "S08:T25",
+   "role": "user",
+   "text_sha256": "77da506fb3083ee29d63199a9d4813e40797fb1fa279a0aa8c0dca62b2796487"
+  },
+  {
+   "key": "c16-d4",
+   "claim_id": "c16",
+   "record_id": "S11:T41",
+   "role": "user",
+   "text_sha256": "3e3f2151cdd59c4b512d0d2e9471da465ed621f3e2a02e9d61f0e8a3e9e705b1"
+  },
+  {
+   "key": "c16-d5",
+   "claim_id": "c16",
+   "record_id": "S13:T21",
+   "role": "user",
+   "text_sha256": "81c6305b7ef2eed3414799c17ae873813c8a6110110cc902e806a563a9395733"
+  },
+  {
+   "key": "c16-d6",
+   "claim_id": "c16",
+   "record_id": "S16:T59",
+   "role": "user",
+   "text_sha256": "151b42fe3a08dbefaa1a8a35e057773729f218be62fdc94c9b7641fb8106c62f"
+  },
+  {
+   "key": "c16-d7",
+   "claim_id": "c16",
+   "record_id": "S19:T41",
+   "role": "user",
+   "text_sha256": "87a283e132c5dbc0fe6070c857e69e0a3207d8b9ccf060c558debd5506f3f427"
+  },
+  {
+   "key": "c16-d8",
+   "claim_id": "c16",
+   "record_id": "S22:T51",
+   "role": "user",
+   "text_sha256": "cdda3c5b8caec3a23cc3e9492839ba5a870f88fe102e720dedecfff7b4a859ed"
+  },
+  {
+   "key": "c16-d9",
+   "claim_id": "c16",
+   "record_id": "S24:T51",
+   "role": "user",
+   "text_sha256": "3104219e61709cf79d798d2048ba76290e2f753d08342b0963e6d91f353e9869"
+  },
+  {
+   "key": "c16-d10",
+   "claim_id": "c16",
+   "record_id": "S27:T53",
+   "role": "user",
+   "text_sha256": "6220deeb0fad740c70f3624fae08ad5ec921b26f3d6502a687073dec9ddda5cc"
+  },
+  {
+   "key": "c16-d11",
+   "claim_id": "c16",
+   "record_id": "S03:T69",
+   "role": "user",
+   "text_sha256": "28e87f96e4329543306aca92051dbcef7bf1c5e0fe4c1d93b19505356e115c7c"
+  },
+  {
+   "key": "c16-d12",
+   "claim_id": "c16",
+   "record_id": "S07:T57",
+   "role": "user",
+   "text_sha256": "5872ea7b4e9fd28f3ed7643445aa7ee00cb3faaaa38c7663fcabd7bb26c2e3da"
+  },
+  {
+   "key": "c16-d13",
+   "claim_id": "c16",
+   "record_id": "S09:T61",
+   "role": "user",
+   "text_sha256": "3117a012032f400e14488320d6ad1475453480958b34d5028a8ac7f82d2eb0b2"
+  },
+  {
+   "key": "c16-d14",
+   "claim_id": "c16",
+   "record_id": "S12:T47",
+   "role": "user",
+   "text_sha256": "c044fd419a8129dca436c18246d20b01013df669ed3a9776e4cd8c634d392d36"
+  },
+  {
+   "key": "c16-d15",
+   "claim_id": "c16",
+   "record_id": "S15:T59",
+   "role": "user",
+   "text_sha256": "58b895af30c6dafd7bddabfb4f9387801b185d6a2543e97e9d5e6bbb01428eb3"
+  },
+  {
+   "key": "c16-d16",
+   "claim_id": "c16",
+   "record_id": "S17:T81",
+   "role": "user",
+   "text_sha256": "cde9e685f6df5b3bc21d223a10d93f41db76bcc581e83beafac7176333658e5f"
+  },
+  {
+   "key": "c16-d17",
+   "claim_id": "c16",
+   "record_id": "S23:T61",
+   "role": "user",
+   "text_sha256": "98dbbab40d42e3bdcec8006585e938f8828d17410371c93eef0e2094af498ca4"
+  },
+  {
+   "key": "c16-d18",
+   "claim_id": "c16",
+   "record_id": "S28:T65",
+   "role": "user",
+   "text_sha256": "cb139bef5cc27292e6047c967a64f347637b8e61921416c568b7953a24b04953"
+  },
+  {
+   "key": "c17-d1",
+   "claim_id": "c17",
+   "record_id": "S02:T21",
+   "role": "user",
+   "text_sha256": "7e9f05acedbfba08de68a7a7f55a8427950aed3837a2b6f2f6e7b6da92afd56a"
+  },
+  {
+   "key": "c17-d2",
+   "claim_id": "c17",
+   "record_id": "S05:T11",
+   "role": "user",
+   "text_sha256": "011bf0dc648c7de78079e15102a608bc4110a9247e4913c267263b6004d9145e"
+  },
+  {
+   "key": "c17-d3",
+   "claim_id": "c17",
+   "record_id": "S07:T17",
+   "role": "user",
+   "text_sha256": "ae1eaec5468098ed6fafd367a1ce9a1378502ed36352b4fcaceab8e6f93af3c6"
+  },
+  {
+   "key": "c17-d4",
+   "claim_id": "c17",
+   "record_id": "S10:T51",
+   "role": "user",
+   "text_sha256": "4fee70421a59a6d6de1ccbab215b10757f657b27ab853f26e08f9e5b73e85fad"
+  },
+  {
+   "key": "c17-d5",
+   "claim_id": "c17",
+   "record_id": "S13:T39",
+   "role": "user",
+   "text_sha256": "89d2b84ba87f43eb7151a8228d756624395a12def6b56f101204e0a4a06fdbec"
+  },
+  {
+   "key": "c17-d6",
+   "claim_id": "c17",
+   "record_id": "S15:T41",
+   "role": "user",
+   "text_sha256": "e375e0f084324d841b2108f0254f06762e929bc40d5300277af76ac183dc5620"
+  },
+  {
+   "key": "c17-d7",
+   "claim_id": "c17",
+   "record_id": "S18:T39",
+   "role": "user",
+   "text_sha256": "ca7a60745b3d5af4bb4dfaa1fb2ec58bee6866b44b54a6684d9bbfe04b191db5"
+  },
+  {
+   "key": "c17-d8",
+   "claim_id": "c17",
+   "record_id": "S21:T19",
+   "role": "user",
+   "text_sha256": "b65c31fcb79647441a8b98e50c4a839c91a554231439324b4c05bf5a45487c23"
+  },
+  {
+   "key": "c17-d9",
+   "claim_id": "c17",
+   "record_id": "S24:T61",
+   "role": "user",
+   "text_sha256": "405dec9c7c86a737ba9d60b650df7cc27ebc3e85df640f9fd9914f6085ec6ffc"
+  },
+  {
+   "key": "c17-d10",
+   "claim_id": "c17",
+   "record_id": "S27:T07",
+   "role": "user",
+   "text_sha256": "4f1d4f64d2c28c3eb458f58637fc225cf6512f619f7f46a398fc52be8ee8fb37"
+  },
+  {
+   "key": "c17-d11",
+   "claim_id": "c17",
+   "record_id": "S03:T59",
+   "role": "user",
+   "text_sha256": "57decbd697a746d365cb6230b2fb3ba6f68e1744ddd3ea09213f3e71a425d8ce"
+  },
+  {
+   "key": "c17-d12",
+   "claim_id": "c17",
+   "record_id": "S06:T81",
+   "role": "user",
+   "text_sha256": "df8acaa6e2a3cae73ad2c914398b9a77ab585c3494e0551a6782610ca51a2eb8"
+  },
+  {
+   "key": "c17-d13",
+   "claim_id": "c17",
+   "record_id": "S09:T55",
+   "role": "user",
+   "text_sha256": "7c52c43ba6ff088ed1c83e378f8d36a9fd336f58dfb935f7440b1b89e60152aa"
+  },
+  {
+   "key": "c17-d14",
+   "claim_id": "c17",
+   "record_id": "S11:T59",
+   "role": "user",
+   "text_sha256": "405771e22a52437fa360a374f0fd975d323bb429b3c196956ae67fdaacd1df21"
+  },
+  {
+   "key": "c17-d15",
+   "claim_id": "c17",
+   "record_id": "S14:T65",
+   "role": "user",
+   "text_sha256": "f380955cfbb3c956e7fcd3b042d3fce8e4f1c9f737d95ffb2fe62b4e2209d396"
+  },
+  {
+   "key": "c17-d16",
+   "claim_id": "c17",
+   "record_id": "S17:T61",
+   "role": "user",
+   "text_sha256": "29753ac01bb826fae9430949bc030c1850f54de79a883ae959513303d73c8ffd"
+  },
+  {
+   "key": "c17-d17",
+   "claim_id": "c17",
+   "record_id": "S22:T73",
+   "role": "user",
+   "text_sha256": "4796866377b633b1ad882bccebe05d09d1ae09836e2d26fc95c281854ce66f5d"
+  },
+  {
+   "key": "c17-d18",
+   "claim_id": "c17",
+   "record_id": "S28:T35",
+   "role": "user",
+   "text_sha256": "3ee6de27ac2ddcbb941d02c97b32df622193fee71c035a765574e2b00fbbe8d5"
+  },
+  {
+   "key": "c18-d1",
+   "claim_id": "c18",
+   "record_id": "S01:T69",
+   "role": "user",
+   "text_sha256": "db4bd4dd5d7cc621cdb92cbe0cfdd1bebe637ed749c6bc4365672ef611451d04"
+  },
+  {
+   "key": "c18-d2",
+   "claim_id": "c18",
+   "record_id": "S04:T05",
+   "role": "user",
+   "text_sha256": "47b69f6b96fcff3da19e71c65c74b6949f8c06a825572bfb613ecba2f32bdc12"
+  },
+  {
+   "key": "c18-d3",
+   "claim_id": "c18",
+   "record_id": "S07:T59",
+   "role": "user",
+   "text_sha256": "4ee5a6f40f3c6d3df8590f4415bbeb50f5cb5a4c913afab9f11f9ed94fe6dbfe"
+  },
+  {
+   "key": "c18-d4",
+   "claim_id": "c18",
+   "record_id": "S09:T73",
+   "role": "user",
+   "text_sha256": "d622090252326ca44f524c55a51c7a78d08fff89eec713ba4ed32b23fe819791"
+  },
+  {
+   "key": "c18-d5",
+   "claim_id": "c18",
+   "record_id": "S12:T21",
+   "role": "user",
+   "text_sha256": "83048259e0235cdc2f5db8e436b81c4cc4569a9d4d23dd255cc69d651dbeaa6a"
+  },
+  {
+   "key": "c18-d6",
+   "claim_id": "c18",
+   "record_id": "S15:T45",
+   "role": "user",
+   "text_sha256": "a1884036c8bc2328231464935b535addbad733c2117e5803a6cc118da9166ed5"
+  },
+  {
+   "key": "c18-d7",
+   "claim_id": "c18",
+   "record_id": "S17:T37",
+   "role": "user",
+   "text_sha256": "206ed0559ebbaa51cb22c3fe690537036e970866d9ef0ea2b9e413acc55552ce"
+  },
+  {
+   "key": "c18-d8",
+   "claim_id": "c18",
+   "record_id": "S20:T57",
+   "role": "user",
+   "text_sha256": "16cd23be02cdcd530e897f2412c4364247957c4dccf3893a8ac746c1c891fb3a"
+  },
+  {
+   "key": "c18-d9",
+   "claim_id": "c18",
+   "record_id": "S23:T65",
+   "role": "user",
+   "text_sha256": "12ee9c309a10a88a69ad79196c81b45360320c33e39a1c39456d639e4b27a4c6"
+  },
+  {
+   "key": "c18-d10",
+   "claim_id": "c18",
+   "record_id": "S26:T23",
+   "role": "user",
+   "text_sha256": "f5df57f82fc6758d88627c92f86e8cf43a0baad7da1c15b3d5b07f48a8a5e308"
+  },
+  {
+   "key": "c18-d11",
+   "claim_id": "c18",
+   "record_id": "S29:T13",
+   "role": "user",
+   "text_sha256": "4393bb222bf8f750c619f26712b442cad0115e48b7a1c5660c7af1e59f87757a"
+  },
+  {
+   "key": "c18-d12",
+   "claim_id": "c18",
+   "record_id": "S03:T79",
+   "role": "user",
+   "text_sha256": "a14dbc67b34172a919a7b5f215b11e114da2c3b52e4eefd86ab952ce21a961db"
+  },
+  {
+   "key": "c18-d13",
+   "claim_id": "c18",
+   "record_id": "S05:T85",
+   "role": "user",
+   "text_sha256": "10e065b770ddedf467500b576834a21b784548610deceb50780a1bc8640a92c0"
+  },
+  {
+   "key": "c18-d14",
+   "claim_id": "c18",
+   "record_id": "S08:T17",
+   "role": "user",
+   "text_sha256": "8fbdd18731e5dc8ad35628af9c26b10d5496cb4610dd7a9c4f03dccc1ea7bcd7"
+  },
+  {
+   "key": "c18-d15",
+   "claim_id": "c18",
+   "record_id": "S11:T29",
+   "role": "user",
+   "text_sha256": "05361bac4572c0f0038976cb894a5b13dca738d6a327abccad1ce6196ff4f690"
+  },
+  {
+   "key": "c18-d16",
+   "claim_id": "c18",
+   "record_id": "S16:T69",
+   "role": "user",
+   "text_sha256": "72a4208bd804e75b1442f980124f1540f3540c25c086812d9940b0f5be534bdc"
+  },
+  {
+   "key": "c18-d17",
+   "claim_id": "c18",
+   "record_id": "S19:T47",
+   "role": "user",
+   "text_sha256": "d503f21f8441507d20b3def9cbef81b442e6f7485f36f41acf4c7e8c497d61f5"
+  },
+  {
+   "key": "c18-d18",
+   "claim_id": "c18",
+   "record_id": "S24:T49",
+   "role": "user",
+   "text_sha256": "c058f9145cd2db5e4114c6f8f6751ad2f294a96819f3f42d442b249e64673834"
+  },
+  {
+   "key": "c19-d1",
+   "claim_id": "c19",
+   "record_id": "S02:T57",
+   "role": "user",
+   "text_sha256": "1cc4918d67278a7e3d10b38b4f5f3d20ee3c86fb3376ade9190299ca2838b5dc"
+  },
+  {
+   "key": "c19-d2",
+   "claim_id": "c19",
+   "record_id": "S04:T17",
+   "role": "user",
+   "text_sha256": "580d551ac457fb71cf30d7c177268d52886f13c4b8153689fde7e81725e50286"
+  },
+  {
+   "key": "c19-d3",
+   "claim_id": "c19",
+   "record_id": "S07:T05",
+   "role": "user",
+   "text_sha256": "4341cdf2222a15882c8b5e92778a59d63411847890c2e233cfc8454a9393c271"
+  },
+  {
+   "key": "c19-d4",
+   "claim_id": "c19",
+   "record_id": "S10:T35",
+   "role": "user",
+   "text_sha256": "1bf323c059e033bc787cd079b7ce8a71617bf017f61ec5f6df1138474198699b"
+  },
+  {
+   "key": "c19-d5",
+   "claim_id": "c19",
+   "record_id": "S13:T37",
+   "role": "user",
+   "text_sha256": "74aa2ca7f974009f886cf791d273b2472a8620b3fd57f2e6486a7d6068b32393"
+  },
+  {
+   "key": "c19-d6",
+   "claim_id": "c19",
+   "record_id": "S15:T69",
+   "role": "user",
+   "text_sha256": "beff5114e90592622fc699a1de0a4597282852739eba9f6f93c753695400cd26"
+  },
+  {
+   "key": "c19-d7",
+   "claim_id": "c19",
+   "record_id": "S18:T21",
+   "role": "user",
+   "text_sha256": "11d6ab850a76d2a6f43053dcda462855709da0dffcbeb9210f77edb9c848e46d"
+  },
+  {
+   "key": "c19-d8",
+   "claim_id": "c19",
+   "record_id": "S21:T65",
+   "role": "user",
+   "text_sha256": "e43c67484515e1155d339ad28c0a5171b4cec3d1138493ca4610387dd1948fb1"
+  },
+  {
+   "key": "c19-d9",
+   "claim_id": "c19",
+   "record_id": "S23:T11",
+   "role": "user",
+   "text_sha256": "9d005e8f1b54194d9f8b3085669f248fa69028aa0131e5e975b1b5dddf4bd6be"
+  },
+  {
+   "key": "c19-d10",
+   "claim_id": "c19",
+   "record_id": "S26:T25",
+   "role": "user",
+   "text_sha256": "45f6309300e554d35fef45fe463f3bf6bfb471887ee00260eea1f0eecfd61f1d"
+  },
+  {
+   "key": "c19-d11",
+   "claim_id": "c19",
+   "record_id": "S29:T53",
+   "role": "user",
+   "text_sha256": "ea19999d6c1adb761d689119614a76ae7e971c58d728c707b89c351c9ce57910"
+  },
+  {
+   "key": "c19-d12",
+   "claim_id": "c19",
+   "record_id": "S03:T15",
+   "role": "user",
+   "text_sha256": "67aa425f8adb48586838ef4b61e97ded0553070c65b36c2ccb377f7506401862"
+  },
+  {
+   "key": "c19-d13",
+   "claim_id": "c19",
+   "record_id": "S06:T73",
+   "role": "user",
+   "text_sha256": "801f189531caab77fcc37120f9ad1fd1827433fba4546c554612f67133223f94"
+  },
+  {
+   "key": "c19-d14",
+   "claim_id": "c19",
+   "record_id": "S08:T83",
+   "role": "user",
+   "text_sha256": "ddbdeddb0420dd72659fbf77eae73512465879d661b5571ac77d219622c294ca"
+  },
+  {
+   "key": "c19-d15",
+   "claim_id": "c19",
+   "record_id": "S11:T25",
+   "role": "user",
+   "text_sha256": "1abe9885ce72ed954b84f6e17007f15dd4b7c756135d5117b788e8a8f314a525"
+  },
+  {
+   "key": "c19-d16",
+   "claim_id": "c19",
+   "record_id": "S14:T25",
+   "role": "user",
+   "text_sha256": "7cfca99b86929fb82bbe65668efacd7bb4eaee12c89724993e34cf610d114a5d"
+  },
+  {
+   "key": "c19-d17",
+   "claim_id": "c19",
+   "record_id": "S19:T15",
+   "role": "user",
+   "text_sha256": "48d313a0450ba72e2466f8649d650560d35a1629c84a8ca90028c09058292206"
+  },
+  {
+   "key": "c19-d18",
+   "claim_id": "c19",
+   "record_id": "S27:T29",
+   "role": "user",
+   "text_sha256": "7d282f6d74e66db906ff4032b9c5ab307f050b9d14e46f4562ff64f5ed696d57"
+  },
+  {
+   "key": "c20-d1",
+   "claim_id": "c20",
+   "record_id": "S01:T09",
+   "role": "user",
+   "text_sha256": "94fae8f6c3b399c6aa1be02712445e75a818e0033401254462c1d1e4da94460d"
+  },
+  {
+   "key": "c20-d2",
+   "claim_id": "c20",
+   "record_id": "S04:T07",
+   "role": "user",
+   "text_sha256": "a3fc4f1444d5a2f1eeb4e7a29ef93e5da5559e073922acd0635a7f95a0ea7331"
+  },
+  {
+   "key": "c20-d3",
+   "claim_id": "c20",
+   "record_id": "S07:T71",
+   "role": "user",
+   "text_sha256": "b6ab36bbd5490497e1176380e8ad5545507f4fe7c7c8d184a84052caa1992a86"
+  },
+  {
+   "key": "c20-d4",
+   "claim_id": "c20",
+   "record_id": "S09:T65",
+   "role": "user",
+   "text_sha256": "a8201e8e29785dc67fb947403e844e144b23172121dba12cc233fe471fa7045c"
+  },
+  {
+   "key": "c20-d5",
+   "claim_id": "c20",
+   "record_id": "S12:T55",
+   "role": "user",
+   "text_sha256": "66ecdbc34ff32fe76612f475b9e06418118173cf80ce34b6482bb89f8942c684"
+  },
+  {
+   "key": "c20-d6",
+   "claim_id": "c20",
+   "record_id": "S15:T53",
+   "role": "user",
+   "text_sha256": "f1b34d8ed93f10b4519eedd241c6a9f3db878c4f55fcafe66efeb326eec5aceb"
+  },
+  {
+   "key": "c20-d7",
+   "claim_id": "c20",
+   "record_id": "S17:T47",
+   "role": "user",
+   "text_sha256": "126353637632518470ec6b177c1d32607dbd83e665c3860a017f9fefd10459a2"
+  },
+  {
+   "key": "c20-d8",
+   "claim_id": "c20",
+   "record_id": "S20:T65",
+   "role": "user",
+   "text_sha256": "629e5066354610a03950b39e9534508b97a371e43d53c4082d86c1a15618ec1b"
+  },
+  {
+   "key": "c20-d9",
+   "claim_id": "c20",
+   "record_id": "S23:T59",
+   "role": "user",
+   "text_sha256": "cd9d395922c053273185bdaa5ad2d91e883a13dce58469c6cfe87c2d9d9f9273"
+  },
+  {
+   "key": "c20-d10",
+   "claim_id": "c20",
+   "record_id": "S26:T07",
+   "role": "user",
+   "text_sha256": "6eb684e9bea1347ff9ac847d8faa03a3f2d5fda93e38705887d3806714c7ee5b"
+  },
+  {
+   "key": "c20-d11",
+   "claim_id": "c20",
+   "record_id": "S29:T07",
+   "role": "user",
+   "text_sha256": "28b28ed2daee026eb076df3a6acb57f7df3d38ef8518e0430246800407f430cc"
+  },
+  {
+   "key": "c20-d12",
+   "claim_id": "c20",
+   "record_id": "S03:T73",
+   "role": "user",
+   "text_sha256": "4a9e9f89252bab6124a0d42f5de03218bf860efb56d99b7aba35019864497791"
+  },
+  {
+   "key": "c20-d13",
+   "claim_id": "c20",
+   "record_id": "S05:T69",
+   "role": "user",
+   "text_sha256": "57d69cd719d22b59c567c31aefda088e67d18a5d6a2f8e470fad83df8cbecf7e"
+  },
+  {
+   "key": "c20-d14",
+   "claim_id": "c20",
+   "record_id": "S08:T23",
+   "role": "user",
+   "text_sha256": "a99575684a1ed1a05fbde82d819efa1f2a805b5205cf7cc38d59a5f2ada89df5"
+  },
+  {
+   "key": "c20-d15",
+   "claim_id": "c20",
+   "record_id": "S11:T23",
+   "role": "user",
+   "text_sha256": "bdca831f2f2948e19aefbce7b61eb0fdaba8c84bc60a872bf12e948f65bc2119"
+  },
+  {
+   "key": "c20-d16",
+   "claim_id": "c20",
+   "record_id": "S16:T39",
+   "role": "user",
+   "text_sha256": "46c624cb19f200d3e797e24aa197a16a85c540913ed6dfd3b8a8d91d39208b99"
+  },
+  {
+   "key": "c20-d17",
+   "claim_id": "c20",
+   "record_id": "S21:T03",
+   "role": "user",
+   "text_sha256": "942c2547b1f7204cecda084668da7f14e1a2dc54901329597a9aefd2fde1d1a8"
+  },
+  {
+   "key": "c20-d18",
+   "claim_id": "c20",
+   "record_id": "S28:T57",
+   "role": "user",
+   "text_sha256": "e4ec1e8ec4f044d0f3c689a5b02f64db424d9b0cc0833f7de017b73f70d1aa3a"
+  },
+  {
+   "key": "c21-d1",
+   "claim_id": "c21",
+   "record_id": "S02:T51",
+   "role": "user",
+   "text_sha256": "190447b3caf23daa7f941ab77e48d7b33d89bb40f8ff7de7c70a9e69d9fc81ca"
+  },
+  {
+   "key": "c21-d2",
+   "claim_id": "c21",
+   "record_id": "S04:T15",
+   "role": "user",
+   "text_sha256": "a6c407b8d78ad1ddefab7611cd1b93acb1a28fa80cb81708a17df0d4e6a4c844"
+  },
+  {
+   "key": "c21-d3",
+   "claim_id": "c21",
+   "record_id": "S07:T45",
+   "role": "user",
+   "text_sha256": "b30cb33c394e387bccc331e72443f600aab61643b943235da1f85f6aa4aeda27"
+  },
+  {
+   "key": "c21-d4",
+   "claim_id": "c21",
+   "record_id": "S10:T77",
+   "role": "user",
+   "text_sha256": "4fdf2655c523a8f901f97dd0e6556b5f8c6ad087e0da560acac4297a3cfcd982"
+  },
+  {
+   "key": "c21-d5",
+   "claim_id": "c21",
+   "record_id": "S13:T11",
+   "role": "user",
+   "text_sha256": "177a8e8fe8525ede2030d8c323700d87f81abf282163978d13d4b18830045621"
+  },
+  {
+   "key": "c21-d6",
+   "claim_id": "c21",
+   "record_id": "S15:T19",
+   "role": "user",
+   "text_sha256": "f16ef2a5ee8074681812eb7f4511693625db4d89cd530c620734ca9ba9a19f3a"
+  },
+  {
+   "key": "c21-d7",
+   "claim_id": "c21",
+   "record_id": "S18:T17",
+   "role": "user",
+   "text_sha256": "16ff946d6b246632b239520cf2507f2189f8638f150d587fb02c1f8d2a9c9b33"
+  },
+  {
+   "key": "c21-d8",
+   "claim_id": "c21",
+   "record_id": "S21:T59",
+   "role": "user",
+   "text_sha256": "58ca77bf5e41677a8619389c39bba3c7bbfa527afb70e2e4066ae958c8a9bc28"
+  },
+  {
+   "key": "c21-d9",
+   "claim_id": "c21",
+   "record_id": "S24:T07",
+   "role": "user",
+   "text_sha256": "5aa0ca5cd66196754097e30eec1344b9c2fbc66fdd58a9e677b4dae66a7f395b"
+  },
+  {
+   "key": "c21-d10",
+   "claim_id": "c21",
+   "record_id": "S27:T25",
+   "role": "user",
+   "text_sha256": "42ef47b77a20e1720696506851db3f5f815d251df7935f54f3eab8e8dc2c0409"
+  },
+  {
+   "key": "c21-d11",
+   "claim_id": "c21",
+   "record_id": "S03:T63",
+   "role": "user",
+   "text_sha256": "e6daa835754eac7dc88d1d48e99543f2716e2e63236324cb570ac85de376908c"
+  },
+  {
+   "key": "c21-d12",
+   "claim_id": "c21",
+   "record_id": "S06:T19",
+   "role": "user",
+   "text_sha256": "5db918cb1a8e67b0c4597e428b7f96467324f62864d099447c73dd410f10a685"
+  },
+  {
+   "key": "c21-d13",
+   "claim_id": "c21",
+   "record_id": "S08:T39",
+   "role": "user",
+   "text_sha256": "b11ee0c1c50d6aea63ebdaa2349f8558b581704badfae4883b240e85df5096c8"
+  },
+  {
+   "key": "c21-d14",
+   "claim_id": "c21",
+   "record_id": "S11:T83",
+   "role": "user",
+   "text_sha256": "cbdbcbedf5c8281ae8fda032d07f238593a8dd4409ebe0f2f6681bce43da6f42"
+  },
+  {
+   "key": "c21-d15",
+   "claim_id": "c21",
+   "record_id": "S14:T47",
+   "role": "user",
+   "text_sha256": "41a328dfc99989b9deed305d34f215834dd4291f76ffde1f5fd9e6b4bb75588c"
+  },
+  {
+   "key": "c21-d16",
+   "claim_id": "c21",
+   "record_id": "S17:T25",
+   "role": "user",
+   "text_sha256": "124cf1ca764b39953607f5c94a546226b432e9135156cbc91a9f60ad142fc9c8"
+  },
+  {
+   "key": "c21-d17",
+   "claim_id": "c21",
+   "record_id": "S22:T37",
+   "role": "user",
+   "text_sha256": "fa5db90d8d8b5da8aeef3aafb61126e58307622ce8412a8edbafd86bbc828762"
+  },
+  {
+   "key": "c21-d18",
+   "claim_id": "c21",
+   "record_id": "S28:T43",
+   "role": "user",
+   "text_sha256": "705e976e22ffb698d838d987b3d42b51b442fdae190e8489bdc285a3c1be5e51"
+  },
+  {
+   "key": "c22-d1",
+   "claim_id": "c22",
+   "record_id": "S01:T29",
+   "role": "user",
+   "text_sha256": "658b6aeafc6bef5738e630774b18a1b5837ffa71f818110e1a55dcc569b4e8d0"
+  },
+  {
+   "key": "c22-d2",
+   "claim_id": "c22",
+   "record_id": "S04:T61",
+   "role": "user",
+   "text_sha256": "a4f0a5e784d1b3e8dd8286a7370de67929e1e4823389b15f15171a0ae6a7965b"
+  },
+  {
+   "key": "c22-d3",
+   "claim_id": "c22",
+   "record_id": "S06:T09",
+   "role": "user",
+   "text_sha256": "b6b3a5bd99d475daeccaeb27b96928a72171eefae81f1ad221bd6caf6c5fa63a"
+  },
+  {
+   "key": "c22-d4",
+   "claim_id": "c22",
+   "record_id": "S09:T17",
+   "role": "user",
+   "text_sha256": "d9b2d6d0828ffdba5bb912ed091e1156a484e74d306f51ff1749ed897fc2c28c"
+  },
+  {
+   "key": "c22-d5",
+   "claim_id": "c22",
+   "record_id": "S12:T45",
+   "role": "user",
+   "text_sha256": "06204b1e7d2ee16733ed95920c987b4866493493bd6b63a9c86809a9b2bf9cb1"
+  },
+  {
+   "key": "c22-d6",
+   "claim_id": "c22",
+   "record_id": "S14:T17",
+   "role": "user",
+   "text_sha256": "e9a13faa5b2dd74a2983e8f89f935608c7780e0da05cab4649d5430db127bd58"
+  },
+  {
+   "key": "c22-d7",
+   "claim_id": "c22",
+   "record_id": "S17:T39",
+   "role": "user",
+   "text_sha256": "6e75d0bdb668abb4ed61c56b8d8674149e3439bedf13c17d44676866c789c6bf"
+  },
+  {
+   "key": "c22-d8",
+   "claim_id": "c22",
+   "record_id": "S20:T63",
+   "role": "user",
+   "text_sha256": "cb5adf3164ec8cdbf2dffcc414d961021be80abc76f3e25bbe51757c343392ae"
+  },
+  {
+   "key": "c22-d9",
+   "claim_id": "c22",
+   "record_id": "S22:T11",
+   "role": "user",
+   "text_sha256": "7a41b39e625726c6b0b47dd9badea6ad2ba57fddaa4a112b2169089db8bf419e"
+  },
+  {
+   "key": "c22-d10",
+   "claim_id": "c22",
+   "record_id": "S25:T63",
+   "role": "user",
+   "text_sha256": "41882a53bcad9c67086036822281432b18f99f17af1a0ba3a7871f076b6c64d0"
+  },
+  {
+   "key": "c22-d11",
+   "claim_id": "c22",
+   "record_id": "S28:T13",
+   "role": "user",
+   "text_sha256": "a4890905450e2f78ce3ad3258f362c04575dd2ae64e1bbae88fc3cf994f7bb6a"
+  },
+  {
+   "key": "c22-d12",
+   "claim_id": "c22",
+   "record_id": "S02:T71",
+   "role": "user",
+   "text_sha256": "3fb30dc13a590d6ec0622bc81740827558b35555074f545966492942e998c21d"
+  },
+  {
+   "key": "c22-d13",
+   "claim_id": "c22",
+   "record_id": "S05:T71",
+   "role": "user",
+   "text_sha256": "195a1bb4352ac213bc6c6232676638060e8df2e69d0003df19878c32a8c570c0"
+  },
+  {
+   "key": "c22-d14",
+   "claim_id": "c22",
+   "record_id": "S08:T81",
+   "role": "user",
+   "text_sha256": "6cd289dd24dccecaa587309660dc90ceea56f02c7da64103d5b83dedcd8b4978"
+  },
+  {
+   "key": "c22-d15",
+   "claim_id": "c22",
+   "record_id": "S13:T19",
+   "role": "user",
+   "text_sha256": "73add09a248274f602f2365f85ed480ac39b6740d3aad812825f09e1102e9f80"
+  },
+  {
+   "key": "c22-d16",
+   "claim_id": "c22",
+   "record_id": "S16:T47",
+   "role": "user",
+   "text_sha256": "4d7de27b4badc31b58f8e29c45e7326ed3ca1fc2489e6a250e98baddbb0cbd84"
+  },
+  {
+   "key": "c22-d17",
+   "claim_id": "c22",
+   "record_id": "S21:T43",
+   "role": "user",
+   "text_sha256": "8d88acaf47a27598cc090cfdbe0621814feb6cfd2b4951f505f51a04a19e10cd"
+  },
+  {
+   "key": "c22-d18",
+   "claim_id": "c22",
+   "record_id": "S27:T19",
+   "role": "user",
+   "text_sha256": "43dc9c03693069ece8b265e08238cd80c0242d82c39ecf8cb5d1cb1701650a9c"
+  },
+  {
+   "key": "c23-d1",
+   "claim_id": "c23",
+   "record_id": "S01:T39",
+   "role": "user",
+   "text_sha256": "65f9eb2c164adb329eb796cf3fdc104d33f025c0383fdf0374ca86d26f906541"
+  },
+  {
+   "key": "c23-d2",
+   "claim_id": "c23",
+   "record_id": "S03:T13",
+   "role": "user",
+   "text_sha256": "0a5494e8c4d6e193d816cf42ec62561c9260ee32cb6e9231b2b2744e51a1c137"
+  },
+  {
+   "key": "c23-d3",
+   "claim_id": "c23",
+   "record_id": "S05:T17",
+   "role": "user",
+   "text_sha256": "a50d74d739d136640b19725ef22d6756c4d80203373a1aa05fcd1d9e2004bcaf"
+  },
+  {
+   "key": "c23-d4",
+   "claim_id": "c23",
+   "record_id": "S08:T43",
+   "role": "user",
+   "text_sha256": "b1c662e596d7dfc8450675f5ddf3a2ed5f169e66c2b439d7d8b1b4eb981740c0"
+  },
+  {
+   "key": "c23-d5",
+   "claim_id": "c23",
+   "record_id": "S11:T57",
+   "role": "user",
+   "text_sha256": "5124699c20f458538de9f6fc6691ea1c4df51bec6fa9fde2dd8901832ed42855"
+  },
+  {
+   "key": "c23-d6",
+   "claim_id": "c23",
+   "record_id": "S13:T49",
+   "role": "user",
+   "text_sha256": "a72112b6434919df4fa133b75e7cce59e97b45c4a1ac432f22f0a80410bcbeb5"
+  },
+  {
+   "key": "c23-d7",
+   "claim_id": "c23",
+   "record_id": "S16:T05",
+   "role": "user",
+   "text_sha256": "28a5ffcdadba00522922e59950440f66465dffafe9f63c9e98438153aebebc0c"
+  },
+  {
+   "key": "c23-d8",
+   "claim_id": "c23",
+   "record_id": "S19:T49",
+   "role": "user",
+   "text_sha256": "edfda6f10f0b8bccbf0dd94336140d5042713757b5c73d9f2698dd1e9b3acbf7"
+  },
+  {
+   "key": "c23-d9",
+   "claim_id": "c23",
+   "record_id": "S21:T71",
+   "role": "user",
+   "text_sha256": "72e52af38a52d1b6f391ed826380112fa0b1a6be16e087630cad6a2577814d68"
+  },
+  {
+   "key": "c23-d10",
+   "claim_id": "c23",
+   "record_id": "S24:T31",
+   "role": "user",
+   "text_sha256": "035b3ff5900577ed9038837dda9af7d084df9056cf5f5d4698838bdee9ac97f1"
+  },
+  {
+   "key": "c23-d11",
+   "claim_id": "c23",
+   "record_id": "S27:T47",
+   "role": "user",
+   "text_sha256": "e4daf0cca559ab6e10996d6c665df8c596a514e39335c0fa9767a1ed9f5deefc"
+  },
+  {
+   "key": "c23-d12",
+   "claim_id": "c23",
+   "record_id": "S29:T57",
+   "role": "user",
+   "text_sha256": "b9f4b801cc652d0d2d79699bcab84e683f8d453fd1ee676f936e5ac0d75c66fc"
+  },
+  {
+   "key": "c23-d13",
+   "claim_id": "c23",
+   "record_id": "S04:T33",
+   "role": "user",
+   "text_sha256": "41a4501ccb567e8f29f9f5637731e753cb5b7a48a4ee39580a690f043df687ee"
+  },
+  {
+   "key": "c23-d14",
+   "claim_id": "c23",
+   "record_id": "S07:T61",
+   "role": "user",
+   "text_sha256": "0ba038680faf1c7fea21e3d6ad0fc31f2dadef48e0cc227c4115d7e55b6db361"
+  },
+  {
+   "key": "c23-d15",
+   "claim_id": "c23",
+   "record_id": "S09:T71",
+   "role": "user",
+   "text_sha256": "c878c4a7ff7469ebf7d81847ce7df2b2ad746ad8c1212a6ee0909fe2802fb96e"
+  },
+  {
+   "key": "c23-d16",
+   "claim_id": "c23",
+   "record_id": "S12:T31",
+   "role": "user",
+   "text_sha256": "b541fe7c6e320ffe016d29273403354441f82b87f44ed09ede18e0e16610046e"
+  },
+  {
+   "key": "c23-d17",
+   "claim_id": "c23",
+   "record_id": "S17:T49",
+   "role": "user",
+   "text_sha256": "af70cf5450eee5b80cb3d440b9e63ce7152404f7577361ac23edd7667fa49b7a"
+  },
+  {
+   "key": "c23-d18",
+   "claim_id": "c23",
+   "record_id": "S23:T47",
+   "role": "user",
+   "text_sha256": "2dcdc3e04fa0320a1f211dfc836bc7c6787212cf966f6b71d4bfb47e5def9f96"
+  },
+  {
+   "key": "c24-d1",
+   "claim_id": "c24",
+   "record_id": "S01:T61",
+   "role": "user",
+   "text_sha256": "9f1824564b596e72e0430cad59ca548df1d92042431ca6c26a7d7a68316ceb36"
+  },
+  {
+   "key": "c24-d2",
+   "claim_id": "c24",
+   "record_id": "S04:T53",
+   "role": "user",
+   "text_sha256": "ed7b7426a16a970bdb3e6de292d7ef91deb430e78445b08a95f2090317a40664"
+  },
+  {
+   "key": "c24-d3",
+   "claim_id": "c24",
+   "record_id": "S06:T71",
+   "role": "user",
+   "text_sha256": "d5fc2ed0d0a331f680675e5bf418187048406f0f44413eb4234bc7a69459732a"
+  },
+  {
+   "key": "c24-d4",
+   "claim_id": "c24",
+   "record_id": "S09:T53",
+   "role": "user",
+   "text_sha256": "a0778b92c82d8384f0cb78006e880733e2e6a7c494848942d2cd2e250d2f2006"
+  },
+  {
+   "key": "c24-d5",
+   "claim_id": "c24",
+   "record_id": "S12:T15",
+   "role": "user",
+   "text_sha256": "09e7f971f6d149cd64621bb841e6bf18d31f2465ed51d6b633a4651024737f05"
+  },
+  {
+   "key": "c24-d6",
+   "claim_id": "c24",
+   "record_id": "S14:T37",
+   "role": "user",
+   "text_sha256": "4399ea56a78ede9bcd21de101b9fd47ff5450fef5ae5f5c92b716e6ae9a2e982"
+  },
+  {
+   "key": "c24-d7",
+   "claim_id": "c24",
+   "record_id": "S17:T15",
+   "role": "user",
+   "text_sha256": "de8c4e850f998c73dbf29cfd392d86ab8a9127f5f7a503167dc837162a921ee7"
+  },
+  {
+   "key": "c24-d8",
+   "claim_id": "c24",
+   "record_id": "S20:T45",
+   "role": "user",
+   "text_sha256": "222abeb33d4b816990f352bc3f307647919e9ed017be5c5870ac040134fc7d6f"
+  },
+  {
+   "key": "c24-d9",
+   "claim_id": "c24",
+   "record_id": "S22:T45",
+   "role": "user",
+   "text_sha256": "6b79225d139605d87aac4385690569e32c35637eb3c5d59b63265aa5d2f94e57"
+  },
+  {
+   "key": "c24-d10",
+   "claim_id": "c24",
+   "record_id": "S25:T17",
+   "role": "user",
+   "text_sha256": "84cdc205d943d7feabbf7bd2e6a97f716f4df44d6d9c38ee5bcd65b7672b601f"
+  },
+  {
+   "key": "c24-d11",
+   "claim_id": "c24",
+   "record_id": "S27:T31",
+   "role": "user",
+   "text_sha256": "48242c9346a0acc5e4a0f88e5006e62246fc30450370b38d843be39138b7aac7"
+  },
+  {
+   "key": "c24-d12",
+   "claim_id": "c24",
+   "record_id": "S29:T19",
+   "role": "user",
+   "text_sha256": "53b0e4a6c194b26bca5e8d831f99c9c1d11adb10d3dad0b5d7405e57b89d70b4"
+  },
+  {
+   "key": "c24-d13",
+   "claim_id": "c24",
+   "record_id": "S02:T27",
+   "role": "user",
+   "text_sha256": "8fbcce31b4938d14b41482c9d485bfc29539157ae65a82deb2918b751f4d71af"
+  },
+  {
+   "key": "c24-d14",
+   "claim_id": "c24",
+   "record_id": "S05:T81",
+   "role": "user",
+   "text_sha256": "0c5e73e677024146f808073ec6867aa85f57cae6d09b8621af92b285a85ea45b"
+  },
+  {
+   "key": "c24-d15",
+   "claim_id": "c24",
+   "record_id": "S08:T05",
+   "role": "user",
+   "text_sha256": "0e98a591430a682075d0243137d59fe9d1a06f78fbfce14fa9c76a9842980095"
+  },
+  {
+   "key": "c24-d16",
+   "claim_id": "c24",
+   "record_id": "S10:T23",
+   "role": "user",
+   "text_sha256": "4f2bba332bc522c77c4690c5bb27622b07cf14c468b29a60e721c842ab28025a"
+  },
+  {
+   "key": "c24-d17",
+   "claim_id": "c24",
+   "record_id": "S16:T27",
+   "role": "user",
+   "text_sha256": "c164e3827987eae855b2758313b4172a1066a2ebdf9ad9a8f133e92dc8d53ad4"
+  },
+  {
+   "key": "c24-d18",
+   "claim_id": "c24",
+   "record_id": "S24:T55",
+   "role": "user",
+   "text_sha256": "fb441b01a22b2aa45743ddeb966f0df76bdc27102c425bf9183848659ac4e14d"
+  },
+  {
+   "key": "c25-d1",
+   "claim_id": "c25",
+   "record_id": "S01:T19",
+   "role": "user",
+   "text_sha256": "a32a51a591a5478246dca5233547fc5c3e3a830c31e60d46d7b9fa9fc63bd73e"
+  },
+  {
+   "key": "c25-d2",
+   "claim_id": "c25",
+   "record_id": "S03:T81",
+   "role": "user",
+   "text_sha256": "b524c0cef6446e7c575d9ce0f021821ee59f45cda4ebef98961e70d413aad2f6"
+  },
+  {
+   "key": "c25-d3",
+   "claim_id": "c25",
+   "record_id": "S06:T49",
+   "role": "user",
+   "text_sha256": "af6ca0ba969de77b45c7741bb50d8fade667f8a83acd47d4eae142fe12aa5b9f"
+  },
+  {
+   "key": "c25-d4",
+   "claim_id": "c25",
+   "record_id": "S08:T41",
+   "role": "user",
+   "text_sha256": "89ae6399fb75165495dba32335affe912c03c5f955bbad7d877415ef6762ed04"
+  },
+  {
+   "key": "c25-d5",
+   "claim_id": "c25",
+   "record_id": "S10:T41",
+   "role": "user",
+   "text_sha256": "b9e37aefeeb4e18e21406ee61fdbc758facfc6f6241570ebf4c211b9de6f88cd"
+  },
+  {
+   "key": "c25-d6",
+   "claim_id": "c25",
+   "record_id": "S12:T63",
+   "role": "user",
+   "text_sha256": "f9ef3c0e9724b92d21f0610cc7a139e71418aa29046858e3f7823de7d98a7337"
+  },
+  {
+   "key": "c25-d7",
+   "claim_id": "c25",
+   "record_id": "S15:T17",
+   "role": "user",
+   "text_sha256": "0fe86d387b7df3334cd0a9f1f4ccb8b1e038f55a9d7837b41941c85287493391"
+  },
+  {
+   "key": "c25-d8",
+   "claim_id": "c25",
+   "record_id": "S18:T65",
+   "role": "user",
+   "text_sha256": "dd18bc96c5a29459709decd24db8ca251a064da88eff28ddba14c127c23db3d2"
+  },
+  {
+   "key": "c25-d9",
+   "claim_id": "c25",
+   "record_id": "S20:T15",
+   "role": "user",
+   "text_sha256": "e6e4cf309654645cadcb69f7fb966cadc6ac61124f3712c6cbdc7be503de119f"
+  },
+  {
+   "key": "c25-d10",
+   "claim_id": "c25",
+   "record_id": "S23:T13",
+   "role": "user",
+   "text_sha256": "fabb87e750a9d5cd1704ac13257af5f50d74a88dfc426e641815237b3dfc3688"
+  },
+  {
+   "key": "c25-d11",
+   "claim_id": "c25",
+   "record_id": "S26:T57",
+   "role": "user",
+   "text_sha256": "2643ed6dd06dd9834df21b433a9ab8d85f8ac065df39767f326e013f85bd1431"
+  },
+  {
+   "key": "c25-d12",
+   "claim_id": "c25",
+   "record_id": "S28:T55",
+   "role": "user",
+   "text_sha256": "44368063e907ba17d1395eeb3e12aa561a88a19b37c13fdf434c6364cf38fe66"
+  },
+  {
+   "key": "c25-d13",
+   "claim_id": "c25",
+   "record_id": "S04:T49",
+   "role": "user",
+   "text_sha256": "5804d301e12f347027b10f794b44f8dbd54233cee09b1415646b6d760b858979"
+  },
+  {
+   "key": "c25-d14",
+   "claim_id": "c25",
+   "record_id": "S07:T69",
+   "role": "user",
+   "text_sha256": "c7bcdcd4b7149537f29adfbeb7f7b65235a88efbd33b6bc1e3b823c8ab2e0836"
+  },
+  {
+   "key": "c25-d15",
+   "claim_id": "c25",
+   "record_id": "S11:T51",
+   "role": "user",
+   "text_sha256": "5d7dd4f9dc30452c87620f66df13a5feadc7fac191619dca0e85546cc11c3df2"
+  },
+  {
+   "key": "c25-d16",
+   "claim_id": "c25",
+   "record_id": "S14:T15",
+   "role": "user",
+   "text_sha256": "c49e75325d53bd363e8ff30edc3dd2f368959e04fd3fdfa28c978c92fe1fff3e"
+  },
+  {
+   "key": "c25-d17",
+   "claim_id": "c25",
+   "record_id": "S19:T29",
+   "role": "user",
+   "text_sha256": "da05c5712c772e47999ecb0f8dc5a4eb75878fade13bbdb41df4921c16c4db52"
+  },
+  {
+   "key": "c25-d18",
+   "claim_id": "c25",
+   "record_id": "S27:T51",
+   "role": "user",
+   "text_sha256": "636d1e8f32ee99d4ecb33ba9f67460412c44a9a5a4fa0d6667d18fc95ac8af92"
+  },
+  {
+   "key": "c26-d1",
+   "claim_id": "c26",
+   "record_id": "S02:T53",
+   "role": "user",
+   "text_sha256": "175de98c547041f31fe5dc1490e1be965ad10bc6a8daf3377cf89be99e26de31"
+  },
+  {
+   "key": "c26-d2",
+   "claim_id": "c26",
+   "record_id": "S05:T21",
+   "role": "user",
+   "text_sha256": "2bf6d6e86527e511140ebf29d9a8e06ad7c56787f5d7f7ac9920755cabb28ad7"
+  },
+  {
+   "key": "c26-d3",
+   "claim_id": "c26",
+   "record_id": "S08:T53",
+   "role": "user",
+   "text_sha256": "df025d528247a49cf54455aa99a3e1cd2f52078b21731090fd500a0d300d9d46"
+  },
+  {
+   "key": "c26-d4",
+   "claim_id": "c26",
+   "record_id": "S10:T61",
+   "role": "user",
+   "text_sha256": "89f4b09593e5d764bb31f03592dde1c3e30b10ae59472f38a2daa1366aac0ef2"
+  },
+  {
+   "key": "c26-d5",
+   "claim_id": "c26",
+   "record_id": "S13:T55",
+   "role": "user",
+   "text_sha256": "309e5cad0c6cf2ef159e1b4eb8e7b0e5c6bc90549720969f536fb142bc88c889"
+  },
+  {
+   "key": "c26-d6",
+   "claim_id": "c26",
+   "record_id": "S16:T55",
+   "role": "user",
+   "text_sha256": "bd2c67c5c885fab3ee7b1c968edd2bc87968550796c76e4d8b5d2591a88c0bd2"
+  },
+  {
+   "key": "c26-d7",
+   "claim_id": "c26",
+   "record_id": "S19:T31",
+   "role": "user",
+   "text_sha256": "eda124290c9b1c4a72274e6362eda41507bcbe56a15e2a76fd379901e537a86a"
+  },
+  {
+   "key": "c26-d8",
+   "claim_id": "c26",
+   "record_id": "S21:T21",
+   "role": "user",
+   "text_sha256": "3e5183049465d67ea770e1e7332c7aac7548919129ff4a23abc34627a9d9f89e"
+  },
+  {
+   "key": "c26-d9",
+   "claim_id": "c26",
+   "record_id": "S24:T23",
+   "role": "user",
+   "text_sha256": "086cc66c6076cfb62f73774d3be5b8fb2e19870e919ae4bb808360e4b1bb61b2"
+  },
+  {
+   "key": "c26-d10",
+   "claim_id": "c26",
+   "record_id": "S27:T57",
+   "role": "user",
+   "text_sha256": "e81816f12767911e9314b7b425031256399afdec10147cd059d8d2b5564a1b6b"
+  },
+  {
+   "key": "c26-d11",
+   "claim_id": "c26",
+   "record_id": "S03:T61",
+   "role": "user",
+   "text_sha256": "09bbd23d879036b1d1e3d73c63c1b44b28b5067739715001c622501a58b992c1"
+  },
+  {
+   "key": "c26-d12",
+   "claim_id": "c26",
+   "record_id": "S06:T33",
+   "role": "user",
+   "text_sha256": "4454bb8e2503397266c83ce5a753626c2cc5d36a5dbc19ff40d134fda1435c53"
+  },
+  {
+   "key": "c26-d13",
+   "claim_id": "c26",
+   "record_id": "S09:T27",
+   "role": "user",
+   "text_sha256": "bd1a6d2e063086eae96cbaed870da38aba1968a83bda1113728a61d5e3d196d2"
+  },
+  {
+   "key": "c26-d14",
+   "claim_id": "c26",
+   "record_id": "S12:T73",
+   "role": "user",
+   "text_sha256": "278cec823e8e080cb6bc05ec64c58b7c10581b8fa6a467c9b7cf71de36a72f53"
+  },
+  {
+   "key": "c26-d15",
+   "claim_id": "c26",
+   "record_id": "S14:T29",
+   "role": "user",
+   "text_sha256": "ab6c76e5b720bcd62394ff5a0a56bc646d5cfedbd8acdf496d1b2bfd75a4d7b9"
+  },
+  {
+   "key": "c26-d16",
+   "claim_id": "c26",
+   "record_id": "S17:T59",
+   "role": "user",
+   "text_sha256": "4ff6811b3bf5fc5051a485c4efc8e2845c0dc2e0c755d931d6c2663034d20939"
+  },
+  {
+   "key": "c26-d17",
+   "claim_id": "c26",
+   "record_id": "S23:T75",
+   "role": "user",
+   "text_sha256": "457fce076b0a4591a9d98f640214a7ac2ac5e4349f813e62866bb073455a18ee"
+  },
+  {
+   "key": "c26-d18",
+   "claim_id": "c26",
+   "record_id": "S28:T05",
+   "role": "user",
+   "text_sha256": "d59917220fb70c74213f4b286c3340d91b9d4287e2afcd51248842c3c87ca89e"
+  },
+  {
+   "key": "c27-d1",
+   "claim_id": "c27",
+   "record_id": "S01:T71",
+   "role": "user",
+   "text_sha256": "683e6eb966036cc3c2a301a8d16c45b713b8b37a21cf7d94e0ebd9ba37878513"
+  },
+  {
+   "key": "c27-d2",
+   "claim_id": "c27",
+   "record_id": "S04:T75",
+   "role": "user",
+   "text_sha256": "fe7a56934b76c24ada1ec0d0ff7aaf477e15c6feb801062e3cd0c286d521e2b4"
+  },
+  {
+   "key": "c27-d3",
+   "claim_id": "c27",
+   "record_id": "S07:T37",
+   "role": "user",
+   "text_sha256": "e28cf2d40ad31df88fa4ed29ac351d0fe5780ae375cb2ec95a0790524594b01d"
+  },
+  {
+   "key": "c27-d4",
+   "claim_id": "c27",
+   "record_id": "S09:T51",
+   "role": "user",
+   "text_sha256": "f31ea95a4a71061182c15237cdd727f475ac3a867369f5115940dda0e4e64f82"
+  },
+  {
+   "key": "c27-d5",
+   "claim_id": "c27",
+   "record_id": "S12:T43",
+   "role": "user",
+   "text_sha256": "af149767ffeebfe6d9215baf9f754a7979314546a17e0b6cb3a9209a5e0a12ab"
+  },
+  {
+   "key": "c27-d6",
+   "claim_id": "c27",
+   "record_id": "S15:T43",
+   "role": "user",
+   "text_sha256": "34b4e09e1bda271a77051763370df71697eb80ffd5474445d7f3531795a8f8be"
+  },
+  {
+   "key": "c27-d7",
+   "claim_id": "c27",
+   "record_id": "S18:T71",
+   "role": "user",
+   "text_sha256": "f842ff3085978729f63b0d1af252f586516d4f434ce5208bb2f7feade056eb2c"
+  },
+  {
+   "key": "c27-d8",
+   "claim_id": "c27",
+   "record_id": "S23:T69",
+   "role": "user",
+   "text_sha256": "bff0c890bf7b7d809f6f7fe59f917bdcd664975e959892b34300efe2cb167604"
+  },
+  {
+   "key": "c27-d9",
+   "claim_id": "c27",
+   "record_id": "S26:T67",
+   "role": "user",
+   "text_sha256": "b2b8ce0581e5097b7c8d4f61cb4a3a7780a9171fa6e84d481f3d4e76341cb184"
+  },
+  {
+   "key": "c27-d10",
+   "claim_id": "c27",
+   "record_id": "S29:T35",
+   "role": "user",
+   "text_sha256": "6f938d46d3ebb60747560d4d572b80f67d0982685a8f0a2717d27bc8864e39e5"
+  },
+  {
+   "key": "c27-d11",
+   "claim_id": "c27",
+   "record_id": "S02:T61",
+   "role": "user",
+   "text_sha256": "133db276b63cec110a3658561fb28d170852432df7f55fa1900503a5f31c4552"
+  },
+  {
+   "key": "c27-d12",
+   "claim_id": "c27",
+   "record_id": "S05:T41",
+   "role": "user",
+   "text_sha256": "d92380605a2eb5358852dafe48b45abc24fe802ade875ca046748b73bad9f10d"
+  },
+  {
+   "key": "c27-d13",
+   "claim_id": "c27",
+   "record_id": "S08:T21",
+   "role": "user",
+   "text_sha256": "1f2d05ebfab89d556752bddc218c42a7b0ee949396488d9e52d058e4edaeb6e2"
+  },
+  {
+   "key": "c27-d14",
+   "claim_id": "c27",
+   "record_id": "S11:T69",
+   "role": "user",
+   "text_sha256": "cad3bb611e85d52161eefc4b520dfdd4fa87d47bc85e24367cbcc4be2a6e22fc"
+  },
+  {
+   "key": "c27-d15",
+   "claim_id": "c27",
+   "record_id": "S14:T07",
+   "role": "user",
+   "text_sha256": "75f6af2531d144493bd55a9532c6d68e67559870aa552c55dd6a0b6110096a18"
+  },
+  {
+   "key": "c27-d16",
+   "claim_id": "c27",
+   "record_id": "S19:T37",
+   "role": "user",
+   "text_sha256": "99f6bee837b8d154f4705348bad6e57d32758f8a3044c8eee13d4523814af628"
+  },
+  {
+   "key": "c27-d17",
+   "claim_id": "c27",
+   "record_id": "S24:T21",
+   "role": "user",
+   "text_sha256": "f559bb3df4af1b987243cddb9563496529faa8c14ebbeb455260dfb4b4c59e25"
+  }
+ ]
+}

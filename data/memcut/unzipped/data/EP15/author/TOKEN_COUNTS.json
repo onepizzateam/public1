@@ -1,0 +1,10 @@
+{
+ "schema": "memcut.token_counts.public.v1",
+ "source_sha256": "01d9f375c0e79227d6f8b49c4d6cd03b40aeef572883948756039f1f31153963",
+ "scope": "Sum of individual message text only; no role, date, JSON or API wrapper. Local counts, not billing.",
+ "messages": 3252,
+ "tokens": {
+  "o200k_base": 115771,
+  "cl100k_base": 117743
+ }
+}

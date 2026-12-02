@@ -1,0 +1,6 @@
+campaign-inputs/
+gpu-results/
+__pycache__/
+*.pyc
+.env*
+*.zip

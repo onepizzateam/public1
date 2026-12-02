@@ -1,0 +1,117 @@
+{
+ "schema": "memcut.support_paths.public.v1",
+ "source_sha256": "6e6cdb6013517d2f871744020e416f7f371cd5b096def0c5d34f27307ff219f1",
+ "limits": "Sufficient witnesses, not an exhaustive recovery oracle or a substitute for actual model answers.",
+ "claims": [
+  {
+   "claim_id": "c33",
+   "mechanism": "relational_linking",
+   "witnesses": [
+    {
+     "keys": [
+      "c33-e2",
+      "c33-e3",
+      "c33-e5"
+     ],
+     "record_ids": [
+      "S16:T93",
+      "S03:T101",
+      "S19:T93"
+     ]
+    },
+    {
+     "keys": [
+      "c33-e2",
+      "c33-e3",
+      "c33-e6"
+     ],
+     "record_ids": [
+      "S16:T93",
+      "S03:T101",
+      "S23:T101"
+     ]
+    },
+    {
+     "keys": [
+      "c33-e2",
+      "c33-e4",
+      "c33-e5"
+     ],
+     "record_ids": [
+      "S16:T93",
+      "S05:T109",
+      "S19:T93"
+     ]
+    },
+    {
+     "keys": [
+      "c33-e2",
+      "c33-e4",
+      "c33-e6"
+     ],
+     "record_ids": [
+      "S16:T93",
+      "S05:T109",
+      "S23:T101"
+     ]
+    },
+    {
+     "keys": [
+      "c33-e1",
+      "c33-e3",
+      "c33-e5",
+      "c33-e7"
+     ],
+     "record_ids": [
+      "S09:T101",
+      "S03:T101",
+      "S19:T93",
+      "S12:T111"
+     ]
+    },
+    {
+     "keys": [
+      "c33-e1",
+      "c33-e3",
+      "c33-e6",
+      "c33-e7"
+     ],
+     "record_ids": [
+      "S09:T101",
+      "S03:T101",
+      "S23:T101",
+      "S12:T111"
+     ]
+    },
+    {
+     "keys": [
+      "c33-e1",
+      "c33-e4",
+      "c33-e5",
+      "c33-e7"
+     ],
+     "record_ids": [
+      "S09:T101",
+      "S05:T109",
+      "S19:T93",
+      "S12:T111"
+     ]
+    },
+    {
+     "keys": [
+      "c33-e1",
+      "c33-e4",
+      "c33-e6",
+      "c33-e7"
+     ],
+     "record_ids": [
+      "S09:T101",
+      "S05:T109",
+      "S23:T101",
+      "S12:T111"
+     ]
+    }
+   ]
+  }
+ ]
+}

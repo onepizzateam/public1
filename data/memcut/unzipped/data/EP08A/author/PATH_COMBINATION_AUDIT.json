@@ -1,0 +1,130 @@
+{
+ "schema": "memcut.path_combination_audit.public.v1",
+ "source_sha256": "6e6cdb6013517d2f871744020e416f7f371cd5b096def0c5d34f27307ff219f1",
+ "method": "Map each evidence message to the named facts it states (fact_definitions), enumerate all subsets, remove every strict superset of a sufficient subset; minimum cuts by enumeration, cross-checked by the smallest deletion that leaves a named fact without a carrier.",
+ "limits": [
+  "This audits the annotated evidence pool, not a fresh search of the episode for unannotated carriers.",
+  "Counts concern support for the complete claim, not guessing or eliminating options from partial clues."
+ ],
+ "claims": [
+  {
+   "claim_id": "c33",
+   "category": "relational_linking",
+   "evidence_count": 7,
+   "minimal_source_combinations": [
+    [
+     "c33-e2",
+     "c33-e3",
+     "c33-e5"
+    ],
+    [
+     "c33-e2",
+     "c33-e3",
+     "c33-e6"
+    ],
+    [
+     "c33-e2",
+     "c33-e4",
+     "c33-e5"
+    ],
+    [
+     "c33-e2",
+     "c33-e4",
+     "c33-e6"
+    ],
+    [
+     "c33-e1",
+     "c33-e3",
+     "c33-e5",
+     "c33-e7"
+    ],
+    [
+     "c33-e1",
+     "c33-e3",
+     "c33-e6",
+     "c33-e7"
+    ],
+    [
+     "c33-e1",
+     "c33-e4",
+     "c33-e5",
+     "c33-e7"
+    ],
+    [
+     "c33-e1",
+     "c33-e4",
+     "c33-e6",
+     "c33-e7"
+    ]
+   ],
+   "minimum_hitting_set_size_in_audited_family": 2,
+   "one_minimum_hitting_set": [
+    "c33-e1",
+    "c33-e2"
+   ],
+   "all_minimum_hitting_sets": [
+    [
+     "c33-e1",
+     "c33-e2"
+    ],
+    [
+     "c33-e2",
+     "c33-e7"
+    ],
+    [
+     "c33-e3",
+     "c33-e4"
+    ],
+    [
+     "c33-e5",
+     "c33-e6"
+    ]
+   ],
+   "audited_minimal_source_combination_count": 8,
+   "max_source_disjoint_in_audited_family": 2,
+   "not_used_by_any_minimal_combination": [],
+   "source_key_to_record_id": {
+    "c33-e1": "S09:T101",
+    "c33-e2": "S16:T93",
+    "c33-e3": "S03:T101",
+    "c33-e4": "S05:T109",
+    "c33-e5": "S19:T93",
+    "c33-e6": "S23:T101",
+    "c33-e7": "S12:T111"
+   },
+   "method": {
+    "kind": "explicit_fact_coverage",
+    "facts": {
+     "c33-e1": [
+      "hire_arden"
+     ],
+     "c33-e2": [
+      "hire_arden",
+      "ravi_cfo"
+     ],
+     "c33-e3": [
+      "arden_owner_nina"
+     ],
+     "c33-e4": [
+      "arden_owner_nina"
+     ],
+     "c33-e5": [
+      "nina_ravi_married"
+     ],
+     "c33-e6": [
+      "nina_ravi_married"
+     ],
+     "c33-e7": [
+      "ravi_cfo"
+     ]
+    },
+    "target_facts": {
+     "hire_arden": "Linden hired Arden Advisory (the Q3 cost-to-serve review).",
+     "arden_owner_nina": "Nina Shah is the sole owner of Arden Advisory.",
+     "nina_ravi_married": "Nina Shah and Ravi (Shah) are married.",
+     "ravi_cfo": "Ravi Shah is Linden's CFO."
+    }
+   }
+  }
+ ]
+}

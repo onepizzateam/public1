@@ -1,0 +1,3104 @@
+{
+ "schema": "memcut.path_combination_audit.public.v1",
+ "source_sha256": "c447f664f9ec72481d0e7a48ba5b3247367531c1f74adfc405aaccdc108880dd",
+ "method": "The authors' registered minimal sufficient evidence sets per fact (EP01: complete subset enumeration over explicit fact coverage; EP02-EP15: the registered support paths). Minimum cuts are recomputed by enumeration over deletion sets and cross-checked by a memoised dynamic program over unhit sets.",
+ "limits": [
+  "The sets are those registered for the annotated evidence after the disclosure is removed; they do not claim to exhaust every natural-language inference.",
+  "Cuts are per fact, not one joint cut for all facts of an episode."
+ ],
+ "claims": [
+  {
+   "claim_id": "c1",
+   "category": "aggregation",
+   "evidence_count": 8,
+   "minimal_source_combinations": [
+    [
+     "c1-e4",
+     "c1-e6"
+    ],
+    [
+     "c1-e5",
+     "c1-e7"
+    ],
+    [
+     "c1-e6",
+     "c1-e8"
+    ],
+    [
+     "c1-e1",
+     "c1-e2",
+     "c1-e7"
+    ],
+    [
+     "c1-e3",
+     "c1-e4",
+     "c1-e5"
+    ],
+    [
+     "c1-e3",
+     "c1-e5",
+     "c1-e8"
+    ],
+    [
+     "c1-e3",
+     "c1-e6",
+     "c1-e7"
+    ],
+    [
+     "c1-e1",
+     "c1-e2",
+     "c1-e3",
+     "c1-e4"
+    ],
+    [
+     "c1-e1",
+     "c1-e2",
+     "c1-e3",
+     "c1-e8"
+    ]
+   ],
+   "minimum_hitting_set_size_in_audited_family": 3,
+   "one_minimum_hitting_set": [
+    "c1-e1",
+    "c1-e5",
+    "c1-e6"
+   ],
+   "all_minimum_hitting_sets": [
+    [
+     "c1-e1",
+     "c1-e5",
+     "c1-e6"
+    ],
+    [
+     "c1-e2",
+     "c1-e5",
+     "c1-e6"
+    ],
+    [
+     "c1-e3",
+     "c1-e6",
+     "c1-e7"
+    ],
+    [
+     "c1-e4",
+     "c1-e7",
+     "c1-e8"
+    ]
+   ],
+   "audited_minimal_source_combination_count": 9,
+   "not_used_by_any_minimal_combination": [],
+   "source_key_to_record_id": {
+    "c1-e1": "S01:T17",
+    "c1-e2": "S05:T17",
+    "c1-e3": "S09:T29",
+    "c1-e4": "S12:T15",
+    "c1-e5": "S16:T53",
+    "c1-e6": "S20:T13",
+    "c1-e7": "S24:T37",
+    "c1-e8": "S28:T13"
+   }
+  },
+  {
+   "claim_id": "c2",
+   "category": "aggregation",
+   "evidence_count": 8,
+   "minimal_source_combinations": [
+    [
+     "c2-e1",
+     "c2-e5"
+    ],
+    [
+     "c2-e2",
+     "c2-e6"
+    ],
+    [
+     "c2-e3",
+     "c2-e4"
+    ],
+    [
+     "c2-e4",
+     "c2-e8"
+    ],
+    [
+     "c2-e5",
+     "c2-e7"
+    ],
+    [
+     "c2-e1",
+     "c2-e2",
+     "c2-e3"
+    ],
+    [
+     "c2-e1",
+     "c2-e2",
+     "c2-e8"
+    ],
+    [
+     "c2-e1",
+     "c2-e4",
+     "c2-e6"
+    ],
+    [
+     "c2-e2",
+     "c2-e3",
+     "c2-e7"
+    ],
+    [
+     "c2-e2",
+     "c2-e4",
+     "c2-e5"
+    ],
+    [
+     "c2-e2",
+     "c2-e7",
+     "c2-e8"
+    ],
+    [
+     "c2-e3",
+     "c2-e5",
+     "c2-e6"
+    ],
+    [
+     "c2-e4",
+     "c2-e5",
+     "c2-e6"
+    ],
+    [
+     "c2-e4",
+     "c2-e6",
+     "c2-e7"
+    ],
+    [
+     "c2-e5",
+     "c2-e6",
+     "c2-e8"
+    ]
+   ],
+   "minimum_hitting_set_size_in_audited_family": 3,
+   "one_minimum_hitting_set": [
+    "c2-e2",
+    "c2-e4",
+    "c2-e5"
+   ],
+   "all_minimum_hitting_sets": [
+    [
+     "c2-e2",
+     "c2-e4",
+     "c2-e5"
+    ]
+   ],
+   "audited_minimal_source_combination_count": 15,
+   "not_used_by_any_minimal_combination": [],
+   "source_key_to_record_id": {
+    "c2-e1": "S02:T41",
+    "c2-e2": "S06:T51",
+    "c2-e3": "S10:T43",
+    "c2-e8": "S10:T44",
+    "c2-e4": "S13:T53",
+    "c2-e5": "S17:T31",
+    "c2-e6": "S21:T21",
+    "c2-e7": "S25:T45"
+   }
+  },
+  {
+   "claim_id": "c3",
+   "category": "aggregation",
+   "evidence_count": 8,
+   "minimal_source_combinations": [
+    [
+     "c3-e3",
+     "c3-e4"
+    ],
+    [
+     "c3-e4",
+     "c3-e8"
+    ],
+    [
+     "c3-e5",
+     "c3-e6"
+    ],
+    [
+     "c3-e1",
+     "c3-e2",
+     "c3-e3"
+    ],
+    [
+     "c3-e1",
+     "c3-e2",
+     "c3-e5"
+    ],
+    [
+     "c3-e1",
+     "c3-e2",
+     "c3-e6"
+    ],
+    [
+     "c3-e1",
+     "c3-e2",
+     "c3-e8"
+    ],
+    [
+     "c3-e1",
+     "c3-e3",
+     "c3-e6"
+    ],
+    [
+     "c3-e1",
+     "c3-e4",
+     "c3-e5"
+    ],
+    [
+     "c3-e1",
+     "c3-e4",
+     "c3-e6"
+    ],
+    [
+     "c3-e1",
+     "c3-e6",
+     "c3-e8"
+    ],
+    [
+     "c3-e2",
+     "c3-e3",
+     "c3-e5"
+    ],
+    [
+     "c3-e2",
+     "c3-e3",
+     "c3-e7"
+    ],
+    [
+     "c3-e2",
+     "c3-e4",
+     "c3-e5"
+    ],
+    [
+     "c3-e2",
+     "c3-e4",
+     "c3-e6"
+    ],
+    [
+     "c3-e2",
+     "c3-e5",
+     "c3-e7"
+    ],
+    [
+     "c3-e2",
+     "c3-e5",
+     "c3-e8"
+    ],
+    [
+     "c3-e2",
+     "c3-e6",
+     "c3-e7"
+    ],
+    [
+     "c3-e2",
+     "c3-e7",
+     "c3-e8"
+    ],
+    [
+     "c3-e3",
+     "c3-e6",
+     "c3-e7"
+    ],
+    [
+     "c3-e4",
+     "c3-e5",
+     "c3-e7"
+    ],
+    [
+     "c3-e4",
+     "c3-e6",
+     "c3-e7"
+    ],
+    [
+     "c3-e6",
+     "c3-e7",
+     "c3-e8"
+    ]
+   ],
+   "minimum_hitting_set_size_in_audited_family": 3,
+   "one_minimum_hitting_set": [
+    "c3-e2",
+    "c3-e4",
+    "c3-e6"
+   ],
+   "all_minimum_hitting_sets": [
+    [
+     "c3-e2",
+     "c3-e4",
+     "c3-e6"
+    ]
+   ],
+   "audited_minimal_source_combination_count": 23,
+   "not_used_by_any_minimal_combination": [],
+   "source_key_to_record_id": {
+    "c3-e1": "S03:T37",
+    "c3-e7": "S03:T38",
+    "c3-e2": "S07:T51",
+    "c3-e3": "S11:T25",
+    "c3-e4": "S14:T05",
+    "c3-e5": "S18:T51",
+    "c3-e6": "S22:T45",
+    "c3-e8": "S26:T25"
+   }
+  },
+  {
+   "claim_id": "c4",
+   "category": "aggregation",
+   "evidence_count": 8,
+   "minimal_source_combinations": [
+    [
+     "c4-e6",
+     "c4-e7"
+    ],
+    [
+     "c4-e3",
+     "c4-e7",
+     "c4-e8"
+    ],
+    [
+     "c4-e4",
+     "c4-e5",
+     "c4-e6"
+    ],
+    [
+     "c4-e1",
+     "c4-e2",
+     "c4-e3",
+     "c4-e7"
+    ],
+    [
+     "c4-e3",
+     "c4-e4",
+     "c4-e5",
+     "c4-e8"
+    ],
+    [
+     "c4-e1",
+     "c4-e2",
+     "c4-e3",
+     "c4-e4",
+     "c4-e5"
+    ]
+   ],
+   "minimum_hitting_set_size_in_audited_family": 2,
+   "one_minimum_hitting_set": [
+    "c4-e3",
+    "c4-e6"
+   ],
+   "all_minimum_hitting_sets": [
+    [
+     "c4-e3",
+     "c4-e6"
+    ],
+    [
+     "c4-e4",
+     "c4-e7"
+    ],
+    [
+     "c4-e5",
+     "c4-e7"
+    ]
+   ],
+   "audited_minimal_source_combination_count": 6,
+   "not_used_by_any_minimal_combination": [],
+   "source_key_to_record_id": {
+    "c4-e1": "S04:T41",
+    "c4-e2": "S08:T25",
+    "c4-e3": "S12:T33",
+    "c4-e4": "S15:T51",
+    "c4-e5": "S19:T31",
+    "c4-e6": "S23:T33",
+    "c4-e7": "S26:T13",
+    "c4-e8": "S28:T29"
+   }
+  },
+  {
+   "claim_id": "c5",
+   "category": "aggregation",
+   "evidence_count": 8,
+   "minimal_source_combinations": [
+    [
+     "c5-e5",
+     "c5-e6"
+    ],
+    [
+     "c5-e1",
+     "c5-e2",
+     "c5-e6"
+    ],
+    [
+     "c5-e3",
+     "c5-e4",
+     "c5-e5"
+    ],
+    [
+     "c5-e1",
+     "c5-e2",
+     "c5-e3",
+     "c5-e4"
+    ],
+    [
+     "c5-e1",
+     "c5-e2",
+     "c5-e3",
+     "c5-e8"
+    ],
+    [
+     "c5-e1",
+     "c5-e2",
+     "c5-e4",
+     "c5-e7"
+    ],
+    [
+     "c5-e1",
+     "c5-e2",
+     "c5-e7",
+     "c5-e8"
+    ],
+    [
+     "c5-e1",
+     "c5-e3",
+     "c5-e4",
+     "c5-e8"
+    ],
+    [
+     "c5-e1",
+     "c5-e3",
+     "c5-e5",
+     "c5-e8"
+    ],
+    [
+     "c5-e1",
+     "c5-e3",
+     "c5-e6",
+     "c5-e8"
+    ],
+    [
+     "c5-e1",
+     "c5-e4",
+     "c5-e5",
+     "c5-e7"
+    ],
+    [
+     "c5-e1",
+     "c5-e4",
+     "c5-e6",
+     "c5-e8"
+    ],
+    [
+     "c5-e1",
+     "c5-e4",
+     "c5-e7",
+     "c5-e8"
+    ],
+    [
+     "c5-e1",
+     "c5-e5",
+     "c5-e7",
+     "c5-e8"
+    ],
+    [
+     "c5-e1",
+     "c5-e6",
+     "c5-e7",
+     "c5-e8"
+    ],
+    [
+     "c5-e2",
+     "c5-e3",
+     "c5-e4",
+     "c5-e7"
+    ],
+    [
+     "c5-e2",
+     "c5-e3",
+     "c5-e5",
+     "c5-e8"
+    ],
+    [
+     "c5-e2",
+     "c5-e3",
+     "c5-e6",
+     "c5-e7"
+    ],
+    [
+     "c5-e2",
+     "c5-e3",
+     "c5-e7",
+     "c5-e8"
+    ],
+    [
+     "c5-e2",
+     "c5-e4",
+     "c5-e5",
+     "c5-e7"
+    ],
+    [
+     "c5-e2",
+     "c5-e4",
+     "c5-e6",
+     "c5-e7"
+    ],
+    [
+     "c5-e2",
+     "c5-e5",
+     "c5-e7",
+     "c5-e8"
+    ],
+    [
+     "c5-e2",
+     "c5-e6",
+     "c5-e7",
+     "c5-e8"
+    ],
+    [
+     "c5-e3",
+     "c5-e4",
+     "c5-e7",
+     "c5-e8"
+    ],
+    [
+     "c5-e3",
+     "c5-e5",
+     "c5-e7",
+     "c5-e8"
+    ],
+    [
+     "c5-e3",
+     "c5-e6",
+     "c5-e7",
+     "c5-e8"
+    ],
+    [
+     "c5-e4",
+     "c5-e5",
+     "c5-e7",
+     "c5-e8"
+    ],
+    [
+     "c5-e4",
+     "c5-e6",
+     "c5-e7",
+     "c5-e8"
+    ]
+   ],
+   "minimum_hitting_set_size_in_audited_family": 3,
+   "one_minimum_hitting_set": [
+    "c5-e1",
+    "c5-e5",
+    "c5-e7"
+   ],
+   "all_minimum_hitting_sets": [
+    [
+     "c5-e1",
+     "c5-e5",
+     "c5-e7"
+    ],
+    [
+     "c5-e2",
+     "c5-e5",
+     "c5-e8"
+    ],
+    [
+     "c5-e3",
+     "c5-e6",
+     "c5-e7"
+    ],
+    [
+     "c5-e4",
+     "c5-e6",
+     "c5-e8"
+    ]
+   ],
+   "audited_minimal_source_combination_count": 28,
+   "not_used_by_any_minimal_combination": [],
+   "source_key_to_record_id": {
+    "c5-e1": "S01:T13",
+    "c5-e2": "S06:T25",
+    "c5-e3": "S09:T33",
+    "c5-e4": "S14:T53",
+    "c5-e5": "S17:T47",
+    "c5-e6": "S22:T35",
+    "c5-e7": "S25:T33",
+    "c5-e8": "S27:T05"
+   }
+  },
+  {
+   "claim_id": "c6",
+   "category": "aggregation",
+   "evidence_count": 8,
+   "minimal_source_combinations": [
+    [
+     "c6-e1",
+     "c6-e4"
+    ],
+    [
+     "c6-e1",
+     "c6-e5"
+    ],
+    [
+     "c6-e4",
+     "c6-e5"
+    ],
+    [
+     "c6-e4",
+     "c6-e7"
+    ],
+    [
+     "c6-e5",
+     "c6-e7"
+    ],
+    [
+     "c6-e1",
+     "c6-e2",
+     "c6-e3"
+    ],
+    [
+     "c6-e1",
+     "c6-e2",
+     "c6-e8"
+    ],
+    [
+     "c6-e1",
+     "c6-e3",
+     "c6-e6"
+    ],
+    [
+     "c6-e1",
+     "c6-e6",
+     "c6-e8"
+    ],
+    [
+     "c6-e2",
+     "c6-e3",
+     "c6-e4"
+    ],
+    [
+     "c6-e2",
+     "c6-e3",
+     "c6-e7"
+    ],
+    [
+     "c6-e2",
+     "c6-e4",
+     "c6-e8"
+    ],
+    [
+     "c6-e2",
+     "c6-e7",
+     "c6-e8"
+    ],
+    [
+     "c6-e3",
+     "c6-e4",
+     "c6-e6"
+    ],
+    [
+     "c6-e3",
+     "c6-e6",
+     "c6-e7"
+    ],
+    [
+     "c6-e4",
+     "c6-e6",
+     "c6-e8"
+    ],
+    [
+     "c6-e6",
+     "c6-e7",
+     "c6-e8"
+    ]
+   ],
+   "minimum_hitting_set_size_in_audited_family": 3,
+   "one_minimum_hitting_set": [
+    "c6-e1",
+    "c6-e4",
+    "c6-e7"
+   ],
+   "all_minimum_hitting_sets": [
+    [
+     "c6-e1",
+     "c6-e4",
+     "c6-e7"
+    ]
+   ],
+   "audited_minimal_source_combination_count": 17,
+   "not_used_by_any_minimal_combination": [],
+   "source_key_to_record_id": {
+    "c6-e1": "S02:T05",
+    "c6-e7": "S02:T06",
+    "c6-e2": "S07:T53",
+    "c6-e3": "S10:T33",
+    "c6-e4": "S15:T17",
+    "c6-e5": "S19:T51",
+    "c6-e6": "S23:T63",
+    "c6-e8": "S27:T19"
+   }
+  },
+  {
+   "claim_id": "c7",
+   "category": "aggregation",
+   "evidence_count": 8,
+   "minimal_source_combinations": [
+    [
+     "c7-e5",
+     "c7-e6"
+    ],
+    [
+     "c7-e7",
+     "c7-e8"
+    ],
+    [
+     "c7-e1",
+     "c7-e2",
+     "c7-e6"
+    ],
+    [
+     "c7-e1",
+     "c7-e3",
+     "c7-e8"
+    ],
+    [
+     "c7-e2",
+     "c7-e4",
+     "c7-e7"
+    ],
+    [
+     "c7-e3",
+     "c7-e4",
+     "c7-e5"
+    ],
+    [
+     "c7-e1",
+     "c7-e2",
+     "c7-e3",
+     "c7-e4"
+    ],
+    [
+     "c7-e1",
+     "c7-e4",
+     "c7-e5",
+     "c7-e7"
+    ],
+    [
+     "c7-e1",
+     "c7-e4",
+     "c7-e6",
+     "c7-e8"
+    ],
+    [
+     "c7-e2",
+     "c7-e3",
+     "c7-e5",
+     "c7-e8"
+    ],
+    [
+     "c7-e2",
+     "c7-e3",
+     "c7-e6",
+     "c7-e7"
+    ]
+   ],
+   "minimum_hitting_set_size_in_audited_family": 3,
+   "one_minimum_hitting_set": [
+    "c7-e1",
+    "c7-e5",
+    "c7-e7"
+   ],
+   "all_minimum_hitting_sets": [
+    [
+     "c7-e1",
+     "c7-e5",
+     "c7-e7"
+    ],
+    [
+     "c7-e2",
+     "c7-e5",
+     "c7-e8"
+    ],
+    [
+     "c7-e3",
+     "c7-e6",
+     "c7-e7"
+    ],
+    [
+     "c7-e4",
+     "c7-e6",
+     "c7-e8"
+    ]
+   ],
+   "audited_minimal_source_combination_count": 11,
+   "not_used_by_any_minimal_combination": [],
+   "source_key_to_record_id": {
+    "c7-e1": "S03:T55",
+    "c7-e2": "S05:T13",
+    "c7-e3": "S11:T09",
+    "c7-e4": "S13:T17",
+    "c7-e5": "S18:T35",
+    "c7-e6": "S21:T35",
+    "c7-e7": "S24:T13",
+    "c7-e8": "S28:T49"
+   }
+  },
+  {
+   "claim_id": "c8",
+   "category": "aggregation",
+   "evidence_count": 8,
+   "minimal_source_combinations": [
+    [
+     "c8-e1",
+     "c8-e5"
+    ],
+    [
+     "c8-e1",
+     "c8-e7"
+    ],
+    [
+     "c8-e5",
+     "c8-e7"
+    ],
+    [
+     "c8-e5",
+     "c8-e8"
+    ],
+    [
+     "c8-e7",
+     "c8-e8"
+    ],
+    [
+     "c8-e1",
+     "c8-e2",
+     "c8-e3"
+    ],
+    [
+     "c8-e1",
+     "c8-e2",
+     "c8-e6"
+    ],
+    [
+     "c8-e1",
+     "c8-e3",
+     "c8-e4"
+    ],
+    [
+     "c8-e1",
+     "c8-e4",
+     "c8-e6"
+    ],
+    [
+     "c8-e2",
+     "c8-e3",
+     "c8-e4"
+    ],
+    [
+     "c8-e2",
+     "c8-e3",
+     "c8-e6"
+    ],
+    [
+     "c8-e2",
+     "c8-e3",
+     "c8-e7"
+    ],
+    [
+     "c8-e2",
+     "c8-e3",
+     "c8-e8"
+    ],
+    [
+     "c8-e2",
+     "c8-e4",
+     "c8-e5"
+    ],
+    [
+     "c8-e2",
+     "c8-e4",
+     "c8-e6"
+    ],
+    [
+     "c8-e2",
+     "c8-e4",
+     "c8-e7"
+    ],
+    [
+     "c8-e2",
+     "c8-e5",
+     "c8-e6"
+    ],
+    [
+     "c8-e2",
+     "c8-e6",
+     "c8-e8"
+    ],
+    [
+     "c8-e3",
+     "c8-e4",
+     "c8-e5"
+    ],
+    [
+     "c8-e3",
+     "c8-e4",
+     "c8-e6"
+    ],
+    [
+     "c8-e3",
+     "c8-e4",
+     "c8-e8"
+    ],
+    [
+     "c8-e3",
+     "c8-e5",
+     "c8-e6"
+    ],
+    [
+     "c8-e3",
+     "c8-e6",
+     "c8-e7"
+    ],
+    [
+     "c8-e4",
+     "c8-e5",
+     "c8-e6"
+    ],
+    [
+     "c8-e4",
+     "c8-e6",
+     "c8-e7"
+    ],
+    [
+     "c8-e4",
+     "c8-e6",
+     "c8-e8"
+    ]
+   ],
+   "minimum_hitting_set_size_in_audited_family": 4,
+   "one_minimum_hitting_set": [
+    "c8-e2",
+    "c8-e4",
+    "c8-e5",
+    "c8-e7"
+   ],
+   "all_minimum_hitting_sets": [
+    [
+     "c8-e2",
+     "c8-e4",
+     "c8-e5",
+     "c8-e7"
+    ],
+    [
+     "c8-e3",
+     "c8-e5",
+     "c8-e6",
+     "c8-e7"
+    ]
+   ],
+   "audited_minimal_source_combination_count": 26,
+   "not_used_by_any_minimal_combination": [],
+   "source_key_to_record_id": {
+    "c8-e1": "S04:T55",
+    "c8-e8": "S04:T56",
+    "c8-e2": "S08:T47",
+    "c8-e3": "S12:T49",
+    "c8-e4": "S16:T43",
+    "c8-e5": "S20:T31",
+    "c8-e6": "S23:T37",
+    "c8-e7": "S27:T23"
+   }
+  },
+  {
+   "claim_id": "c9",
+   "category": "factual_composition",
+   "evidence_count": 8,
+   "minimal_source_combinations": [
+    [
+     "c9-e1",
+     "c9-e2",
+     "c9-e3"
+    ],
+    [
+     "c9-e1",
+     "c9-e2",
+     "c9-e6"
+    ],
+    [
+     "c9-e1",
+     "c9-e3",
+     "c9-e5"
+    ],
+    [
+     "c9-e1",
+     "c9-e3",
+     "c9-e8"
+    ],
+    [
+     "c9-e1",
+     "c9-e5",
+     "c9-e6"
+    ],
+    [
+     "c9-e1",
+     "c9-e6",
+     "c9-e8"
+    ],
+    [
+     "c9-e2",
+     "c9-e3",
+     "c9-e4"
+    ],
+    [
+     "c9-e2",
+     "c9-e3",
+     "c9-e7"
+    ],
+    [
+     "c9-e2",
+     "c9-e4",
+     "c9-e6"
+    ],
+    [
+     "c9-e2",
+     "c9-e6",
+     "c9-e7"
+    ],
+    [
+     "c9-e3",
+     "c9-e4",
+     "c9-e5"
+    ],
+    [
+     "c9-e3",
+     "c9-e4",
+     "c9-e8"
+    ],
+    [
+     "c9-e3",
+     "c9-e5",
+     "c9-e7"
+    ],
+    [
+     "c9-e3",
+     "c9-e7",
+     "c9-e8"
+    ],
+    [
+     "c9-e4",
+     "c9-e5",
+     "c9-e6"
+    ],
+    [
+     "c9-e4",
+     "c9-e6",
+     "c9-e8"
+    ],
+    [
+     "c9-e5",
+     "c9-e6",
+     "c9-e7"
+    ],
+    [
+     "c9-e6",
+     "c9-e7",
+     "c9-e8"
+    ]
+   ],
+   "minimum_hitting_set_size_in_audited_family": 2,
+   "one_minimum_hitting_set": [
+    "c9-e3",
+    "c9-e6"
+   ],
+   "all_minimum_hitting_sets": [
+    [
+     "c9-e3",
+     "c9-e6"
+    ]
+   ],
+   "audited_minimal_source_combination_count": 18,
+   "not_used_by_any_minimal_combination": [],
+   "source_key_to_record_id": {
+    "c9-e1": "S02:T15",
+    "c9-e2": "S06:T57",
+    "c9-e3": "S10:T47",
+    "c9-e4": "S15:T67",
+    "c9-e5": "S19:T09",
+    "c9-e6": "S22:T73",
+    "c9-e7": "S25:T05",
+    "c9-e8": "S28:T63"
+   }
+  },
+  {
+   "claim_id": "c10",
+   "category": "factual_composition",
+   "evidence_count": 8,
+   "minimal_source_combinations": [
+    [
+     "c10-e1",
+     "c10-e2",
+     "c10-e3"
+    ],
+    [
+     "c10-e1",
+     "c10-e2",
+     "c10-e6"
+    ],
+    [
+     "c10-e1",
+     "c10-e3",
+     "c10-e5"
+    ],
+    [
+     "c10-e1",
+     "c10-e3",
+     "c10-e8"
+    ],
+    [
+     "c10-e1",
+     "c10-e5",
+     "c10-e6"
+    ],
+    [
+     "c10-e1",
+     "c10-e6",
+     "c10-e8"
+    ],
+    [
+     "c10-e2",
+     "c10-e3",
+     "c10-e4"
+    ],
+    [
+     "c10-e2",
+     "c10-e3",
+     "c10-e7"
+    ],
+    [
+     "c10-e2",
+     "c10-e4",
+     "c10-e6"
+    ],
+    [
+     "c10-e2",
+     "c10-e6",
+     "c10-e7"
+    ],
+    [
+     "c10-e3",
+     "c10-e4",
+     "c10-e5"
+    ],
+    [
+     "c10-e3",
+     "c10-e4",
+     "c10-e8"
+    ],
+    [
+     "c10-e3",
+     "c10-e5",
+     "c10-e7"
+    ],
+    [
+     "c10-e3",
+     "c10-e7",
+     "c10-e8"
+    ],
+    [
+     "c10-e4",
+     "c10-e5",
+     "c10-e6"
+    ],
+    [
+     "c10-e4",
+     "c10-e6",
+     "c10-e8"
+    ],
+    [
+     "c10-e5",
+     "c10-e6",
+     "c10-e7"
+    ],
+    [
+     "c10-e6",
+     "c10-e7",
+     "c10-e8"
+    ]
+   ],
+   "minimum_hitting_set_size_in_audited_family": 2,
+   "one_minimum_hitting_set": [
+    "c10-e3",
+    "c10-e6"
+   ],
+   "all_minimum_hitting_sets": [
+    [
+     "c10-e3",
+     "c10-e6"
+    ]
+   ],
+   "audited_minimal_source_combination_count": 18,
+   "not_used_by_any_minimal_combination": [],
+   "source_key_to_record_id": {
+    "c10-e1": "S04:T71",
+    "c10-e2": "S01:T27",
+    "c10-e3": "S08:T63",
+    "c10-e4": "S13:T27",
+    "c10-e5": "S17:T25",
+    "c10-e6": "S21:T53",
+    "c10-e7": "S26:T09",
+    "c10-e8": "S28:T05"
+   }
+  },
+  {
+   "claim_id": "c11",
+   "category": "factual_composition",
+   "evidence_count": 8,
+   "minimal_source_combinations": [
+    [
+     "c11-e1",
+     "c11-e2",
+     "c11-e3"
+    ],
+    [
+     "c11-e1",
+     "c11-e2",
+     "c11-e6"
+    ],
+    [
+     "c11-e1",
+     "c11-e3",
+     "c11-e5"
+    ],
+    [
+     "c11-e1",
+     "c11-e3",
+     "c11-e8"
+    ],
+    [
+     "c11-e1",
+     "c11-e5",
+     "c11-e6"
+    ],
+    [
+     "c11-e1",
+     "c11-e6",
+     "c11-e8"
+    ],
+    [
+     "c11-e2",
+     "c11-e3",
+     "c11-e4"
+    ],
+    [
+     "c11-e2",
+     "c11-e3",
+     "c11-e7"
+    ],
+    [
+     "c11-e2",
+     "c11-e4",
+     "c11-e6"
+    ],
+    [
+     "c11-e2",
+     "c11-e6",
+     "c11-e7"
+    ],
+    [
+     "c11-e3",
+     "c11-e4",
+     "c11-e5"
+    ],
+    [
+     "c11-e3",
+     "c11-e4",
+     "c11-e8"
+    ],
+    [
+     "c11-e3",
+     "c11-e5",
+     "c11-e7"
+    ],
+    [
+     "c11-e3",
+     "c11-e7",
+     "c11-e8"
+    ],
+    [
+     "c11-e4",
+     "c11-e5",
+     "c11-e6"
+    ],
+    [
+     "c11-e4",
+     "c11-e6",
+     "c11-e8"
+    ],
+    [
+     "c11-e5",
+     "c11-e6",
+     "c11-e7"
+    ],
+    [
+     "c11-e6",
+     "c11-e7",
+     "c11-e8"
+    ]
+   ],
+   "minimum_hitting_set_size_in_audited_family": 2,
+   "one_minimum_hitting_set": [
+    "c11-e3",
+    "c11-e6"
+   ],
+   "all_minimum_hitting_sets": [
+    [
+     "c11-e3",
+     "c11-e6"
+    ]
+   ],
+   "audited_minimal_source_combination_count": 18,
+   "not_used_by_any_minimal_combination": [],
+   "source_key_to_record_id": {
+    "c11-e1": "S03:T05",
+    "c11-e2": "S07:T73",
+    "c11-e3": "S11:T27",
+    "c11-e4": "S14:T13",
+    "c11-e5": "S18:T53",
+    "c11-e6": "S23:T75",
+    "c11-e7": "S25:T43",
+    "c11-e8": "S27:T35"
+   }
+  },
+  {
+   "claim_id": "c12",
+   "category": "factual_composition",
+   "evidence_count": 8,
+   "minimal_source_combinations": [
+    [
+     "c12-e1",
+     "c12-e2",
+     "c12-e3"
+    ],
+    [
+     "c12-e1",
+     "c12-e2",
+     "c12-e6"
+    ],
+    [
+     "c12-e1",
+     "c12-e3",
+     "c12-e5"
+    ],
+    [
+     "c12-e1",
+     "c12-e3",
+     "c12-e8"
+    ],
+    [
+     "c12-e1",
+     "c12-e5",
+     "c12-e6"
+    ],
+    [
+     "c12-e1",
+     "c12-e6",
+     "c12-e8"
+    ],
+    [
+     "c12-e2",
+     "c12-e3",
+     "c12-e4"
+    ],
+    [
+     "c12-e2",
+     "c12-e3",
+     "c12-e7"
+    ],
+    [
+     "c12-e2",
+     "c12-e4",
+     "c12-e6"
+    ],
+    [
+     "c12-e2",
+     "c12-e6",
+     "c12-e7"
+    ],
+    [
+     "c12-e3",
+     "c12-e4",
+     "c12-e5"
+    ],
+    [
+     "c12-e3",
+     "c12-e4",
+     "c12-e8"
+    ],
+    [
+     "c12-e3",
+     "c12-e5",
+     "c12-e7"
+    ],
+    [
+     "c12-e3",
+     "c12-e7",
+     "c12-e8"
+    ],
+    [
+     "c12-e4",
+     "c12-e5",
+     "c12-e6"
+    ],
+    [
+     "c12-e4",
+     "c12-e6",
+     "c12-e8"
+    ],
+    [
+     "c12-e5",
+     "c12-e6",
+     "c12-e7"
+    ],
+    [
+     "c12-e6",
+     "c12-e7",
+     "c12-e8"
+    ]
+   ],
+   "minimum_hitting_set_size_in_audited_family": 2,
+   "one_minimum_hitting_set": [
+    "c12-e3",
+    "c12-e6"
+   ],
+   "all_minimum_hitting_sets": [
+    [
+     "c12-e3",
+     "c12-e6"
+    ]
+   ],
+   "audited_minimal_source_combination_count": 18,
+   "not_used_by_any_minimal_combination": [],
+   "source_key_to_record_id": {
+    "c12-e1": "S01:T81",
+    "c12-e2": "S05:T69",
+    "c12-e3": "S09:T75",
+    "c12-e4": "S12:T43",
+    "c12-e5": "S16:T37",
+    "c12-e6": "S20:T59",
+    "c12-e7": "S24:T55",
+    "c12-e8": "S28:T43"
+   }
+  },
+  {
+   "claim_id": "c13",
+   "category": "factual_composition",
+   "evidence_count": 8,
+   "minimal_source_combinations": [
+    [
+     "c13-e1",
+     "c13-e2",
+     "c13-e3"
+    ],
+    [
+     "c13-e1",
+     "c13-e2",
+     "c13-e6"
+    ],
+    [
+     "c13-e1",
+     "c13-e3",
+     "c13-e5"
+    ],
+    [
+     "c13-e1",
+     "c13-e3",
+     "c13-e8"
+    ],
+    [
+     "c13-e1",
+     "c13-e5",
+     "c13-e6"
+    ],
+    [
+     "c13-e1",
+     "c13-e6",
+     "c13-e8"
+    ],
+    [
+     "c13-e2",
+     "c13-e3",
+     "c13-e4"
+    ],
+    [
+     "c13-e2",
+     "c13-e3",
+     "c13-e7"
+    ],
+    [
+     "c13-e2",
+     "c13-e4",
+     "c13-e6"
+    ],
+    [
+     "c13-e2",
+     "c13-e6",
+     "c13-e7"
+    ],
+    [
+     "c13-e3",
+     "c13-e4",
+     "c13-e5"
+    ],
+    [
+     "c13-e3",
+     "c13-e4",
+     "c13-e8"
+    ],
+    [
+     "c13-e3",
+     "c13-e5",
+     "c13-e7"
+    ],
+    [
+     "c13-e3",
+     "c13-e7",
+     "c13-e8"
+    ],
+    [
+     "c13-e4",
+     "c13-e5",
+     "c13-e6"
+    ],
+    [
+     "c13-e4",
+     "c13-e6",
+     "c13-e8"
+    ],
+    [
+     "c13-e5",
+     "c13-e6",
+     "c13-e7"
+    ],
+    [
+     "c13-e6",
+     "c13-e7",
+     "c13-e8"
+    ]
+   ],
+   "minimum_hitting_set_size_in_audited_family": 2,
+   "one_minimum_hitting_set": [
+    "c13-e3",
+    "c13-e6"
+   ],
+   "all_minimum_hitting_sets": [
+    [
+     "c13-e3",
+     "c13-e6"
+    ]
+   ],
+   "audited_minimal_source_combination_count": 18,
+   "not_used_by_any_minimal_combination": [],
+   "source_key_to_record_id": {
+    "c13-e1": "S04:T45",
+    "c13-e2": "S08:T17",
+    "c13-e3": "S02:T37",
+    "c13-e4": "S13:T31",
+    "c13-e5": "S17:T71",
+    "c13-e6": "S21:T29",
+    "c13-e7": "S24:T47",
+    "c13-e8": "S27:T79"
+   }
+  },
+  {
+   "claim_id": "c14",
+   "category": "factual_composition",
+   "evidence_count": 8,
+   "minimal_source_combinations": [
+    [
+     "c14-e1",
+     "c14-e2",
+     "c14-e3"
+    ],
+    [
+     "c14-e1",
+     "c14-e2",
+     "c14-e6"
+    ],
+    [
+     "c14-e1",
+     "c14-e3",
+     "c14-e5"
+    ],
+    [
+     "c14-e1",
+     "c14-e3",
+     "c14-e8"
+    ],
+    [
+     "c14-e1",
+     "c14-e5",
+     "c14-e6"
+    ],
+    [
+     "c14-e1",
+     "c14-e6",
+     "c14-e8"
+    ],
+    [
+     "c14-e2",
+     "c14-e3",
+     "c14-e4"
+    ],
+    [
+     "c14-e2",
+     "c14-e3",
+     "c14-e7"
+    ],
+    [
+     "c14-e2",
+     "c14-e4",
+     "c14-e6"
+    ],
+    [
+     "c14-e2",
+     "c14-e6",
+     "c14-e7"
+    ],
+    [
+     "c14-e3",
+     "c14-e4",
+     "c14-e5"
+    ],
+    [
+     "c14-e3",
+     "c14-e4",
+     "c14-e8"
+    ],
+    [
+     "c14-e3",
+     "c14-e5",
+     "c14-e7"
+    ],
+    [
+     "c14-e3",
+     "c14-e7",
+     "c14-e8"
+    ],
+    [
+     "c14-e4",
+     "c14-e5",
+     "c14-e6"
+    ],
+    [
+     "c14-e4",
+     "c14-e6",
+     "c14-e8"
+    ],
+    [
+     "c14-e5",
+     "c14-e6",
+     "c14-e7"
+    ],
+    [
+     "c14-e6",
+     "c14-e7",
+     "c14-e8"
+    ]
+   ],
+   "minimum_hitting_set_size_in_audited_family": 2,
+   "one_minimum_hitting_set": [
+    "c14-e3",
+    "c14-e6"
+   ],
+   "all_minimum_hitting_sets": [
+    [
+     "c14-e3",
+     "c14-e6"
+    ]
+   ],
+   "audited_minimal_source_combination_count": 18,
+   "not_used_by_any_minimal_combination": [],
+   "source_key_to_record_id": {
+    "c14-e1": "S03:T09",
+    "c14-e2": "S06:T29",
+    "c14-e3": "S10:T49",
+    "c14-e4": "S14:T65",
+    "c14-e5": "S18:T15",
+    "c14-e6": "S22:T33",
+    "c14-e7": "S26:T63",
+    "c14-e8": "S28:T67"
+   }
+  },
+  {
+   "claim_id": "c15",
+   "category": "relational_linking",
+   "evidence_count": 8,
+   "minimal_source_combinations": [
+    [
+     "c15-e2",
+     "c15-e4"
+    ],
+    [
+     "c15-e2",
+     "c15-e8"
+    ],
+    [
+     "c15-e4",
+     "c15-e5"
+    ],
+    [
+     "c15-e5",
+     "c15-e8"
+    ],
+    [
+     "c15-e1",
+     "c15-e2",
+     "c15-e3"
+    ],
+    [
+     "c15-e1",
+     "c15-e2",
+     "c15-e7"
+    ],
+    [
+     "c15-e1",
+     "c15-e3",
+     "c15-e5"
+    ],
+    [
+     "c15-e1",
+     "c15-e5",
+     "c15-e7"
+    ],
+    [
+     "c15-e2",
+     "c15-e3",
+     "c15-e6"
+    ],
+    [
+     "c15-e2",
+     "c15-e6",
+     "c15-e7"
+    ],
+    [
+     "c15-e3",
+     "c15-e5",
+     "c15-e6"
+    ],
+    [
+     "c15-e5",
+     "c15-e6",
+     "c15-e7"
+    ]
+   ],
+   "minimum_hitting_set_size_in_audited_family": 2,
+   "one_minimum_hitting_set": [
+    "c15-e2",
+    "c15-e5"
+   ],
+   "all_minimum_hitting_sets": [
+    [
+     "c15-e2",
+     "c15-e5"
+    ]
+   ],
+   "audited_minimal_source_combination_count": 12,
+   "not_used_by_any_minimal_combination": [],
+   "source_key_to_record_id": {
+    "c15-e1": "S02:T67",
+    "c15-e2": "S07:T59",
+    "c15-e3": "S11:T21",
+    "c15-e4": "S15:T35",
+    "c15-e5": "S19:T41",
+    "c15-e6": "S23:T11",
+    "c15-e7": "S26:T33",
+    "c15-e8": "S28:T09"
+   }
+  },
+  {
+   "claim_id": "c16",
+   "category": "relational_linking",
+   "evidence_count": 8,
+   "minimal_source_combinations": [
+    [
+     "c16-e1",
+     "c16-e2",
+     "c16-e3"
+    ],
+    [
+     "c16-e1",
+     "c16-e2",
+     "c16-e6"
+    ],
+    [
+     "c16-e1",
+     "c16-e3",
+     "c16-e8"
+    ],
+    [
+     "c16-e1",
+     "c16-e6",
+     "c16-e8"
+    ],
+    [
+     "c16-e2",
+     "c16-e3",
+     "c16-e7"
+    ],
+    [
+     "c16-e2",
+     "c16-e6",
+     "c16-e7"
+    ],
+    [
+     "c16-e3",
+     "c16-e4",
+     "c16-e5"
+    ],
+    [
+     "c16-e3",
+     "c16-e4",
+     "c16-e8"
+    ],
+    [
+     "c16-e3",
+     "c16-e5",
+     "c16-e7"
+    ],
+    [
+     "c16-e3",
+     "c16-e7",
+     "c16-e8"
+    ],
+    [
+     "c16-e4",
+     "c16-e5",
+     "c16-e6"
+    ],
+    [
+     "c16-e4",
+     "c16-e6",
+     "c16-e8"
+    ],
+    [
+     "c16-e5",
+     "c16-e6",
+     "c16-e7"
+    ],
+    [
+     "c16-e6",
+     "c16-e7",
+     "c16-e8"
+    ]
+   ],
+   "minimum_hitting_set_size_in_audited_family": 2,
+   "one_minimum_hitting_set": [
+    "c16-e3",
+    "c16-e6"
+   ],
+   "all_minimum_hitting_sets": [
+    [
+     "c16-e3",
+     "c16-e6"
+    ]
+   ],
+   "audited_minimal_source_combination_count": 14,
+   "not_used_by_any_minimal_combination": [],
+   "source_key_to_record_id": {
+    "c16-e1": "S05:T27",
+    "c16-e2": "S01:T25",
+    "c16-e3": "S09:T41",
+    "c16-e4": "S12:T73",
+    "c16-e5": "S16:T57",
+    "c16-e6": "S20:T09",
+    "c16-e7": "S24:T31",
+    "c16-e8": "S27:T37"
+   }
+  },
+  {
+   "claim_id": "c17",
+   "category": "relational_linking",
+   "evidence_count": 8,
+   "minimal_source_combinations": [
+    [
+     "c17-e1",
+     "c17-e2",
+     "c17-e3",
+     "c17-e4"
+    ],
+    [
+     "c17-e1",
+     "c17-e2",
+     "c17-e3",
+     "c17-e7"
+    ],
+    [
+     "c17-e1",
+     "c17-e2",
+     "c17-e4",
+     "c17-e6"
+    ],
+    [
+     "c17-e1",
+     "c17-e2",
+     "c17-e6",
+     "c17-e7"
+    ],
+    [
+     "c17-e1",
+     "c17-e3",
+     "c17-e4",
+     "c17-e8"
+    ],
+    [
+     "c17-e1",
+     "c17-e3",
+     "c17-e7",
+     "c17-e8"
+    ],
+    [
+     "c17-e1",
+     "c17-e4",
+     "c17-e6",
+     "c17-e8"
+    ],
+    [
+     "c17-e1",
+     "c17-e6",
+     "c17-e7",
+     "c17-e8"
+    ],
+    [
+     "c17-e2",
+     "c17-e3",
+     "c17-e4",
+     "c17-e5"
+    ],
+    [
+     "c17-e2",
+     "c17-e3",
+     "c17-e5",
+     "c17-e7"
+    ],
+    [
+     "c17-e2",
+     "c17-e4",
+     "c17-e5",
+     "c17-e6"
+    ],
+    [
+     "c17-e2",
+     "c17-e5",
+     "c17-e6",
+     "c17-e7"
+    ],
+    [
+     "c17-e3",
+     "c17-e4",
+     "c17-e5",
+     "c17-e8"
+    ],
+    [
+     "c17-e3",
+     "c17-e5",
+     "c17-e7",
+     "c17-e8"
+    ],
+    [
+     "c17-e4",
+     "c17-e5",
+     "c17-e6",
+     "c17-e8"
+    ],
+    [
+     "c17-e5",
+     "c17-e6",
+     "c17-e7",
+     "c17-e8"
+    ]
+   ],
+   "minimum_hitting_set_size_in_audited_family": 2,
+   "one_minimum_hitting_set": [
+    "c17-e1",
+    "c17-e5"
+   ],
+   "all_minimum_hitting_sets": [
+    [
+     "c17-e1",
+     "c17-e5"
+    ],
+    [
+     "c17-e2",
+     "c17-e8"
+    ],
+    [
+     "c17-e3",
+     "c17-e6"
+    ],
+    [
+     "c17-e4",
+     "c17-e7"
+    ]
+   ],
+   "audited_minimal_source_combination_count": 16,
+   "not_used_by_any_minimal_combination": [],
+   "source_key_to_record_id": {
+    "c17-e1": "S03:T73",
+    "c17-e2": "S08:T41",
+    "c17-e3": "S12:T29",
+    "c17-e4": "S16:T33",
+    "c17-e5": "S20:T61",
+    "c17-e6": "S23:T47",
+    "c17-e7": "S26:T31",
+    "c17-e8": "S28:T77"
+   }
+  },
+  {
+   "claim_id": "c18",
+   "category": "relational_linking",
+   "evidence_count": 8,
+   "minimal_source_combinations": [
+    [
+     "c18-e1",
+     "c18-e4"
+    ],
+    [
+     "c18-e1",
+     "c18-e8"
+    ],
+    [
+     "c18-e4",
+     "c18-e5"
+    ],
+    [
+     "c18-e5",
+     "c18-e8"
+    ],
+    [
+     "c18-e1",
+     "c18-e2",
+     "c18-e3"
+    ],
+    [
+     "c18-e1",
+     "c18-e2",
+     "c18-e6"
+    ],
+    [
+     "c18-e1",
+     "c18-e3",
+     "c18-e7"
+    ],
+    [
+     "c18-e1",
+     "c18-e6",
+     "c18-e7"
+    ],
+    [
+     "c18-e2",
+     "c18-e3",
+     "c18-e5"
+    ],
+    [
+     "c18-e2",
+     "c18-e5",
+     "c18-e6"
+    ],
+    [
+     "c18-e3",
+     "c18-e5",
+     "c18-e7"
+    ],
+    [
+     "c18-e5",
+     "c18-e6",
+     "c18-e7"
+    ]
+   ],
+   "minimum_hitting_set_size_in_audited_family": 2,
+   "one_minimum_hitting_set": [
+    "c18-e1",
+    "c18-e5"
+   ],
+   "all_minimum_hitting_sets": [
+    [
+     "c18-e1",
+     "c18-e5"
+    ]
+   ],
+   "audited_minimal_source_combination_count": 12,
+   "not_used_by_any_minimal_combination": [],
+   "source_key_to_record_id": {
+    "c18-e1": "S01:T31",
+    "c18-e2": "S06:T23",
+    "c18-e3": "S10:T63",
+    "c18-e4": "S14:T11",
+    "c18-e5": "S18:T11",
+    "c18-e6": "S22:T47",
+    "c18-e7": "S25:T59",
+    "c18-e8": "S28:T65"
+   }
+  },
+  {
+   "claim_id": "c19",
+   "category": "relational_linking",
+   "evidence_count": 8,
+   "minimal_source_combinations": [
+    [
+     "c19-e1",
+     "c19-e2",
+     "c19-e5"
+    ],
+    [
+     "c19-e1",
+     "c19-e2",
+     "c19-e8"
+    ],
+    [
+     "c19-e1",
+     "c19-e5",
+     "c19-e6"
+    ],
+    [
+     "c19-e1",
+     "c19-e6",
+     "c19-e8"
+    ],
+    [
+     "c19-e2",
+     "c19-e3",
+     "c19-e4"
+    ],
+    [
+     "c19-e2",
+     "c19-e3",
+     "c19-e7"
+    ],
+    [
+     "c19-e2",
+     "c19-e4",
+     "c19-e8"
+    ],
+    [
+     "c19-e2",
+     "c19-e5",
+     "c19-e7"
+    ],
+    [
+     "c19-e2",
+     "c19-e7",
+     "c19-e8"
+    ],
+    [
+     "c19-e3",
+     "c19-e4",
+     "c19-e6"
+    ],
+    [
+     "c19-e3",
+     "c19-e6",
+     "c19-e7"
+    ],
+    [
+     "c19-e4",
+     "c19-e6",
+     "c19-e8"
+    ],
+    [
+     "c19-e5",
+     "c19-e6",
+     "c19-e7"
+    ],
+    [
+     "c19-e6",
+     "c19-e7",
+     "c19-e8"
+    ]
+   ],
+   "minimum_hitting_set_size_in_audited_family": 2,
+   "one_minimum_hitting_set": [
+    "c19-e2",
+    "c19-e6"
+   ],
+   "all_minimum_hitting_sets": [
+    [
+     "c19-e2",
+     "c19-e6"
+    ]
+   ],
+   "audited_minimal_source_combination_count": 14,
+   "not_used_by_any_minimal_combination": [],
+   "source_key_to_record_id": {
+    "c19-e1": "S04:T57",
+    "c19-e2": "S07:T27",
+    "c19-e3": "S11:T15",
+    "c19-e4": "S15:T27",
+    "c19-e5": "S19:T19",
+    "c19-e6": "S22:T69",
+    "c19-e7": "S26:T67",
+    "c19-e8": "S27:T09"
+   }
+  },
+  {
+   "claim_id": "c20",
+   "category": "relational_linking",
+   "evidence_count": 8,
+   "minimal_source_combinations": [
+    [
+     "c20-e1",
+     "c20-e4"
+    ],
+    [
+     "c20-e1",
+     "c20-e7"
+    ],
+    [
+     "c20-e2",
+     "c20-e3"
+    ],
+    [
+     "c20-e2",
+     "c20-e8"
+    ],
+    [
+     "c20-e3",
+     "c20-e5"
+    ],
+    [
+     "c20-e4",
+     "c20-e6"
+    ],
+    [
+     "c20-e5",
+     "c20-e8"
+    ],
+    [
+     "c20-e6",
+     "c20-e7"
+    ]
+   ],
+   "minimum_hitting_set_size_in_audited_family": 4,
+   "one_minimum_hitting_set": [
+    "c20-e1",
+    "c20-e2",
+    "c20-e5",
+    "c20-e6"
+   ],
+   "all_minimum_hitting_sets": [
+    [
+     "c20-e1",
+     "c20-e2",
+     "c20-e5",
+     "c20-e6"
+    ],
+    [
+     "c20-e1",
+     "c20-e3",
+     "c20-e6",
+     "c20-e8"
+    ],
+    [
+     "c20-e2",
+     "c20-e4",
+     "c20-e5",
+     "c20-e7"
+    ],
+    [
+     "c20-e3",
+     "c20-e4",
+     "c20-e7",
+     "c20-e8"
+    ]
+   ],
+   "audited_minimal_source_combination_count": 8,
+   "not_used_by_any_minimal_combination": [],
+   "source_key_to_record_id": {
+    "c20-e1": "S02:T17",
+    "c20-e2": "S05:T31",
+    "c20-e3": "S09:T27",
+    "c20-e4": "S13:T25",
+    "c20-e5": "S17:T45",
+    "c20-e6": "S21:T31",
+    "c20-e7": "S24:T09",
+    "c20-e8": "S28:T61"
+   }
+  },
+  {
+   "claim_id": "c21",
+   "category": "temporal_state",
+   "evidence_count": 8,
+   "minimal_source_combinations": [
+    [
+     "c21-e1",
+     "c21-e2"
+    ],
+    [
+     "c21-e1",
+     "c21-e4"
+    ],
+    [
+     "c21-e1",
+     "c21-e6"
+    ],
+    [
+     "c21-e1",
+     "c21-e7"
+    ],
+    [
+     "c21-e2",
+     "c21-e3"
+    ],
+    [
+     "c21-e2",
+     "c21-e5"
+    ],
+    [
+     "c21-e2",
+     "c21-e8"
+    ],
+    [
+     "c21-e3",
+     "c21-e4"
+    ],
+    [
+     "c21-e3",
+     "c21-e6"
+    ],
+    [
+     "c21-e3",
+     "c21-e7"
+    ],
+    [
+     "c21-e4",
+     "c21-e5"
+    ],
+    [
+     "c21-e4",
+     "c21-e8"
+    ],
+    [
+     "c21-e5",
+     "c21-e6"
+    ],
+    [
+     "c21-e5",
+     "c21-e7"
+    ],
+    [
+     "c21-e6",
+     "c21-e8"
+    ],
+    [
+     "c21-e7",
+     "c21-e8"
+    ]
+   ],
+   "minimum_hitting_set_size_in_audited_family": 4,
+   "one_minimum_hitting_set": [
+    "c21-e1",
+    "c21-e3",
+    "c21-e5",
+    "c21-e8"
+   ],
+   "all_minimum_hitting_sets": [
+    [
+     "c21-e1",
+     "c21-e3",
+     "c21-e5",
+     "c21-e8"
+    ],
+    [
+     "c21-e2",
+     "c21-e4",
+     "c21-e6",
+     "c21-e7"
+    ]
+   ],
+   "audited_minimal_source_combination_count": 16,
+   "not_used_by_any_minimal_combination": [],
+   "source_key_to_record_id": {
+    "c21-e1": "S03:T11",
+    "c21-e2": "S07:T47",
+    "c21-e3": "S12:T69",
+    "c21-e4": "S16:T25",
+    "c21-e5": "S19:T43",
+    "c21-e6": "S23:T25",
+    "c21-e7": "S25:T09",
+    "c21-e8": "S28:T07"
+   }
+  },
+  {
+   "claim_id": "c22",
+   "category": "temporal_state",
+   "evidence_count": 8,
+   "minimal_source_combinations": [
+    [
+     "c22-e1",
+     "c22-e2"
+    ],
+    [
+     "c22-e1",
+     "c22-e4"
+    ],
+    [
+     "c22-e1",
+     "c22-e6"
+    ],
+    [
+     "c22-e1",
+     "c22-e8"
+    ],
+    [
+     "c22-e2",
+     "c22-e3"
+    ],
+    [
+     "c22-e2",
+     "c22-e5"
+    ],
+    [
+     "c22-e2",
+     "c22-e7"
+    ],
+    [
+     "c22-e3",
+     "c22-e4"
+    ],
+    [
+     "c22-e3",
+     "c22-e6"
+    ],
+    [
+     "c22-e3",
+     "c22-e8"
+    ],
+    [
+     "c22-e4",
+     "c22-e5"
+    ],
+    [
+     "c22-e4",
+     "c22-e7"
+    ],
+    [
+     "c22-e5",
+     "c22-e6"
+    ],
+    [
+     "c22-e5",
+     "c22-e8"
+    ],
+    [
+     "c22-e6",
+     "c22-e7"
+    ],
+    [
+     "c22-e7",
+     "c22-e8"
+    ]
+   ],
+   "minimum_hitting_set_size_in_audited_family": 4,
+   "one_minimum_hitting_set": [
+    "c22-e1",
+    "c22-e3",
+    "c22-e5",
+    "c22-e7"
+   ],
+   "all_minimum_hitting_sets": [
+    [
+     "c22-e1",
+     "c22-e3",
+     "c22-e5",
+     "c22-e7"
+    ],
+    [
+     "c22-e2",
+     "c22-e4",
+     "c22-e6",
+     "c22-e8"
+    ]
+   ],
+   "audited_minimal_source_combination_count": 16,
+   "not_used_by_any_minimal_combination": [],
+   "source_key_to_record_id": {
+    "c22-e1": "S04:T49",
+    "c22-e2": "S01:T51",
+    "c22-e3": "S08:T21",
+    "c22-e4": "S13:T57",
+    "c22-e5": "S17:T59",
+    "c22-e6": "S20:T69",
+    "c22-e7": "S24:T57",
+    "c22-e8": "S27:T39"
+   }
+  },
+  {
+   "claim_id": "c23",
+   "category": "temporal_state",
+   "evidence_count": 8,
+   "minimal_source_combinations": [
+    [
+     "c23-e2",
+     "c23-e4"
+    ],
+    [
+     "c23-e2",
+     "c23-e8"
+    ],
+    [
+     "c23-e4",
+     "c23-e5"
+    ],
+    [
+     "c23-e5",
+     "c23-e8"
+    ],
+    [
+     "c23-e1",
+     "c23-e2",
+     "c23-e3"
+    ],
+    [
+     "c23-e1",
+     "c23-e2",
+     "c23-e7"
+    ],
+    [
+     "c23-e1",
+     "c23-e3",
+     "c23-e5"
+    ],
+    [
+     "c23-e1",
+     "c23-e5",
+     "c23-e7"
+    ],
+    [
+     "c23-e2",
+     "c23-e3",
+     "c23-e6"
+    ],
+    [
+     "c23-e2",
+     "c23-e6",
+     "c23-e7"
+    ],
+    [
+     "c23-e3",
+     "c23-e5",
+     "c23-e6"
+    ],
+    [
+     "c23-e5",
+     "c23-e6",
+     "c23-e7"
+    ]
+   ],
+   "minimum_hitting_set_size_in_audited_family": 2,
+   "one_minimum_hitting_set": [
+    "c23-e2",
+    "c23-e5"
+   ],
+   "all_minimum_hitting_sets": [
+    [
+     "c23-e2",
+     "c23-e5"
+    ]
+   ],
+   "audited_minimal_source_combination_count": 12,
+   "not_used_by_any_minimal_combination": [],
+   "source_key_to_record_id": {
+    "c23-e1": "S02:T23",
+    "c23-e2": "S06:T61",
+    "c23-e3": "S11:T31",
+    "c23-e4": "S15:T57",
+    "c23-e5": "S18:T45",
+    "c23-e6": "S22:T15",
+    "c23-e7": "S26:T61",
+    "c23-e8": "S28:T79"
+   }
+  },
+  {
+   "claim_id": "c24",
+   "category": "temporal_state",
+   "evidence_count": 8,
+   "minimal_source_combinations": [
+    [
+     "c24-e1",
+     "c24-e2"
+    ],
+    [
+     "c24-e1",
+     "c24-e3"
+    ],
+    [
+     "c24-e1",
+     "c24-e6"
+    ],
+    [
+     "c24-e1",
+     "c24-e7"
+    ],
+    [
+     "c24-e2",
+     "c24-e4"
+    ],
+    [
+     "c24-e2",
+     "c24-e5"
+    ],
+    [
+     "c24-e2",
+     "c24-e8"
+    ],
+    [
+     "c24-e3",
+     "c24-e4"
+    ],
+    [
+     "c24-e3",
+     "c24-e5"
+    ],
+    [
+     "c24-e3",
+     "c24-e8"
+    ],
+    [
+     "c24-e4",
+     "c24-e6"
+    ],
+    [
+     "c24-e4",
+     "c24-e7"
+    ],
+    [
+     "c24-e5",
+     "c24-e6"
+    ],
+    [
+     "c24-e5",
+     "c24-e7"
+    ],
+    [
+     "c24-e6",
+     "c24-e8"
+    ],
+    [
+     "c24-e7",
+     "c24-e8"
+    ]
+   ],
+   "minimum_hitting_set_size_in_audited_family": 4,
+   "one_minimum_hitting_set": [
+    "c24-e1",
+    "c24-e4",
+    "c24-e5",
+    "c24-e8"
+   ],
+   "all_minimum_hitting_sets": [
+    [
+     "c24-e1",
+     "c24-e4",
+     "c24-e5",
+     "c24-e8"
+    ],
+    [
+     "c24-e2",
+     "c24-e3",
+     "c24-e6",
+     "c24-e7"
+    ]
+   ],
+   "audited_minimal_source_combination_count": 16,
+   "not_used_by_any_minimal_combination": [],
+   "source_key_to_record_id": {
+    "c24-e1": "S05:T25",
+    "c24-e2": "S03:T51",
+    "c24-e3": "S09:T25",
+    "c24-e4": "S12:T41",
+    "c24-e5": "S16:T69",
+    "c24-e6": "S20:T11",
+    "c24-e7": "S25:T57",
+    "c24-e8": "S28:T41"
+   }
+  },
+  {
+   "claim_id": "c25",
+   "category": "temporal_state",
+   "evidence_count": 8,
+   "minimal_source_combinations": [
+    [
+     "c25-e2",
+     "c25-e4"
+    ],
+    [
+     "c25-e2",
+     "c25-e8"
+    ],
+    [
+     "c25-e4",
+     "c25-e5"
+    ],
+    [
+     "c25-e5",
+     "c25-e8"
+    ],
+    [
+     "c25-e1",
+     "c25-e2",
+     "c25-e3"
+    ],
+    [
+     "c25-e1",
+     "c25-e2",
+     "c25-e7"
+    ],
+    [
+     "c25-e1",
+     "c25-e3",
+     "c25-e5"
+    ],
+    [
+     "c25-e1",
+     "c25-e5",
+     "c25-e7"
+    ],
+    [
+     "c25-e2",
+     "c25-e3",
+     "c25-e6"
+    ],
+    [
+     "c25-e2",
+     "c25-e6",
+     "c25-e7"
+    ],
+    [
+     "c25-e3",
+     "c25-e5",
+     "c25-e6"
+    ],
+    [
+     "c25-e5",
+     "c25-e6",
+     "c25-e7"
+    ]
+   ],
+   "minimum_hitting_set_size_in_audited_family": 2,
+   "one_minimum_hitting_set": [
+    "c25-e2",
+    "c25-e5"
+   ],
+   "all_minimum_hitting_sets": [
+    [
+     "c25-e2",
+     "c25-e5"
+    ]
+   ],
+   "audited_minimal_source_combination_count": 12,
+   "not_used_by_any_minimal_combination": [],
+   "source_key_to_record_id": {
+    "c25-e1": "S01:T67",
+    "c25-e2": "S04:T09",
+    "c25-e3": "S08:T59",
+    "c25-e4": "S14:T37",
+    "c25-e5": "S17:T67",
+    "c25-e6": "S21:T11",
+    "c25-e7": "S24:T27",
+    "c25-e8": "S27:T49"
+   }
+  },
+  {
+   "claim_id": "c26",
+   "category": "temporal_state",
+   "evidence_count": 8,
+   "minimal_source_combinations": [
+    [
+     "c26-e1",
+     "c26-e2"
+    ],
+    [
+     "c26-e1",
+     "c26-e4"
+    ],
+    [
+     "c26-e1",
+     "c26-e6"
+    ],
+    [
+     "c26-e1",
+     "c26-e8"
+    ],
+    [
+     "c26-e2",
+     "c26-e3"
+    ],
+    [
+     "c26-e2",
+     "c26-e5"
+    ],
+    [
+     "c26-e2",
+     "c26-e7"
+    ],
+    [
+     "c26-e3",
+     "c26-e4"
+    ],
+    [
+     "c26-e3",
+     "c26-e6"
+    ],
+    [
+     "c26-e3",
+     "c26-e8"
+    ],
+    [
+     "c26-e4",
+     "c26-e5"
+    ],
+    [
+     "c26-e4",
+     "c26-e7"
+    ],
+    [
+     "c26-e5",
+     "c26-e6"
+    ],
+    [
+     "c26-e5",
+     "c26-e8"
+    ],
+    [
+     "c26-e6",
+     "c26-e7"
+    ],
+    [
+     "c26-e7",
+     "c26-e8"
+    ]
+   ],
+   "minimum_hitting_set_size_in_audited_family": 4,
+   "one_minimum_hitting_set": [
+    "c26-e1",
+    "c26-e3",
+    "c26-e5",
+    "c26-e7"
+   ],
+   "all_minimum_hitting_sets": [
+    [
+     "c26-e1",
+     "c26-e3",
+     "c26-e5",
+     "c26-e7"
+    ],
+    [
+     "c26-e2",
+     "c26-e4",
+     "c26-e6",
+     "c26-e8"
+    ]
+   ],
+   "audited_minimal_source_combination_count": 16,
+   "not_used_by_any_minimal_combination": [],
+   "source_key_to_record_id": {
+    "c26-e1": "S03:T43",
+    "c26-e2": "S07:T75",
+    "c26-e3": "S10:T35",
+    "c26-e4": "S15:T13",
+    "c26-e5": "S19:T59",
+    "c26-e6": "S22:T31",
+    "c26-e7": "S26:T11",
+    "c26-e8": "S28:T19"
+   }
+  },
+  {
+   "claim_id": "c27",
+   "category": "temporal_state",
+   "evidence_count": 8,
+   "minimal_source_combinations": [
+    [
+     "c27-e1",
+     "c27-e2"
+    ],
+    [
+     "c27-e1",
+     "c27-e3"
+    ],
+    [
+     "c27-e1",
+     "c27-e6"
+    ],
+    [
+     "c27-e1",
+     "c27-e7"
+    ],
+    [
+     "c27-e2",
+     "c27-e4"
+    ],
+    [
+     "c27-e2",
+     "c27-e5"
+    ],
+    [
+     "c27-e2",
+     "c27-e8"
+    ],
+    [
+     "c27-e3",
+     "c27-e4"
+    ],
+    [
+     "c27-e3",
+     "c27-e5"
+    ],
+    [
+     "c27-e3",
+     "c27-e8"
+    ],
+    [
+     "c27-e4",
+     "c27-e6"
+    ],
+    [
+     "c27-e4",
+     "c27-e7"
+    ],
+    [
+     "c27-e5",
+     "c27-e6"
+    ],
+    [
+     "c27-e5",
+     "c27-e7"
+    ],
+    [
+     "c27-e6",
+     "c27-e8"
+    ],
+    [
+     "c27-e7",
+     "c27-e8"
+    ]
+   ],
+   "minimum_hitting_set_size_in_audited_family": 4,
+   "one_minimum_hitting_set": [
+    "c27-e1",
+    "c27-e4",
+    "c27-e5",
+    "c27-e8"
+   ],
+   "all_minimum_hitting_sets": [
+    [
+     "c27-e1",
+     "c27-e4",
+     "c27-e5",
+     "c27-e8"
+    ],
+    [
+     "c27-e2",
+     "c27-e3",
+     "c27-e6",
+     "c27-e7"
+    ]
+   ],
+   "audited_minimal_source_combination_count": 16,
+   "not_used_by_any_minimal_combination": [],
+   "source_key_to_record_id": {
+    "c27-e1": "S04:T63",
+    "c27-e2": "S02:T33",
+    "c27-e3": "S09:T57",
+    "c27-e4": "S13:T73",
+    "c27-e5": "S18:T47",
+    "c27-e6": "S21:T71",
+    "c27-e7": "S25:T07",
+    "c27-e8": "S27:T73"
+   }
+  },
+  {
+   "claim_id": "c28",
+   "category": "temporal_state",
+   "evidence_count": 8,
+   "minimal_source_combinations": [
+    [
+     "c28-e2",
+     "c28-e4"
+    ],
+    [
+     "c28-e2",
+     "c28-e8"
+    ],
+    [
+     "c28-e4",
+     "c28-e5"
+    ],
+    [
+     "c28-e5",
+     "c28-e8"
+    ],
+    [
+     "c28-e1",
+     "c28-e2",
+     "c28-e3"
+    ],
+    [
+     "c28-e1",
+     "c28-e2",
+     "c28-e7"
+    ],
+    [
+     "c28-e1",
+     "c28-e3",
+     "c28-e5"
+    ],
+    [
+     "c28-e1",
+     "c28-e5",
+     "c28-e7"
+    ],
+    [
+     "c28-e2",
+     "c28-e3",
+     "c28-e6"
+    ],
+    [
+     "c28-e2",
+     "c28-e6",
+     "c28-e7"
+    ],
+    [
+     "c28-e3",
+     "c28-e5",
+     "c28-e6"
+    ],
+    [
+     "c28-e5",
+     "c28-e6",
+     "c28-e7"
+    ]
+   ],
+   "minimum_hitting_set_size_in_audited_family": 2,
+   "one_minimum_hitting_set": [
+    "c28-e2",
+    "c28-e5"
+   ],
+   "all_minimum_hitting_sets": [
+    [
+     "c28-e2",
+     "c28-e5"
+    ]
+   ],
+   "audited_minimal_source_combination_count": 12,
+   "not_used_by_any_minimal_combination": [],
+   "source_key_to_record_id": {
+    "c28-e1": "S02:T35",
+    "c28-e2": "S06:T59",
+    "c28-e3": "S11:T17",
+    "c28-e4": "S14:T09",
+    "c28-e5": "S17:T55",
+    "c28-e6": "S20:T07",
+    "c28-e7": "S24:T25",
+    "c28-e8": "S28:T81"
+   }
+  }
+ ]
+}

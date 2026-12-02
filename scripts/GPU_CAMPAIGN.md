@@ -4,6 +4,8 @@ Use an x86-64 Linux terminal with one to four CUDA-visible GPUs, a driver
 compatible with CUDA 13, internet access for dependencies and model weights,
 and a persistent writable disk. The four A100s can each load one Qwen replica.
 The launcher creates separate Python 3.13 environments for vLLM and FastEmbed.
+Each replica batches reader requests across up to eight independent claims.
+The first batch timing appears as `MAS_CLAIM_BATCH` in each worker log.
 
 From the extracted private handoff or a checkout with the frozen Phi inputs
 in `campaign-inputs/`, run:

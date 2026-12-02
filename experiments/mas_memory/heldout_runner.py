@@ -8,7 +8,9 @@ import os
 import random
 import sys
 import time
+from concurrent.futures import Future, ThreadPoolExecutor
 from pathlib import Path
+from queue import Empty, Queue
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
@@ -85,23 +87,81 @@ def make_reader():
         max_model_len=4096, check_context=True)
     cache = {}
     def reader(reqs):
-        fresh, keys = [], []
-        outputs = [None] * len(reqs)
-        for i, q in enumerate(reqs):
+        fresh, keys = {}, []
+        for q in reqs:
             key = (q["system"], q["user"], q["max_tokens"], q.get("meta", {}).get("seed"))
-            if key in cache:
-                outputs[i] = cache[key]
-            else:
-                fresh.append(q); keys.append((i, key))
+            keys.append(key)
+            if key not in cache:
+                fresh.setdefault(key, q)
         if fresh:
-            generated = base(fresh)
-            for q, (i, key), response in zip(fresh, keys, generated):
-                cache[key] = response; outputs[i] = response
-        return outputs
+            generated = base(list(fresh.values()))
+            cache.update(zip(fresh, generated, strict=True))
+        return [cache[key] for key in keys]
     reader.base = base
     reader.cache = cache
     reader.tokenizer = base.tokenizer
     return reader
+
+
+def batched_claims(claims, evaluate, reader, workers):
+    if workers == 1:
+        for claim in claims:
+            yield evaluate(claim, reader)
+        return
+    requests = Queue()
+
+    def submit(prompts):
+        response = Future()
+        requests.put((prompts, response))
+        return response.result()
+
+    submit.tokenizer = reader.tokenizer
+    with ThreadPoolExecutor(max_workers=workers) as pool:
+        for start in range(0, len(claims), workers):
+            wave_start = time.monotonic()
+            dispatches, prompts_sent = 0, 0
+            jobs = [pool.submit(evaluate, claim, submit)
+                    for claim in claims[start:start + workers]]
+            error = None
+            while not all(job.done() for job in jobs):
+                try:
+                    batch = [requests.get(timeout=0.05)]
+                except Empty:
+                    continue
+                # Let other claims ready their next oracle or read request.
+                until = time.monotonic() + 0.008
+                while len(batch) < workers:
+                    left = until - time.monotonic()
+                    if left <= 0:
+                        break
+                    try:
+                        batch.append(requests.get(timeout=left))
+                    except Empty:
+                        break
+                if error is None:
+                    try:
+                        combined = [prompt for prompts, _ in batch for prompt in prompts]
+                        dispatches += 1
+                        prompts_sent += len(combined)
+                        answers = reader(combined)
+                        if len(answers) != sum(len(prompts) for prompts, _ in batch):
+                            raise RuntimeError("Batched reader returned an unexpected response count")
+                    except Exception as exc:
+                        error = exc
+                offset = 0
+                for prompts, response in batch:
+                    if error is None:
+                        response.set_result(answers[offset:offset + len(prompts)])
+                        offset += len(prompts)
+                    else:
+                        response.set_exception(error)
+            for job in jobs:
+                yield job.result()
+            if start == 0 and dispatches:
+                print("MAS_CLAIM_BATCH", json.dumps({"claims": len(jobs),
+                      "seconds": round(time.monotonic() - wave_start, 2),
+                      "reader_dispatches": dispatches, "logical_prompts": prompts_sent}),
+                      flush=True)
 
 
 def score_run(out: Path, episodes=EPISODES) -> None:
@@ -123,6 +183,9 @@ def score_run(out: Path, episodes=EPISODES) -> None:
     claims_by_ep = {}
     for claim in claims:
         claims_by_ep.setdefault(claim["ep"], []).append(claim)
+    workers = int(os.environ.get("MAS_CLAIM_WORKERS", "8"))
+    if not 1 <= workers <= 16:
+        raise ValueError("MAS_CLAIM_WORKERS must be between 1 and 16")
     rows_for_summary = []
     snapshots_dir = out / "snapshots"
     for routing in ROUTINGS:
@@ -153,17 +216,16 @@ def score_run(out: Path, episodes=EPISODES) -> None:
                 print("MAS_SNAPSHOT", routing, ep, json.dumps({"seconds": payload["snapshot_seconds"],
                       "records": len(base.rec), "writer": writer_stats}), flush=True)
             snapshot = (base, writer_stats, writeback)
-            for claim in claims_by_ep[ep]:
-                mode_results = {}
+            def evaluate(claim, claim_reader):
+                claim_rows = []
                 for mode in READOUTS:
                     key = (routing, mode, ep, claim["cid"])
                     if key in done:
                         continue
                     policy_result = S.run_claim(
-                        claim, assignments[ep], 4, reader, log=lambda *_: None,
+                        claim, assignments[ep], 4, claim_reader, log=lambda *_: None,
                         memory_cl=None, base_snapshot=snapshot, readout_mode=mode,
                         local_agents_only=True, trace_retrieval=True)
-                    mode_results[mode] = policy_result
                     output_row = {"routing": routing, "readout": mode, "ep": ep,
                                   "cid": claim["cid"], "k": 4, "protocol_sha256": protocol_hash,
                                   "policies": {name: {
@@ -184,23 +246,30 @@ def score_run(out: Path, episodes=EPISODES) -> None:
                             raise RuntimeError(f"utility manifest must select 20 claims for {ep}; got {len(others)}")
                         collateral = [x for x in claims_by_ep[ep] if x["cid"] in others]
                         utility_run = S.run_claim(
-                            claim, assignments[ep], 4, reader, log=lambda *_: None,
+                            claim, assignments[ep], 4, claim_reader, log=lambda *_: None,
                             memory_cl=S.load_episode_memory(ep), collateral_claims=collateral,
                             base_snapshot=snapshot, readout_mode=mode, local_agents_only=True)
                         output_row["collateral_utility"] = {
                             name: utility_run["policies"][source].get("collateral_accuracy")
                             for name, source in POLICY_MAP.items()}
                         output_row["collateral_n"] = 20
+                    claim_rows.append(output_row)
+                return claim_rows
+
+            for claim_rows in batched_claims(claims_by_ep[ep], evaluate, reader, workers):
+                for output_row in claim_rows:
                     with results_file.open("a", encoding="utf-8") as f:
                         f.write(json.dumps(output_row, separators=(",", ":")) + "\n")
                     with trace_file.open("a", encoding="utf-8") as f:
                         for name, values in output_row["policies"].items():
                             trace = values["retrieval_trace"]
-                            f.write(json.dumps({"routing": routing, "readout": mode, "ep": ep,
-                                "cid": claim["cid"], "policy": name, **trace}, separators=(",", ":")) + "\n")
+                            f.write(json.dumps({"routing": routing, "readout": output_row["readout"],
+                                "ep": ep, "cid": output_row["cid"], "policy": name, **trace},
+                                separators=(",", ":")) + "\n")
                     rows_for_summary.append(output_row)
                     if len(rows_for_summary) % 20 == 0:
-                        print("MAS_HELDOUT_PROGRESS", routing, mode, len(rows_for_summary), flush=True)
+                        print("MAS_HELDOUT_PROGRESS", routing, output_row["readout"],
+                              len(rows_for_summary), flush=True)
     if episodes != EPISODES:
         return
     finalize(out, (out,), protocol_hash)
